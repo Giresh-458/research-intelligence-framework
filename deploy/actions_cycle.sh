@@ -70,10 +70,20 @@ if [ "$failed" = "1" ]; then
     log "a slice failed; nothing is published, the next run resumes the cycle"
     exit 2
 fi
+newest="$(ls -1dt outputs/pipeline_run/cycle-*/ 2>/dev/null | head -1 | xargs -r basename)"
 if [ "$slices_ok" = "0" ]; then
-    log "no slice ran (the last cycle finished within its cool-down); nothing to publish"
-    exit 0
+    # Nothing new ran, but an earlier run may have finished a cycle and failed to
+    # push it; publish that one instead of losing it.
+    if [ -z "$newest" ] || [ -d "ui_snapshot/cycles/$newest" ]; then
+        log "no slice ran and the newest cycle is already published; nothing to do"
+        exit 0
+    fi
+    log "no slice ran, but $newest was never published; publishing it now"
 fi
+
+# The pipeline should only write outputs/ and logs/; show anything else it touched.
+log "working tree before publishing:"
+git status --short -- . ':!ui_snapshot' | head -20
 
 # Snapshot commits are authored as the repository owner (override with
 # RIF_GIT_NAME / RIF_GIT_EMAIL).
@@ -96,7 +106,10 @@ for attempt in 1 2 3; do
         exit 0
     fi
     log "push attempt $attempt failed; rebasing onto origin/$BRANCH"
-    git fetch --quiet origin "$BRANCH" && git rebase --quiet "origin/$BRANCH" || git rebase --abort
+    # --autostash: files the pipeline rewrote in the checkout must not block it.
+    if ! { git fetch --quiet origin "$BRANCH" && git rebase --quiet --autostash "origin/$BRANCH"; }; then
+        git rebase --abort 2>/dev/null
+    fi
 done
-log "push failed; the snapshot is lost for this run, the next run publishes again"
+log "push failed; the cycle stays in the saved state and the next run publishes it"
 exit 3
