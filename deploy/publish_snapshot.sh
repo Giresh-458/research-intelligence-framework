@@ -86,9 +86,8 @@ publish_to() {  # publish_to <dest root> <source root>
 
 publish_to "$publish_root" "$source_root"
 if [ -n "$cycle_snapshot" ]; then
-    # Rebuild "latest" from the active cycle so calls from older cycles do not
-    # linger in it (the cycles archive is never deleted).
-    rm -rf "$SNAPSHOT_REL"
+    # Refresh "latest" in place (never delete the cycles archive), so the UI keeps
+    # the previous calls while a new cycle is still collecting.
     mkdir -p "$SNAPSHOT_REL"
     publish_to "$SNAPSHOT_REL" "$source_root"
 fi

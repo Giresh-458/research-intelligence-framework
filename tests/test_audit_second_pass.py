@@ -61,7 +61,9 @@ for sample in ("CALL-61221696587E", "cycle-20261123", "CALL_A.B-1"):
     note(is_safe_path_component(sample), f"unsafe call id in cycle mode: {sample}")
 
 # 5. Publishing must not include internal workflow files or outputs secrets.
-script = (ROOT / "deploy" / "server_run.sh").read_text(encoding="utf-8")
+# server_run.sh delegates the copy to publish_snapshot.sh; check both.
+script = "\n".join((ROOT / "deploy" / name).read_text(encoding="utf-8")
+                   for name in ("server_run.sh", "publish_snapshot.sh"))
 note("secret_internal" not in script, "server script references a secret file")
 note("mission_relevance_gate.json" in script, "gate report is not published (UI needs it)")
 

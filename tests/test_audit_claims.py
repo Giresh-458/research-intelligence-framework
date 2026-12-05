@@ -129,7 +129,8 @@ check("deploy: no torch in ui reqs", not any("torch" in line for line in require
 check("deploy: no playwright in ui reqs", not any("playwright" in line for line in requirement_lines))
 check("deploy: no crawl4ai in ui reqs", not any("crawl4ai" in line for line in requirement_lines))
 check("deploy: no destructive snapshot delete",
-      'rm -rf "$SNAPSHOT_REL"\n    mkdir' not in text("deploy/server_run.sh"))
+      not any('rm -rf "$SNAPSHOT_REL"\n    mkdir' in text(name)
+              for name in ("deploy/server_run.sh", "deploy/publish_snapshot.sh")))
 check("deploy: lf enforced for sh/units", "*.sh" in text(".gitattributes"))
 
 # ------------------------------------------------------------- 9. no leftovers

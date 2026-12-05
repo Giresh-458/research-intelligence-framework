@@ -105,6 +105,11 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 25
     steps:
+      # ui_snapshot/ holds funding artifacts named after long EU call titles;
+      # without long paths Windows cannot check them out.
+      - name: Enable long paths
+        run: git config --system core.longpaths true
+
       - name: Check out repository
         uses: actions/checkout@v4
 
