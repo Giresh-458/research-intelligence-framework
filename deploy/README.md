@@ -197,12 +197,11 @@ Useful knobs (environment, e.g. in `/opt/rif/.env` or the unit file):
 
 ## 7. Hosted UI (Streamlit Community Cloud)
 
-1. The repository must be **private** for a private app.
-2. share.streamlit.io → New app → repo `Giresh-458/research-intelligence-framework`, branch
+1. share.streamlit.io → New app → repo `Giresh-458/research-intelligence-framework`, branch
    `main`, main file `ui/streamlit_app.py`. The app installs
    `ui/requirements.txt` (slim: no torch/playwright) because it sits next to the
    app file.
-3. **Settings → Secrets**, paste:
+2. Optional, **Settings → Secrets**, paste:
 
 ```toml
 RIF_GITHUB_TOKEN  = "github_pat_..."   # fine-grained PAT, Contents: Read and write
@@ -214,8 +213,11 @@ RIF_SOURCES_BRANCH = "main"
    survive redeploys and the server picks them up on its next pull. Without it the
    app still runs but says changes are local only.
 
-4. **Settings → Sharing → “Only specific people can view this app”**, then invite
-   your guide's email. Do not also make the app public.
+3. **Settings → Sharing**: the repository and its `ui_snapshot/` are public, so the
+   app can be public too. **But** with `RIF_GITHUB_TOKEN` set, the **Sources** and
+   **Add source** pages let any visitor commit to `sources/`. Either leave the
+   token out of a public app, or keep the app to invited viewers
+   (“Only specific people can view this app”).
 
 ## 8. Operational notes
 
