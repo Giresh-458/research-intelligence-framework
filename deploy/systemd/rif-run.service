@@ -1,0 +1,20 @@
+[Unit]
+Description=RIF pipeline run (local LLM) and snapshot publish
+After=network-online.target ollama.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=rif
+Group=rif
+WorkingDirectory=/opt/rif
+Environment=RIF_DIR=/opt/rif
+Environment=RIF_BRANCH=main
+Environment=RIF_REMOTE=origin
+EnvironmentFile=-/opt/rif/.env
+ExecStart=/bin/bash /opt/rif/deploy/server_run.sh
+TimeoutStartSec=6h
+Nice=10
+IOSchedulingClass=best-effort
+# The run must not be killed when the last session ends.
+KillMode=process

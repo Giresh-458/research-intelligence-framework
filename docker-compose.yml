@@ -1,0 +1,59 @@
+services:
+  # ---------- GPU-accelerated LLM inference ----------
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rif-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    # Requires the NVIDIA container toolkit. On a machine without an NVIDIA GPU,
+    # delete this "deploy" block; Ollama then runs on CPU (slower).
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---------- One-shot model download ----------
+  # The ollama image starts with no models; without this the pipeline's LLM checks
+  # cannot run (and the proposal alignment gate then rejects every candidate).
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["ollama", "pull", "qwen3.5:4b"]
+    restart: "no"
+
+  # ---------- RIF Pipeline Application ----------
+  rif:
+    build: .
+    container_name: rif-pipeline
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+    # API keys (e.g. OPENALEX_API_KEY, GITHUB_TOKEN) are read at runtime from .env;
+    # .dockerignore keeps the file out of the image.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    volumes:
+      - ./outputs:/app/outputs
+      - ./sources:/app/sources
+    restart: "no"
+
+volumes:
+  ollama_data:

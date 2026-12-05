@@ -1,0 +1,205 @@
+regulation_sources:
+  india:
+  - name: RBI
+    url: https://www.rbi.org.in/
+    focus: digital payments, CBDC, stablecoins, financial infrastructure
+    source_type: Regulation
+    evidence_type: Official Regulation
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: SEBI
+    url: https://www.sebi.gov.in/
+    focus: securities, tokenized assets, market infrastructure
+    source_type: Regulation
+    evidence_type: Official Regulation
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  # meity.gov.in refuses automated clients (403, 2026-11-22); MeitY's official press
+  # releases are published on Digital India, whose robots.txt allows crawling.
+  - name: MeitY
+    url: https://www.digitalindia.gov.in/press-release/
+    focus: blockchain, digital infrastructure, identity
+    source_type: Policy Report
+    evidence_type: Guidance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  global_finance:
+  - name: BIS
+    url: https://www.bis.org/
+    focus: tokenisation, stablecoins, CBDC, unified ledger
+    source_type: Policy Report
+    evidence_type: Report
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: IOSCO
+    url: https://www.iosco.org/
+    focus: crypto assets, securities regulation, market integrity
+    source_type: Policy Report
+    evidence_type: Consultation
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: FSB Crypto-assets and Global Stablecoins
+    # Added 2026-11-22 (verified: HTTP 200, robots.txt allows RIF, crypto-asset content).
+    # Replaces FATF, which refuses automated clients (403).
+    url: https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/
+    focus: global crypto-asset and stablecoin regulatory framework, recommendations, implementation reviews
+    source_type: Policy Report
+    evidence_type: Guidance
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: BIS Innovation Hub
+    # Added 2026-11-22 (verified): central-bank DLT, tokenisation and DeFi projects.
+    url: https://www.bis.org/about/bisih/topics.htm
+    focus: central bank tokenisation, distributed ledger, DeFi and stablecoin projects and findings
+    source_type: Policy Report
+    evidence_type: Research
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  eu:
+  - name: ESMA MiCA
+    # Added 2026-11-22 (verified: HTTP 200, robots.txt allows RIF, MiCA/DLT content).
+    url: https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+    focus: MiCA implementation, technical standards, crypto-asset service providers, DLT market infrastructure
+    source_type: Regulation
+    evidence_type: Guidance
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: EBA MiCA Tokens
+    # Added 2026-11-22 (verified): asset-referenced and e-money token rules (stablecoins).
+    url: https://www.eba.europa.eu/regulation-and-policy/asset-referenced-and-e-money-tokens-mica
+    focus: asset-referenced tokens, e-money tokens, stablecoin issuer requirements under MiCA
+    source_type: Regulation
+    evidence_type: Guidance
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  # EU legal texts use the Publications Office CELEX resolver: eur-lex.europa.eu pages
+  # answer automated clients with an AWS WAF challenge (HTTP 202, x-amzn-waf-action).
+  - name: EU eIDAS 2 / European Digital Identity Regulation (EU) 2024/1183
+    url: https://publications.europa.eu/resource/celex/32024R1183
+    focus: European Digital Identity Wallets, verifiable credentials, decentralized identity
+    source_type: Regulation
+    evidence_type: Official Regulation
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: EU MiCA Regulation (EU) 2023/1114
+    url: https://publications.europa.eu/resource/celex/32023R1114
+    focus: crypto-asset markets, e-money tokens, asset-referenced tokens, stablecoins
+    source_type: Regulation
+    evidence_type: Official Regulation
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: EU MiCA
+    url: https://finance.ec.europa.eu/digital-finance/crypto-assets_en
+    focus: crypto-assets, stablecoins, CASPs
+    source_type: Regulation
+    evidence_type: Official Regulation
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  standards:
+  - name: W3C DID
+    url: https://www.w3.org/TR/did-core/
+    focus: decentralized identifiers
+    source_type: Standard
+    evidence_type: Standard
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: W3C Verifiable Credentials
+    url: https://www.w3.org/TR/vc-data-model-2.0/
+    focus: verifiable credentials
+    source_type: Standard
+    evidence_type: Standard
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: ISO Blockchain Standards
+    url: https://www.iso.org/committee/6266604.html
+    focus: blockchain standards, DLT standards
+    source_type: Standard
+    evidence_type: Standard
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: NIST Digital Identity
+    url: https://www.nist.gov/itl/applied-cybersecurity/tig/back-basics-multi-factor-authentication
+    focus: digital identity assurance, credentialing, privacy
+    source_type: Framework
+    evidence_type: Guidance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  climate_carbon:
+  - name: ICVCM Core Carbon Principles
+    url: https://icvcm.org/core-carbon-principles/
+    focus: carbon credit integrity, MRV, carbon markets
+    source_type: Standard
+    evidence_type: Official Standard
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Verra
+    url: https://verra.org/
+    focus: carbon standards, carbon markets
+    source_type: Registry Standard
+    evidence_type: Registry Standard
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Gold Standard
+    url: https://www.goldstandard.org/
+    focus: carbon credits, MRV, climate impact
+    source_type: Registry Standard
+    evidence_type: Registry Standard
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Climate Action Data Trust
+    url: https://climateactiondata.org/
+    focus: carbon market transparency, registry data
+    source_type: Framework
+    evidence_type: Framework
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  vehicle_standards:
+  - name: ISO/SAE 21434
+    # iso.org is behind a Cloudflare challenge; collected via ISO Open Data (id 70918 = ISO/SAE 21434:2021).
+    url: https://www.iso.org/standard/70918.html
+    source_type: automotive_cybersecurity_standard
+    focus: road vehicle cybersecurity engineering
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60

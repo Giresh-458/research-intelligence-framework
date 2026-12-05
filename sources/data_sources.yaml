@@ -1,0 +1,215 @@
+data_sources:
+  stellar:
+  # Added 2026-11-23: the Stellar academic research grants are a selected call; no
+  # data source covered Stellar network data. Verified through the collector's own
+  # quality gate (score 96, passed): Horizon endpoint reference with account,
+  # transaction and ledger data. The Stellar Expert explorer was dropped because it
+  # has no access artifact and fails the same gate (score 78).
+  - name: Stellar Horizon API Endpoints
+    type: documentation_or_data
+    url: https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint
+    focus: Horizon and RPC endpoints, account, transaction and ledger data for the Stellar network
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  rwa:
+  - name: RWA.xyz
+    type: dashboard_or_api
+    url: https://app.rwa.xyz/
+    focus: tokenized real-world asset market data, tokenized treasuries, asset categories
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: DeFiLlama
+    type: dashboard_or_api
+    url: https://defillama.com/
+    focus: DeFi TVL, protocol data, stablecoin and RWA-linked metrics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Dune Analytics
+    type: dashboard
+    url: https://dune.com/
+    focus: on-chain dashboards, tokenized asset analytics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Etherscan
+    type: block_explorer
+    url: https://etherscan.io/
+    focus: smart contract and token transaction data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Chainlink Proof of Reserve
+    type: documentation_or_data
+    url: https://chain.link/proof-of-reserve
+    focus: proof-of-reserve, asset backing, oracle-based reserve verification
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  esg_carbon:
+  - name: Verra Registry
+    type: registry
+    url: https://registry.verra.org/
+    focus: carbon credit registry, project and credit data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Gold Standard Registry
+    type: registry
+    url: https://registry.goldstandard.org/
+    focus: carbon credit registry, climate project data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Climate Action Data Trust
+    type: registry_or_data_platform
+    url: https://climateactiondata.org/
+    focus: carbon market transparency, registry metadata
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  zk_iov:
+  - name: Veins
+    type: simulator
+    url: https://veins.car2x.org/
+    focus: vehicular network simulation, V2X communication
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: RISC Zero Benchmarks
+    type: benchmark_repo
+    url: https://github.com/risc0/risc0
+    focus: zkVM benchmarks and proving performance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  did:
+  - name: W3C DID Test Suite
+    type: test_suite
+    url: https://github.com/w3c/did-test-suite
+    focus: DID conformance and interoperability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: W3C Verifiable Credentials Test Suite
+    type: test_suite
+    url: https://github.com/w3c/vc-data-model
+    focus: verifiable credential interoperability and conformance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: DID Method Registry
+    type: registry
+    url: https://www.w3.org/TR/did-spec-registries/
+    focus: DID methods and interoperability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Veramo Examples
+    type: code_examples
+    url: https://github.com/decentralized-identity/veramo
+    focus: DID and verifiable credential implementation examples
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  depin:
+  - name: DePINscan
+    type: dashboard
+    url: https://depinscan.io/
+    focus: DePIN projects, decentralized physical infrastructure network data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Filecoin Network Data
+    type: dashboard_or_api
+    url: https://filfox.info/
+    focus: decentralized storage metrics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Hivemapper Explorer
+    type: dashboard
+    url: https://hivemapper.com/coverage
+    focus: decentralized mapping coverage
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  mev:
+  - name: Flashbots Data
+    type: data_or_dashboard
+    url: https://flashbots.net/
+    focus: MEV, bundles, block building, relay data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  stablecoins:
+  - name: DeFiLlama Stablecoins
+    type: dashboard_or_api
+    url: https://defillama.com/stablecoins
+    focus: stablecoin supply and chain-level distribution
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Circle Transparency
+    type: transparency_report
+    url: https://www.circle.com/transparency
+    focus: USDC reserve reports and transparency data
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Paxos Transparency
+    type: transparency_report
+    url: https://paxos.com/transparency/
+    focus: stablecoin reserves and attestations
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  vehicle_simulation:
+  - name: SUMO
+    type: simulator
+    url: https://eclipse.dev/sumo/
+    focus: traffic and mobility simulation
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: LuST Scenario
+    type: dataset
+    url: https://github.com/lcodeca/LuSTScenario
+    focus: Luxembourg traffic simulation scenario
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: AutoDRIVE
+    type: simulator_testbed
+    url: https://github.com/Tinker-Twins/AutoDRIVE
+    focus: autonomous driving digital twin and sim-to-real CPS research
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60

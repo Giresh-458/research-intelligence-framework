@@ -1,0 +1,134 @@
+practitioner_sources:
+  developer_forums:
+  - name: Ethereum Magicians
+    type: forum
+    url: https://ethereum-magicians.org/
+    focus: Ethereum standards, protocol discussions, developer pain points
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Ethereum Research
+    type: forum
+    url: https://ethresear.ch/
+    focus: protocol research, MEV, scalability, ZK
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Chainlink Community
+    type: forum_or_docs
+    url: https://docs.chain.link/
+    focus: oracles, RWA, data feeds, cross-chain infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  native_developer_sources:
+  - name: Ethereum Go Client Issues
+    type: github_issues
+    url: https://github.com/ethereum/go-ethereum
+    focus: Ethereum execution client bugs, performance, developer pain points
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  # Added 2026-11-23: the Stellar research call needs developer pain points from the
+  # funder's own implementation. Verified through the collector and both gates
+  # (17,275 chars of issues; quality gate passed).
+  - name: Stellar Core Issues
+    type: github_issues
+    url: https://github.com/stellar/stellar-core
+    focus: consensus, throughput, ledger and developer problems
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  # Removed "Ethereum Go Client Discussions" (2026-11-22): GitHub's REST API has no
+  # Discussions endpoint (HTTP 410 Gone); Discussions are GraphQL-only.
+  - name: Stack Overflow Blockchain
+    type: stack_overflow
+    url: https://stackoverflow.com/questions/tagged/blockchain
+    focus: blockchain smart contract developer problems
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Ethereum Stack Exchange
+    # Added 2026-11-22: read through the official Stack Exchange API (site=ethereum),
+    # like the Stack Overflow source; verified live.
+    type: stack_overflow
+    url: https://ethereum.stackexchange.com/
+    # The API requires every focus word to match, so keep this a short phrase.
+    focus: smart contract security
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  technical_blogs:
+  - name: Flashbots Writings
+    type: technical_blog
+    url: https://writings.flashbots.net/
+    focus: MEV, block building, transaction ordering
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Circle Developer Blog
+    type: technical_blog
+    url: https://www.circle.com/blog
+    focus: stablecoins, settlement, payment infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Matter Labs Blog
+    type: technical_blog
+    url: https://zksync.mirror.xyz/
+    focus: ZK, rollups, proving systems
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: StarkWare Blog
+    type: technical_blog
+    url: https://starkware.co/blog/
+    focus: ZK, scalability, proving systems
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  conferences:
+  - name: Devcon
+    type: conference
+    url: https://archive.devcon.org/
+    focus: Ethereum talks, developer problems, protocol roadmap
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: ETHGlobal
+    type: hackathon_or_talks
+    url: https://ethglobal.com/
+    focus: prototypes, developer problems, hackathon trends
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  industry_discussions:
+  - name: a16z Crypto Blog
+    type: industry_blog
+    url: https://a16zcrypto.com/posts/
+    focus: industry theses, builder problems, infrastructure gaps
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Paradigm Research
+    type: research_blog
+    url: https://www.paradigm.xyz/writing
+    focus: protocol research, MEV, DeFi, stablecoins
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120

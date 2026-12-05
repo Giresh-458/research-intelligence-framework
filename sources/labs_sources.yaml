@@ -1,0 +1,82 @@
+labs:
+- name: Ethereum Foundation
+  url: https://ethereum.foundation/
+  # /ecosystem-support-program/, /blog/ and /research/ return 404 (checked 2026-11-22);
+  # replaced with pages the site itself links to.
+  focus_pages:
+  - /ef
+  - /ethereum
+  - /people
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Chainlink Labs
+  url: https://chain.link/
+  # /research and /resources return 404 (checked 2026-11-22).
+  focus_pages:
+  - /insights
+  - /ecosystem
+  - /whitepaper
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Protocol Labs
+  url: https://protocol.ai/
+  focus_pages:
+  - /work
+  - /blog
+  - /projects
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Offchain Labs
+  url: https://offchainlabs.com/
+  focus_pages:
+  - /research
+  - /blog
+  - /arbitrum
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Input Output Global
+  url: https://iohk.io/
+  focus_pages:
+  - /en/research/
+  - /en/blog/
+  # /en/projects/ redirects to a 404 (checked 2026-11-22).
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: ConsenSys Research
+  url: https://consensys.io/
+  focus_pages:
+  - /research
+  - /blog
+  - /solutions
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Singapore University of Technology and Design iTrust
+  url: https://itrust.sutd.edu.sg/
+  focus_pages:
+  - /
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120
+- name: Stellar Development Foundation Research
+  # Added 2026-11-22 for the selected Stellar academic research grants call.
+  url: https://research.stellar.org/
+  focus_pages:
+  - /publications
+  - /news
+  limits:
+    max_pages: 24
+    max_depth: 3
+    max_seconds: 120

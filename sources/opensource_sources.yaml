@@ -1,0 +1,251 @@
+opensource_sources:
+  stellar:
+  # Added 2026-11-22: the Stellar academic research grants are a selected call and
+  # no collector covered Stellar (only the adaptive paper search adapts per call).
+  - name: Stellar Core
+    type: github_repo
+    url: https://github.com/stellar/stellar-core
+    focus: Stellar Consensus Protocol (Federated Byzantine Agreement), payments network, smart contracts
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  # Added 2026-11-23: protocol/standards proposals sit outside stellar-core; the
+  # repository is verified live through the GitHub API.
+  - name: Stellar Protocol
+    type: github_repo
+    url: https://github.com/stellar/stellar-protocol
+    focus: Stellar protocol proposals, consensus changes and standards discussion
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  ethereum:
+  - name: Ethereum Go Client
+    type: github_repo
+    url: https://github.com/ethereum/go-ethereum
+    focus: protocol, execution client, scalability, security
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Ethereum Research
+    type: forum
+    url: https://ethresear.ch/
+    focus: protocol research, MEV, scalability, ZK
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Ethereum EIPs
+    type: improvement_proposals
+    url: https://eips.ethereum.org/
+    focus: protocol upgrades, standards
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  chainlink:
+  - name: Chainlink
+    type: github_repo
+    url: https://github.com/smartcontractkit/chainlink
+    focus: oracles, RWA, data infrastructure
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  polygon_zk:
+  - name: Polygon CDK
+    type: github_repo
+    url: https://github.com/0xPolygon/kurtosis-cdk
+    focus: Polygon Chain Development Kit, ZK rollup deployment, Ethereum L2 interoperability and scalability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Polygon ID
+    type: github_repo
+    url: https://github.com/iden3/contracts
+    focus: DID, ZK identity, verifiable credentials
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  starknet:
+  - name: Starknet
+    type: github_repo
+    url: https://github.com/starkware-libs/cairo
+    focus: ZK, scalability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  zksync:
+  - name: zkSync Era
+    type: github_repo
+    url: https://github.com/matter-labs/zksync-era
+    focus: ZK, scalability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  solana:
+  - name: Solana Agave Validator
+    type: github_repo
+    url: https://github.com/anza-xyz/agave
+    focus: Solana validator client, high-performance blockchain, scalability and networking
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  depin:
+  - name: Filecoin
+    type: github_repo
+    url: https://github.com/filecoin-project/lotus
+    focus: decentralized storage, DePIN
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Helium
+    type: github_repo
+    url: https://github.com/helium/helium-program-library
+    focus: DePIN, wireless infrastructure
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Hivemapper
+    type: documentation
+    url: https://docs.hivemapper.com/
+    focus: decentralized mapping, DePIN
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  mev:
+  - name: Flashbots
+    type: github_repo
+    url: https://github.com/flashbots/mev-boost
+    focus: MEV, block building, transaction ordering
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Jito
+    type: github_repo
+    url: https://github.com/jito-foundation/jito-solana
+    focus: MEV, validator infrastructure
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  stablecoins:
+  - name: MakerDAO / Sky
+    type: github_repo
+    url: https://github.com/sky-ecosystem/dss
+    focus: stablecoins, tokenomics, governance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Circle Docs
+    type: documentation
+    url: https://developers.circle.com/
+    focus: stablecoin payments, settlement infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  did:
+  - name: EUDI Wallet Architecture and Reference Framework
+    type: github_repo
+    url: https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework
+    focus: European digital identity wallet, verifiable credentials, DID
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Decentralized Identity Foundation
+    type: documentation
+    url: https://identity.foundation/
+    focus: decentralized identifiers, verifiable credentials, interoperability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Veramo
+    type: github_repo
+    url: https://github.com/decentralized-identity/veramo
+    focus: DID, verifiable credentials
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: W3C DID Test Suite
+    type: github_repo
+    url: https://github.com/w3c/did-test-suite
+    focus: DID, standards interoperability
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  vehicles_and_digital_twins:
+  - name: CARLA Simulator
+    type: github_repo
+    url: https://github.com/carla-simulator/carla
+    focus: autonomous driving simulation, CPS, IoV, perception and control
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: SUMO
+    type: github_repo
+    url: https://github.com/eclipse-sumo/sumo
+    focus: traffic simulation, mobility traces, IoV and smart transportation CPS
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Veins
+    type: simulator
+    url: https://veins.car2x.org/
+    focus: vehicular network simulation, V2X, communication, CPS
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: AutoDRIVE
+    type: github_repo
+    url: https://github.com/Tinker-Twins/AutoDRIVE
+    focus: autonomous driving research, digital twin, sim-to-real CPS
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: TRIPLE Digital Twin
+    type: github_repo
+    url: https://github.com/mubashar-iqbal/triple-digital-twin
+    focus: blockchain-based digital twin framework for CPS security
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  rwa:
+  - name: ERC-3643 Permissioned Security Tokens
+    type: github_repo
+    url: https://github.com/ERC-3643/ERC-3643
+    focus: tokenized securities, real-world asset tokenization, compliance
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  esg_carbon:
+  - name: Toucan Protocol Contracts
+    type: github_repo
+    url: https://github.com/ToucanProtocol/contracts
+    focus: tokenized carbon credits, carbon registry bridging, MRV
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60

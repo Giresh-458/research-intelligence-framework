@@ -1,0 +1,91 @@
+investment_sources:
+  vc_blogs:
+  - name: a16z crypto
+    type: vc_blog
+    url: https://a16zcrypto.com/posts/
+    focus: crypto investment theses, infrastructure, regulation, stablecoins, tokenization
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Paradigm
+    type: research_blog
+    url: https://www.paradigm.xyz/writing
+    focus: protocol research, DeFi, MEV, stablecoins, cryptoeconomics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Variant Fund
+    type: vc_blog
+    url: https://variant.fund/writing
+    focus: ownership economy, stablecoins, consumer crypto, infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Multicoin Capital
+    type: vc_blog
+    url: https://multicoin.capital/writing/
+    focus: DePIN, Solana ecosystem, tokenomics, infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Dragonfly
+    type: vc_blog
+    url: https://www.dragonfly.xyz/research
+    focus: crypto markets, DeFi, infrastructure, stablecoins
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Pantera Capital
+    type: investor_insights
+    url: https://panteracapital.com/blockchain-letter/
+    focus: digital assets, blockchain markets, infrastructure
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Blockchain Capital
+    type: vc_blog
+    url: https://www.blockchaincapital.com/blog
+    focus: crypto infrastructure, Web3, stablecoins, tokenization
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: CoinFund
+    type: vc_blog
+    url: https://www.coinfund.io/insights
+    focus: Web3, DeFi, infrastructure, digital assets
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  research_reports:
+  - name: Galaxy Digital Research
+    type: research_report
+    url: https://www.galaxy.com/insights/research/
+    focus: digital assets, market infrastructure, stablecoins, tokenization
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Messari Research
+    type: research_report
+    url: https://messari.io/research
+    focus: crypto networks, DePIN, stablecoins, tokenomics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Delphi Digital
+    type: research_report
+    url: https://members.delphidigital.io/reports
+    focus: crypto research, DeFi, infrastructure, tokenomics
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120

@@ -1,0 +1,93 @@
+hackathon_sources:
+  web3_hackathon_platforms:
+  - name: ETHGlobal
+    type: hackathon_platform
+    # The homepage timed out in CI; /events lists dated hackathons (2026-11-22).
+    url: https://ethglobal.com/events
+    focus: Ethereum hackathons, sponsor tracks, ecosystem bounties, prototype ideas
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Devfolio
+    type: hackathon_platform
+    url: https://devfolio.co/hackathons
+    focus: Indian and global hackathons, Web3 developer events
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Gitcoin
+    type: bounty_or_grants_platform
+    url: https://www.gitcoin.co/
+    focus: bounties, builder opportunities, grants, public goods
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  ecosystem_hackathons:
+  - name: Chainlink Hackathons
+    type: ecosystem_hackathon
+    url: https://chain.link/hackathon
+    focus: oracles, cross-chain, data feeds, RWA, DeFi
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Solana Hackathons
+    type: ecosystem_hackathon
+    # solana.com answers automated clients with a Vercel Security Checkpoint; Solana's official
+    # global hackathons are run on Colosseum, whose hackathon page is open.
+    url: https://arena.colosseum.org/hackathon
+    focus: high-performance apps, DePIN, payments, stablecoins
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Polygon Hackathons
+    type: ecosystem_hackathon
+    url: https://polygon.technology/
+    focus: ZK, scaling, RWA, identity, Web3 applications
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  - name: Starknet Events
+    type: ecosystem_hackathon
+    url: https://www.starknet.io/events/
+    focus: ZK, Cairo, scalability, on-chain applications
+    limits:
+      max_pages: 24
+      max_depth: 3
+      max_seconds: 120
+  # Removed "Filecoin Events" (fil.org/events), 2026-11-22: fil.org answers even
+  # robots.txt with HTTP 429, so it is never collectable; it lists events, not hackathons.
+  challenge_platforms:
+  - name: USA.gov Challenges and Prize Competitions
+    type: government_challenge_platform
+    # Challenge.gov was sunset on 2026-03-30; its notice points active federal challenges here.
+    url: https://www.usa.gov/challenges
+    focus: public-sector innovation challenges, data and technology competitions, infrastructure, smart systems, resilience
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  - name: Startup India Challenges
+    type: government_or_startup_challenge_platform
+    url: https://www.startupindia.gov.in/content/sih/en/ams-application/challenge.html
+    focus: Indian innovation challenges, startup problem statements
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60
+  # Replaces Smart India Hackathon (sih.gov.in refuses automated clients with 403,
+  # 2026-11-22). MeitY's National e-Governance Division publishes government
+  # challenges such as the Blockchain India Challenge; robots.txt allows it.
+  - name: MeitY NeGD Challenges and Press Releases
+    type: government_hackathon
+    url: https://negd.gov.in/archive-press-release/
+    focus: government blockchain and digital-governance challenges, problem statements, public-sector needs
+    limits:
+      max_pages: 4
+      max_depth: 1
+      max_seconds: 60

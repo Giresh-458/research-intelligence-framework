@@ -1,0 +1,111 @@
+name: RIF cycle (cloud)
+
+# Runs the RIF pipeline in GitHub Actions instead of on the lab GPU server:
+# one full cycle per run (funding -> collect -> downstream -> report), then the
+# result is committed to ui_snapshot/ on main, where the hosted Streamlit UI
+# reads it. See deploy/README.md, "Cloud mode".
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # daily, 02:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rif-cycle
+  cancel-in-progress: false
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      RIF_BRANCH: main
+      PYTHONUTF8: "1"
+      # Do not start a second cycle in the same run after one completes.
+      RIF_CYCLE_COOLDOWN_MINUTES: "120"
+      OLLAMA_HOST: http://127.0.0.1:11434
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      # Optional: used only when the local Ollama request fails.
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # CPU-only torch: the default wheel pulls ~2 GB of CUDA libraries the
+          # runner cannot use.
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Read the LLM model from config.yaml
+        id: model
+        run: echo "name=$(sed -n 's/^model:[[:space:]]*//p' config.yaml | head -1 | tr -d "\"' ")" >> "$GITHUB_OUTPUT"
+
+      - name: Restore the Ollama model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-${{ steps.model.outputs.name }}
+
+      - name: Start Ollama (CPU)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          nohup ollama serve > "$RUNNER_TEMP/ollama.log" 2>&1 &
+          for i in $(seq 1 30); do curl -fsS "$OLLAMA_HOST/api/tags" >/dev/null && break; sleep 2; done
+          ollama pull "${{ steps.model.outputs.name }}"
+          ollama list
+
+      - name: Restore pipeline state
+        uses: actions/cache/restore@v4
+        with:
+          path: outputs
+          key: rif-outputs-${{ github.run_id }}
+          restore-keys: rif-outputs-
+
+      - name: Run the cycle and publish ui_snapshot
+        run: bash deploy/actions_cycle.sh
+
+      - name: Keep only the newest cycles in the saved state
+        if: always()
+        run: |
+          # Older cycles are archived in ui_snapshot/cycles/; the cache only needs
+          # the open cycle plus shared state (source registry, ledgers, caches).
+          if [ -d outputs/pipeline_run ]; then
+            ls -1dt outputs/pipeline_run/cycle-*/ 2>/dev/null | tail -n +4 | xargs -r rm -rf
+          fi
+          du -sh outputs 2>/dev/null || true
+
+      - name: Save pipeline state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: outputs
+          key: rif-outputs-${{ github.run_id }}
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rif-cycle-logs-${{ github.run_id }}
+          path: |
+            logs/
+            ${{ runner.temp }}/ollama.log
+          retention-days: 14
+          if-no-files-found: ignore

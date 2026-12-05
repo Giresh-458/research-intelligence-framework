@@ -1,0 +1,23 @@
+# Secrets: pass keys at runtime (docker compose env_file / -e), never bake them in.
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local environments and caches (a Windows .venv is useless in a Linux image).
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Run outputs and scratch data (mounted as volumes instead).
+outputs/
+scratch/
+
+# VCS and editor files.
+.git/
+.github/
+.idea/
+.vscode/
+*.bundle

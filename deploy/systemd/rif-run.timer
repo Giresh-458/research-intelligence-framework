@@ -1,0 +1,13 @@
+[Unit]
+Description=Write the RIF cycle report at the end of the seven days
+
+[Timer]
+# Runs daily at 03:00. The cycle layer closes the cycle only when every stage is
+# finished and the seven days have elapsed; otherwise the invocation is a no-op.
+OnCalendar=*-*-* 03:00:00
+Persistent=true
+RandomizedDelaySec=20m
+Unit=rif-run.service
+
+[Install]
+WantedBy=timers.target

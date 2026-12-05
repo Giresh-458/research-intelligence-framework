@@ -1,0 +1,15 @@
+[Unit]
+Description=Advance the week-long RIF cycle (one stage-slice per invocation)
+
+[Timer]
+# The cycle spans seven days, so slices must run often. The script decides
+# nothing when there is no open cycle and no new commit; each invocation does at
+# most one stage-slice and exits. It also honours RIF_SLICE_INTERVAL_HOURS, so a
+# 10-minute tick does not mean a slice every 10 minutes.
+OnBootSec=10m
+OnUnitActiveSec=10m
+RandomizedDelaySec=2m
+Unit=rif-run.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,12 @@
+# Streamlit Cloud requirements (slim).
+#
+# The hosted UI only renders a committed run snapshot; it does not crawl, so the
+# heavy pipeline dependencies (torch, crawl4ai, playwright, transformers, ...) are
+# deliberately absent. Keeping this file small makes the app start in seconds.
+streamlit>=1.37
+pandas>=2.0
+pyyaml>=6.0
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+python-dotenv>=1.0
