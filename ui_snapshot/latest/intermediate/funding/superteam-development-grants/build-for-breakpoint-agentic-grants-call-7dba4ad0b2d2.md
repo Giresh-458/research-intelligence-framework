@@ -31,9 +31,13 @@
 
         ## Problem Preview
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam UK](https://res.cloudinary.com/dgvnuwspr/image/upload/earn-sponsors/qzcoaetdwmkal4jliqdt.jpg)](https://superteam.fun/earn/s/superteamuk)
 # Build for Breakpoint: Agentic Grants
@@ -58,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -128,20 +132,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #com-dgvnuwspr-image-upload #image-upload-earn-sponsors-qzcoaetdwmkal #dgvnuwspr-image-upload-earn-sponsors
+        #image-upload-earn-sponsors-qzcoaetdwmkal #dgvnuwspr-image-upload-earn-sponsors #com-dgvnuwspr-image-upload
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/build-for-breakpoint
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-11-25T11:11:22.165415+00:00
+        Retrieved At: 2026-12-05T16:53:22.856181+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/build-for-breakpoint
-        - Retrieved At: 2026-11-25T11:11:22.165415+00:00
+        - Retrieved At: 2026-12-05T16:53:22.856181+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -154,7 +158,7 @@ About
         - Funding Call Id: CALL-7DBA4AD0B2D2
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -164,9 +168,13 @@ About
 
         ## Raw Content
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam UK](https://res.cloudinary.com/dgvnuwspr/image/upload/earn-sponsors/qzcoaetdwmkal4jliqdt.jpg)](https://superteam.fun/earn/s/superteamuk)
 # Build for Breakpoint: Agentic Grants
@@ -191,7 +199,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -243,4 +251,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #com-dgvnuwspr-image-upload #image-upload-earn-sponsors-qzcoaetdwmkal #dgvnuwspr-image-upload-earn-sponsors
+        #Funding #general #image-upload-earn-sponsors-qzcoaetdwmkal #dgvnuwspr-image-upload-earn-sponsors #com-dgvnuwspr-image-upload

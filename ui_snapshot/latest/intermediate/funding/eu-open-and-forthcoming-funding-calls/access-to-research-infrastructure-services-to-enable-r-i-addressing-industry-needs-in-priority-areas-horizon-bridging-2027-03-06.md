@@ -69,14 +69,14 @@ Description: Expected Outcome: Projects are expected to contribute to all of the
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-11-25T11:21:37.319513+00:00
+        Retrieved At: 2026-12-05T16:57:42.820276+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
-        - Retrieved At: 2026-11-25T11:21:37.319513+00:00
+        - Retrieved At: 2026-12-05T16:57:42.820276+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Projects are expected to contribute to all of the
         - Funding Call Id: HORIZON-BRIDGING-2027-03-06
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

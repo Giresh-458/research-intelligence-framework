@@ -69,14 +69,14 @@ Description: Expected Outcome: This topic aims at directly engaging with and sup
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-11-25T11:23:04.627475+00:00
+        Retrieved At: 2026-12-05T16:58:11.173553+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01
-        - Retrieved At: 2026-11-25T11:23:04.627475+00:00
+        - Retrieved At: 2026-12-05T16:58:11.173553+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: This topic aims at directly engaging with and sup
         - Funding Call Id: HORIZON-MISS-2027-03-OCEAN-01
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

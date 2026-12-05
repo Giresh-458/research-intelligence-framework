@@ -31,9 +31,13 @@
 
         ## Problem Preview
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam India](https://res.cloudinary.com/dgvnuwspr/image/upload/earn-sponsors/ffytjfsg9ldfyxnywsv1.jpg)](https://superteam.fun/earn/s/superteamin)
 # Solana Foundation India Grants
@@ -199,14 +203,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-india-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-11-25T11:11:22.331107+00:00
+        Retrieved At: 2026-12-05T16:53:23.168564+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-india-grants
-        - Retrieved At: 2026-11-25T11:11:22.331107+00:00
+        - Retrieved At: 2026-12-05T16:53:23.168564+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -219,7 +223,7 @@ About
         - Funding Call Id: CALL-CE0B12C8C893
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -229,9 +233,13 @@ About
 
         ## Raw Content
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam India](https://res.cloudinary.com/dgvnuwspr/image/upload/earn-sponsors/ffytjfsg9ldfyxnywsv1.jpg)](https://superteam.fun/earn/s/superteamin)
 # Solana Foundation India Grants

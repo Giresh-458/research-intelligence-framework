@@ -31,9 +31,13 @@
 
         ## Problem Preview
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![La Familia](https://res.cloudinary.com/dgvnuwspr/image/upload/v1770212197/earn-sponsor/pzxy1stwz8vvxdovwe2p.webp)](https://superteam.fun/earn/s/lafamilia)
 # La Familia Spain Grants
@@ -45,6 +49,7 @@ Open
 |
 ES
 [Prizes](https://superteam.fun/earn/grants/spain-grants/)[Details](https://superteam.fun/earn/grants/spain-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -164,20 +169,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #decision #infrastructure #network
+        #decision #infrastructure #climate
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/spain-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-11-25T11:11:22.926679+00:00
+        Retrieved At: 2026-12-05T16:53:24.313576+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/spain-grants
-        - Retrieved At: 2026-11-25T11:11:22.926679+00:00
+        - Retrieved At: 2026-12-05T16:53:24.313576+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -191,7 +196,7 @@ About
         - Funding Call Id: CALL-32714535CAD0
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -201,9 +206,13 @@ About
 
         ## Raw Content
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![La Familia](https://res.cloudinary.com/dgvnuwspr/image/upload/v1770212197/earn-sponsor/pzxy1stwz8vvxdovwe2p.webp)](https://superteam.fun/earn/s/lafamilia)
 # La Familia Spain Grants
@@ -215,6 +224,7 @@ Open
 |
 ES
 [Prizes](https://superteam.fun/earn/grants/spain-grants/)[Details](https://superteam.fun/earn/grants/spain-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -316,4 +326,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #decision #infrastructure #network
+        #Funding #general #decision #infrastructure #climate

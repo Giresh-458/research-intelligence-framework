@@ -5,7 +5,7 @@
         **Confidence**: None
 
         ## Status
-        UPCOMING_CALL
+        OPEN_CALL
 
         ## Funding Body
         EU Open and Forthcoming Funding Calls
@@ -32,7 +32,7 @@
         ## Problem Preview
         Title: Advancements in Direct Air Capture
 Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
-Status: Forthcoming
+Status: Open
 Topic identifier: HORIZON-CL5-2027-02-D3-30
 Call identifier: HORIZON-CL5-2027-02
 Type of action: HORIZON-IA HORIZON Innovation Actions
@@ -67,31 +67,31 @@ Description: Expected Outcome: Project results are expected to contribute to the
 
         ## Source Details
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
-        Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
+        Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48223?topic=HORIZON-CL5-2027-02-D3-30
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-11-25T11:20:49.116806+00:00
+        Retrieved At: 2026-12-05T16:57:35.000846+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
-        - Retrieved At: 2026-11-25T11:20:49.116806+00:00
+        - Retrieved At: 2026-12-05T16:57:35.000846+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
-        - **status**: Opening Date: 2026
+        - **status**: Status: Open
         - **opening_date**: official EU topicDetails opening date: 2026-12-03T00:00:00.000+0000
         - **deadline**: official EU topicDetails deadline: 2027-03-31 (official topicDetails next deadline)
         - **funding_amount**: official EU topicDetails metadata: topic budget EUR 16,000,000; EU contribution per project EUR 8,000,000; expected grants 2
         - **eligibility**: Official EU field topicDetails.conditions + cited Annex B: Topic-specific eligibility conditions: In line with the “ restriction on control in innovation actions in critical technology areas ” delineated in General Annex B of the General Annexes, entities established in an eligible country but which are directly or indirectly controlled by China or by a legal entity established in China are not eligible to participate in the action. If projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used). Annex B of the Work Programme General Annexes (cited for eligibility by the topic conditions): To be eligible for funding, applicants must be established in one of the following countries: – the Member States of the European Union, including their outermost regions: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ire land, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. – the Overseas Countries and Territories (OCTs) linked to the Member States: Aruba (NL), Bonaire (NL), Curação (NL), French Polynesia (FR), French Southern and Antarctic Territories (FR), Greenland (DK), New Caledonia (FR), Saba (NL), Saint Barthélemy (FR), Sint Eustatius (NL), Sint Maarten (NL), St. Pierre and Miquelon (FR), Wallis and Futuna Islands (FR). – countries associated to Horizon Europe30; Albania, Arab Republic of Egypt, Armenia, Bosnia and Herzegovina, Canada, Faroe Islands, Georgia, Iceland, Israel, Kosov o31, Moldova, Montenegro, New Zealand, North Macedonia, Norway, Republic of Korea, Serbia, Switzerland, Tunisia, Türkiye, Ukraine, United Kingdom 32 . Unless otherwise provided for in the specific call/topic conditions, only legal entities forming a consortium are eligible to participate i n actions provided that the consortium includes, as beneficiaries, three legal entities independent from each other and each established in a different country as follows: – at least one independent legal entity established in a Member State; and – at least two other independent legal entities, each established in different Member States or Associated Countries.
         - **trl**: Scope: Projects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher).
         - **research_intent_provenance**: Official EU topicDetails type of action: Official EU type of action: HORIZON-IA HORIZON Innovation Actions (not a research action type)
-        - **application_url**: Official EU Funding & Tenders topic-details submission landing page: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
+        - **application_url**: Official EU topicDetails submission-service link: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48223?topic=HORIZON-CL5-2027-02-D3-30
         - **parent_call_identifier**: HORIZON-CL5-2027-02
-        - **source_status**: Forthcoming
+        - **source_status**: Open
         - **source_status_provenance**: Official EU Funding & Tenders topicDetails document (per-action status), cross-checked against the public Search API
-        - **status_cross_check**: Search API status '31094501'; official topicDetails action status 'Forthcoming'
+        - **status_cross_check**: Search API status '31094502'; official topicDetails action status 'Open'
         - **eligibility_provenance**: Official EU topicDetails document https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl5-2027-02-d3-30.json; eligibility annex https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-15-general-annexes_horizon-2026-2027_en.pdf
 
         ## Shared Metadata
@@ -101,7 +101,7 @@ Description: Expected Outcome: Project results are expected to contribute to the
         - Funding Call Id: HORIZON-CL5-2027-02-D3-30
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
@@ -112,7 +112,7 @@ Description: Expected Outcome: Project results are expected to contribute to the
         ## Raw Content
         Title: Advancements in Direct Air Capture
 Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30
-Status: Forthcoming
+Status: Open
 Topic identifier: HORIZON-CL5-2027-02-D3-30
 Call identifier: HORIZON-CL5-2027-02
 Type of action: HORIZON-IA HORIZON Innovation Actions

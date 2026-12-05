@@ -5,7 +5,7 @@
         **Confidence**: None
 
         ## Status
-        UPCOMING_CALL
+        OPEN_CALL
 
         ## Funding Body
         EU Open and Forthcoming Funding Calls
@@ -32,7 +32,7 @@
         ## Problem Preview
         Title: Renewable Energy Valleys in Africa to increase energy security and energy access in Africa
 Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
-Status: Forthcoming
+Status: Open
 Topic identifier: HORIZON-CL5-2027-02-D3-10
 Call identifier: HORIZON-CL5-2027-02
 Type of action: HORIZON-IA HORIZON Innovation Actions
@@ -67,31 +67,31 @@ Description: Expected Outcome: Project results are expected to contribute to all
 
         ## Source Details
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
-        Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
+        Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48220?topic=HORIZON-CL5-2027-02-D3-10
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-11-25T11:20:51.006457+00:00
+        Retrieved At: 2026-12-05T16:57:34.198164+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
-        - Retrieved At: 2026-11-25T11:20:51.006457+00:00
+        - Retrieved At: 2026-12-05T16:57:34.198164+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
-        - **status**: Opening Date: 2026
+        - **status**: Status: Open
         - **opening_date**: official EU topicDetails opening date: 2026-12-03T00:00:00.000+0000
         - **deadline**: official EU topicDetails deadline: 2027-03-31 (official topicDetails next deadline)
         - **funding_amount**: official EU topicDetails metadata: topic budget EUR 9,000,000; EU contribution per project EUR 4,500,000; expected grants 2
         - **eligibility**: EU Search API metadata field topicConditions: Due to the scope of this topic, legal entities established in all African Union member states are exceptionally eligible for Union funding. The following additional eligibility criteria apply: At least two legal entities established in at least two different African Union member states must be part of the consortium as beneficiaries.
         - **trl**: Technology Readiness Level - Technology readiness level expected from completed projects Activities are expected to achieve TRL 8 by the end of the project – see General Annex B.
         - **research_intent_provenance**: Official EU topicDetails type of action: Official EU type of action: HORIZON-IA HORIZON Innovation Actions (not a research action type)
-        - **application_url**: Official EU Funding & Tenders topic-details submission landing page: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
+        - **application_url**: Official EU topicDetails submission-service link: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48220?topic=HORIZON-CL5-2027-02-D3-10
         - **parent_call_identifier**: HORIZON-CL5-2027-02
-        - **source_status**: Forthcoming
+        - **source_status**: Open
         - **source_status_provenance**: Official EU Funding & Tenders topicDetails document (per-action status), cross-checked against the public Search API
-        - **status_cross_check**: Search API status '31094501'; official topicDetails action status 'Forthcoming'
+        - **status_cross_check**: Search API status '31094502'; official topicDetails action status 'Open'
         - **eligibility_provenance**: European Commission Funding & Tenders public Search API metadata
 
         ## Shared Metadata
@@ -101,7 +101,7 @@ Description: Expected Outcome: Project results are expected to contribute to all
         - Funding Call Id: HORIZON-CL5-2027-02-D3-10
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
@@ -112,7 +112,7 @@ Description: Expected Outcome: Project results are expected to contribute to all
         ## Raw Content
         Title: Renewable Energy Valleys in Africa to increase energy security and energy access in Africa
 Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10
-Status: Forthcoming
+Status: Open
 Topic identifier: HORIZON-CL5-2027-02-D3-10
 Call identifier: HORIZON-CL5-2027-02
 Type of action: HORIZON-IA HORIZON Innovation Actions

@@ -20,7 +20,7 @@
         Eligible Costs: Unknown
 
         ## Requirements
-        Eligibility: Both EIT KIC partners and non-partners may apply. Applicants must: Be a for-profit start-up incorporated after 1 January 2022 in an eligible country. Have a registered Participant Identification Code (PIC) at the time of application. Have generated at least €15,000 in revenue in 2026, secured at least €40,000 in investment, or participated in [Ignite NEB.](https://neb.eitcommunity.eu/ignite-neb/) Have received, or be seeking, venture funding and be at pre-seed, seed or, exceptionally, Series A stage, with no more than €1 million raised in total. Have a TRL/BRL of at least 4, or have participated in Ignite NEB. Have more than 50% of shares owned by the founder and/or co-founders. Reach at least ambition level 1 for all three NEB core values, as described in the [NEB Compass](https://new-european-bauhaus.europa.eu/tools-and-resources/use-compass_en). Address at least one strategic focus ar
+        Eligibility: Both EIT KIC partners and non-partners may apply. Applicants must: Be a for-profit start-up incorporated after 1 January 2022 in an eligible country. Have generated at least €15,000 in revenue in 2026, secured at least €40,000 in investment, or participated in [Ignite NEB.](https://neb.eitcommunity.eu/ignite-neb/) Have received, or be seeking, venture funding and be at pre-seed, seed or, exceptionally, Series A stage, with no more than €1 million raised in total. Have a TRL/BRL of at least 4, or have participated in Ignite NEB. Have more than 50% of shares owned by the founder and/or co-founders. Reach at least ambition level 1 for all three NEB core values, as described in the [NEB Compass](https://new-european-bauhaus.europa.eu/tools-and-resources/use-compass_en). Address at least one strategic focus area of a participating KIC ([Climate KIC](https://www.climate-kic.org/), [EIT Food](h
         Geography: Unknown
         TRL: Unknown
         Required Partners: Unknown
@@ -54,6 +54,8 @@
   * [Contact](https://neb.eitcommunity.eu/contact/)
 
 
+**We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
+Accept all Accept only necessary
 **We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
 Accept all Accept only necessary
 [![EU, EIT Community and NEB logos](https://neb.eitcommunity.eu/wp-content/uploads/2024/02/Logos.png)](https://neb.eitcommunity.eu/)
@@ -96,17 +98,6 @@ Catalyse NEB is the EIT Community New European Bauhaus accelerator for start-ups
 Built on the foundation of the [**New European Bauhaus (NEB),**](https://new-european-bauhaus.europa.eu/index_en) Catalyse NEB helps you **scale your business** **and your purpose,** while connecting you to Europe’s most vibrant innovation community.
 The programme will support 20 start-ups responding to community needs and addressing the strategic focus areas of [Climate KIC](https://www.climate-kic.org/), [EIT Food](https://www.eitfood.eu/) or [EIT Urban Mobility](https://www.eiturbanmobility.eu/).
 ![](https://neb.eitcommunity.eu/wp-content/uploads/2026/06/Unicorn-scaled.png)
-## Participation requirements 
-Selected start-ups must sign a Simple Agreement for Future Equity (SAFE) with their allocated KIC and a Financial Support Agreement before the programme starts. KIC-specific SAFE terms are detailed in the call manual. Applicants should not apply if their venture is unable to sign the SAFE.
-## How to apply?
-Complete the application form [on the Awards Platform](https://neb.awardsplatform.com/), select at least one strategic focus area, and submit:
-  * Proof of incorporation.
-  * Proof of revenue or investment received, except for Ignite NEB applicants.
-  * A pitch deck.
-
-
-All application fields must be completed in English. If a supporting document is unavailable in English, include a translated cover letter describing it in English.
-[ Start your application ](https://neb.awardsplatform.com/)
 ## What do you get?
 Each selected start-up receives a **€22,000 grant** and a range of **accelerator services:**
   * **Tailored** one-to-one business and design **mentoring**.
@@ -120,7 +111,6 @@ _The grant supports travel, participation in events, and other goods and service
 ## Who can apply?
 Both EIT KIC partners and non-partners may apply. Applicants must:
   * Be a for-profit start-up incorporated after 1 January 2022 in an eligible country.
-  * Have a registered Participant Identification Code (PIC) at the time of application.
   * Have generated at least €15,000 in revenue in 2026, secured at least €40,000 in investment, or participated in [Ignite NEB.](https://neb.eitcommunity.eu/ignite-neb/)
   * Have received, or be seeking, venture funding and be at pre-seed, seed or, exceptionally, Series A stage, with no more than €1 million raised in total.
   * Have a TRL/BRL of at least 4, or have participated in Ignite NEB.
@@ -130,7 +120,17 @@ Both EIT KIC partners and non-partners may apply. Applicants must:
 
 
 _Cultural and creative sectors and industries are encouraged to apply where they meet these requirements._
-_Two cohort places are reserved for eligible Ignite NEB applicants through a dedicated selection process. Remaining Ignite NEB applicants may be considered through the standard process._
+## Participation requirements 
+Selected start-ups must sign a Simple Agreement for Future Equity (SAFE) with their allocated KIC and a Financial Support Agreement before the programme starts. KIC-specific SAFE terms are detailed in the call manual. Applicants should not apply if their venture is unable to sign the SAFE.
+## How to apply?
+Complete the application form [on the Awards Platform](https://neb.awardsplatform.com/), select at least one strategic focus area, and submit:
+  * Proof of incorporation.
+  * Proof of revenue or investment received, except for Ignite NEB applicants.
+  * A pitch deck.
+
+
+All application fields must be completed in English. If a supporting document is unavailable in English, include a translated cover letter describing it in English.
+[ Start your application ](https://neb.awardsplatform.com/)
 ## How are applications selected? 
 Applications undergo eligibility and admissibility checks, followed by evaluation of:
   * Innovation and market traction.
@@ -200,14 +200,14 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         Source: https://neb.eitcommunity.eu/catalyse-neb-2027/
         Application URL: https://neb.awardsplatform.com/
         Source Type: Web Traversal
-        Retrieved At: 2026-11-25T11:12:45.930869+00:00
+        Retrieved At: 2026-12-05T16:54:51.975047+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://neb.eitcommunity.eu/catalyse-neb-2027/
-        - Retrieved At: 2026-11-25T11:12:45.930869+00:00
+        - Retrieved At: 2026-12-05T16:54:51.975047+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -225,7 +225,7 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         - Funding Call Id: CALL-7B0A5CBF1501
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
@@ -258,6 +258,8 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
   * [Contact](https://neb.eitcommunity.eu/contact/)
 
 
+**We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
+Accept all Accept only necessary
 **We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
 Accept all Accept only necessary
 [![EU, EIT Community and NEB logos](https://neb.eitcommunity.eu/wp-content/uploads/2024/02/Logos.png)](https://neb.eitcommunity.eu/)
@@ -300,17 +302,6 @@ Catalyse NEB is the EIT Community New European Bauhaus accelerator for start-ups
 Built on the foundation of the [**New European Bauhaus (NEB),**](https://new-european-bauhaus.europa.eu/index_en) Catalyse NEB helps you **scale your business** **and your purpose,** while connecting you to Europe’s most vibrant innovation community.
 The programme will support 20 start-ups responding to community needs and addressing the strategic focus areas of [Climate KIC](https://www.climate-kic.org/), [EIT Food](https://www.eitfood.eu/) or [EIT Urban Mobility](https://www.eiturbanmobility.eu/).
 ![](https://neb.eitcommunity.eu/wp-content/uploads/2026/06/Unicorn-scaled.png)
-## Participation requirements 
-Selected start-ups must sign a Simple Agreement for Future Equity (SAFE) with their allocated KIC and a Financial Support Agreement before the programme starts. KIC-specific SAFE terms are detailed in the call manual. Applicants should not apply if their venture is unable to sign the SAFE.
-## How to apply?
-Complete the application form [on the Awards Platform](https://neb.awardsplatform.com/), select at least one strategic focus area, and submit:
-  * Proof of incorporation.
-  * Proof of revenue or investment received, except for Ignite NEB applicants.
-  * A pitch deck.
-
-
-All application fields must be completed in English. If a supporting document is unavailable in English, include a translated cover letter describing it in English.
-[ Start your application ](https://neb.awardsplatform.com/)
 ## What do you get?
 Each selected start-up receives a **€22,000 grant** and a range of **accelerator services:**
   * **Tailored** one-to-one business and design **mentoring**.
@@ -324,7 +315,6 @@ _The grant supports travel, participation in events, and other goods and service
 ## Who can apply?
 Both EIT KIC partners and non-partners may apply. Applicants must:
   * Be a for-profit start-up incorporated after 1 January 2022 in an eligible country.
-  * Have a registered Participant Identification Code (PIC) at the time of application.
   * Have generated at least €15,000 in revenue in 2026, secured at least €40,000 in investment, or participated in [Ignite NEB.](https://neb.eitcommunity.eu/ignite-neb/)
   * Have received, or be seeking, venture funding and be at pre-seed, seed or, exceptionally, Series A stage, with no more than €1 million raised in total.
   * Have a TRL/BRL of at least 4, or have participated in Ignite NEB.
@@ -334,7 +324,17 @@ Both EIT KIC partners and non-partners may apply. Applicants must:
 
 
 _Cultural and creative sectors and industries are encouraged to apply where they meet these requirements._
-_Two cohort places are reserved for eligible Ignite NEB applicants through a dedicated selection process. Remaining Ignite NEB applicants may be considered through the standard process._
+## Participation requirements 
+Selected start-ups must sign a Simple Agreement for Future Equity (SAFE) with their allocated KIC and a Financial Support Agreement before the programme starts. KIC-specific SAFE terms are detailed in the call manual. Applicants should not apply if their venture is unable to sign the SAFE.
+## How to apply?
+Complete the application form [on the Awards Platform](https://neb.awardsplatform.com/), select at least one strategic focus area, and submit:
+  * Proof of incorporation.
+  * Proof of revenue or investment received, except for Ignite NEB applicants.
+  * A pitch deck.
+
+
+All application fields must be completed in English. If a supporting document is unavailable in English, include a translated cover letter describing it in English.
+[ Start your application ](https://neb.awardsplatform.com/)
 ## How are applications selected? 
 Applications undergo eligibility and admissibility checks, followed by evaluation of:
   * Innovation and market traction.

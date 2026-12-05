@@ -31,9 +31,13 @@
 
         ## Problem Preview
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam Balkan](https://res.cloudinary.com/dgvnuwspr/image/upload/v1788440317/earn-sponsor/ndxorrliszein7ixs4wo.webp)](https://superteam.fun/earn/s/superteamblkn)
 # Solana Foundation Balkan Grants
@@ -163,14 +167,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-11-25T11:11:23.160161+00:00
+        Retrieved At: 2026-12-05T16:53:24.756757+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
-        - Retrieved At: 2026-11-25T11:11:23.160161+00:00
+        - Retrieved At: 2026-12-05T16:53:24.756757+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -183,7 +187,7 @@ About
         - Funding Call Id: CALL-CF0E69092086
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -193,9 +197,13 @@ About
 
         ## Raw Content
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
-[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![Crypto World's Fair](https://res.cloudinary.com/dgvnuwspr/image/upload/assets//hackathon/crypto-world-fair/logo.png)](https://superteam.fun/earn/hackathon/crypto-worlds-fair)
+[Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam Balkan](https://res.cloudinary.com/dgvnuwspr/image/upload/v1788440317/earn-sponsor/ndxorrliszein7ixs4wo.webp)](https://superteam.fun/earn/s/superteamblkn)
 # Solana Foundation Balkan Grants

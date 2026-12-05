@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261125-23",
+  "run_id": "cycle-20261205",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
@@ -206,16 +206,16 @@
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-11-25T11:09:55.492067+00:00",
-      "last_verified_at": "2026-11-25T11:09:55.492082+00:00",
-      "created_at": "2026-11-25T11:09:55.492067+00:00",
+      "retrieved_at": "2026-12-05T16:50:29.782973+00:00",
+      "last_verified_at": "2026-12-05T16:50:29.782991+00:00",
+      "created_at": "2026-12-05T16:50:29.782973+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/cslab/rif/outputs/pipeline_run/cycle-20261125-23/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
         "source_title": "Academic Research Grants | SDF Research",
@@ -571,37 +571,20 @@
       "source_url": "https://www.sbir.gov/topics/12564"
     },
     {
+      "title": "Materials for Biomedical Applications",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "missing substantive applicant eligibility evidence"
+      ],
+      "source_url": "https://www.sbir.gov/topics/1012349"
+    },
+    {
       "title": "Algorithms and Applications",
       "status": "OPEN_CALL",
       "reasons": [
         "missing substantive applicant eligibility evidence"
       ],
       "source_url": "https://www.sbir.gov/topics/1012361"
-    },
-    {
-      "title": "Robotic Applications",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012497"
-    },
-    {
-      "title": "Human-to-Technology Interfaces and Decentralized Applications (dApps)",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012404"
-    },
-    {
-      "title": "Improving analytical capacity for sustainable competitiveness of the agricultural sector",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-02"
     },
     {
       "title": "International dimension of the circular bio-based economy: seeking win-win opportunities",
@@ -613,13 +596,13 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-03"
     },
     {
-      "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework",
+      "title": "Improving analytical capacity for sustainable competitiveness of the agricultural sector",
       "status": "UPCOMING_CALL",
       "reasons": [
         "not open yet",
         "status=UPCOMING_CALL"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-01"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-02"
     },
     {
       "title": "Living labs driving transformative change via knowledge integration and inclusive governance",
@@ -629,6 +612,15 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-06"
+    },
+    {
+      "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-01"
     },
     {
       "title": "Technical innovation to protect ecosystems and to scale up their restoration",
@@ -721,14 +713,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03"
     },
     {
-      "title": "Approaches to reuse vacant, obsolete or underutilised spaces",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-03"
-    },
-    {
       "title": "Towards commercialization of food systems microbiome solutions",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -810,6 +794,15 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02"
     },
     {
+      "title": "Innovative circular solutions for end-of-life footwear through collection, sorting and recycling",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-05"
+    },
+    {
       "title": "Capacity building for extending product lifecycles through repair and refurbishment",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -828,15 +821,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-09"
     },
     {
-      "title": "Europe-wide environmental benchmarking system of the industrial bioeconomy sectors",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04"
-    },
-    {
       "title": "Improving biomass flows for a sustainable and circular bioeconomy",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -844,6 +828,24 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-07"
+    },
+    {
+      "title": "Replacing hazardous substances in biocidal products",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-01"
+    },
+    {
+      "title": "Improve the capacity to monitor and reduce air pollution from agriculture",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-03"
     },
     {
       "title": "Biotechnology application for CCU",
@@ -855,6 +857,15 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-08"
     },
     {
+      "title": "Europe-wide environmental benchmarking system of the industrial bioeconomy sectors",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04"
+    },
+    {
       "title": "Strengthening forest research for the support of Ukraine",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -862,15 +873,6 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10"
-    },
-    {
-      "title": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage"
     },
     {
       "title": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal",
@@ -882,6 +884,15 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02-two-stage"
     },
     {
+      "title": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage"
+    },
+    {
       "title": "Crafting routes to a circular economy",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -889,15 +900,6 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-HERITAGE-03"
-    },
-    {
-      "title": "Enabling environments for a sustainable and circular construction sector",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-04"
     },
     {
       "title": "Combining conventional and innovative construction materials, products and techniques for sustainable and beautiful buildings",
@@ -918,36 +920,13 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-02"
     },
     {
-      "title": "Innovative solutions for the sustainable and beautiful use of vertical space",
-      "status": "OPEN_CALL",
+      "title": "Enabling environments for a sustainable and circular construction sector",
+      "status": "UPCOMING_CALL",
       "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+        "not open yet",
+        "status=UPCOMING_CALL"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-03"
-    },
-    {
-      "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-01"
-    },
-    {
-      "title": "Advancing sustainable maintenance and repair measures for existing buildings",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-02"
-    },
-    {
-      "title": "Africa-EU CO-FUND action on climate",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-11"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-04"
     },
     {
       "title": "Better understanding and attribution of land and ocean carbon sources and sinks",
@@ -958,12 +937,20 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-12"
     },
     {
-      "title": "Understanding and avoiding maladaptation to climate change",
+      "title": "Africa-EU CO-FUND action on climate",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-10"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-11"
+    },
+    {
+      "title": "Advancing understanding, modelling and prediction of extreme events in a changing climate",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07"
     },
     {
       "title": "Assessing the performance of policy instruments to inform climate change mitigation action",
@@ -974,12 +961,12 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-09"
     },
     {
-      "title": "Advancing understanding, modelling and prediction of extreme events in a changing climate",
+      "title": "Understanding and avoiding maladaptation to climate change",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-10"
     },
     {
       "title": "Climate-smart use of wood in the construction sector to support the New European Bauhaus",
@@ -1004,41 +991,6 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02"
-    },
-    {
-      "title": "Advancements in Direct Air Capture",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30"
-    },
-    {
-      "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10"
-    },
-    {
-      "title": "Concentrated solar thermal systems for decarbonising industrial processes",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07"
-    },
-    {
-      "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-05"
     },
     {
       "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
@@ -1069,12 +1021,35 @@
     },
     {
       "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-08"
+    },
+    {
+      "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10"
+    },
+    {
+      "title": "Concentrated solar thermal systems for decarbonising industrial processes",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07"
+    },
+    {
+      "title": "Advancements in Direct Air Capture",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30"
     },
     {
       "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
@@ -1140,15 +1115,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04"
     },
     {
-      "title": "Innovative circular solutions for end-of-life footwear through collection, sorting and recycling",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-05"
-    },
-    {
       "title": "Tools and technologies to support health adaptation to climate change",
       "status": "OPEN_CALL",
       "reasons": [
@@ -1174,24 +1140,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-01"
     },
     {
-      "title": "Replacing hazardous substances in biocidal products",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-01"
-    },
-    {
-      "title": "Improve the capacity to monitor and reduce air pollution from agriculture",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-03"
-    },
-    {
       "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -1208,14 +1156,6 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06"
-    },
-    {
-      "title": "Specific Grant Agreement to the FPA to reinforce the operations of the Climate-Neutral and Smart Cities Mission Platform",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400288"
     },
     {
       "title": "The transformative potential of co-governance in the green transition of neighbourhoods",
@@ -1245,28 +1185,20 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-PARTICIPATION-02"
     },
     {
-      "title": "Innovative approaches for the spatial design of neighbourhoods",
+      "title": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-02"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-02-MAT-PROD-32-two-stage"
     },
     {
-      "title": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus",
+      "title": "Circular innovative advanced materials: facilitating the transition from design to markets (RIA) (Innovative Advanced Materials for the EU and Made in Europe partnerships)",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-01"
-    },
-    {
-      "title": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-06"
     },
     {
       "title": "Textile circularity through advanced processing and manufacturing technologies and system approaches (IA) (Textiles for the Future partnership)",
@@ -1285,36 +1217,60 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-02"
     },
     {
-      "title": "Circular innovative advanced materials: facilitating the transition from design to markets (RIA) (Innovative Advanced Materials for the EU and Made in Europe partnerships)",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-06"
-    },
-    {
-      "title": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-02-MAT-PROD-32-two-stage"
-    },
-    {
-      "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-04"
-    },
-    {
       "title": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Cross-Regional",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Caribbean",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Latin America",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Neighbourhood East",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Western Balkans",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Middle East",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a"
     },
     {
       "title": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health",
@@ -1434,24 +1390,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-03"
     },
     {
-      "title": "Circularity of seafood supply chain",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-02"
-    },
-    {
-      "title": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01"
-    },
-    {
       "title": "Towards community-driven business models: coastal and freshwaters sustainable tourism",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -1479,6 +1417,24 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04"
     },
     {
+      "title": "Circularity of seafood supply chain",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-02"
+    },
+    {
+      "title": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
+      "status": "UPCOMING_CALL",
+      "reasons": [
+        "not open yet",
+        "status=UPCOMING_CALL"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01"
+    },
+    {
       "title": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
       "status": "UPCOMING_CALL",
       "reasons": [
@@ -1498,10 +1454,9 @@
     },
     {
       "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05"
     },

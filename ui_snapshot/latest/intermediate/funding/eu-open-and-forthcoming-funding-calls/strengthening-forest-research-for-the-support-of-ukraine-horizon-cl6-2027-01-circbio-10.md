@@ -69,14 +69,14 @@ Description: Expected Outcome: Successful proposals should support the recovery,
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-11-25T11:20:04.089173+00:00
+        Retrieved At: 2026-12-05T16:57:20.972938+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
-        - Retrieved At: 2026-11-25T11:20:04.089173+00:00
+        - Retrieved At: 2026-12-05T16:57:20.972938+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Successful proposals should support the recovery,
         - Funding Call Id: HORIZON-CL6-2027-01-CIRCBIO-10
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261125-23
+        - Run Id: cycle-20261205
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
