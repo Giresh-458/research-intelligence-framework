@@ -1,0 +1,168 @@
+{
+  "run_id": "cycle-20261206",
+  "status": "completed",
+  "started_at": "2026-12-06T05:55:13.364592+00:00",
+  "updated_at": "2026-12-06T06:12:18.416247+00:00",
+  "ended_at": "2026-12-06T06:12:18.416238+00:00",
+  "stopped_at": null,
+  "detail": "cycle report written",
+  "stages": [
+    {
+      "id": "funding",
+      "label": "Funding",
+      "status": "done",
+      "started_at": "2026-12-06T05:55:13.365375+00:00",
+      "ended_at": "2026-12-06T06:12:18.407856+00:00",
+      "detail": "1 valid call(s)"
+    },
+    {
+      "id": "call_gate",
+      "label": "Call gate",
+      "status": "done",
+      "started_at": "2026-12-06T06:05:24.180799+00:00",
+      "ended_at": "2026-12-06T06:12:18.408677+00:00",
+      "detail": ""
+    },
+    {
+      "id": "collection",
+      "label": "Collector agents",
+      "status": "done",
+      "started_at": "2026-12-06T06:05:24.181442+00:00",
+      "ended_at": "2026-12-06T06:12:18.412833+00:00",
+      "detail": "11 agent(s) finished (6 produced evidence)"
+    },
+    {
+      "id": "relevance_gate",
+      "label": "Relevance gate",
+      "status": "done",
+      "started_at": "2026-12-06T06:11:52.395908+00:00",
+      "ended_at": "2026-12-06T06:12:18.413619+00:00",
+      "detail": "1 call(s) pending"
+    },
+    {
+      "id": "synthesis",
+      "label": "Synthesis",
+      "status": "done",
+      "started_at": "2026-12-06T06:12:17.449734+00:00",
+      "ended_at": "2026-12-06T06:12:18.414291+00:00",
+      "detail": ""
+    },
+    {
+      "id": "ideas",
+      "label": "Ideas",
+      "status": "done",
+      "started_at": "2026-12-06T06:12:17.450430+00:00",
+      "ended_at": "2026-12-06T06:12:18.414919+00:00",
+      "detail": ""
+    },
+    {
+      "id": "proposals",
+      "label": "Proposals",
+      "status": "done",
+      "started_at": "2026-12-06T06:12:17.451158+00:00",
+      "ended_at": "2026-12-06T06:12:18.415569+00:00",
+      "detail": ""
+    }
+  ],
+  "agents": [
+    {
+      "name": "literature",
+      "label": "Literature",
+      "status": "done",
+      "sources_done": 8,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "lab",
+      "label": "Labs",
+      "status": "done",
+      "sources_done": 7,
+      "sources_total": 8,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "name": "company",
+      "label": "Company",
+      "status": "done",
+      "sources_done": 11,
+      "sources_total": 23,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "regulation",
+      "label": "Regulation",
+      "status": "done",
+      "sources_done": 1,
+      "sources_total": 21,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "opensource",
+      "label": "Open source",
+      "status": "done",
+      "sources_done": 4,
+      "sources_total": 29,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "practitioner",
+      "label": "Practitioner",
+      "status": "done",
+      "sources_done": 0,
+      "sources_total": 15,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "investment",
+      "label": "Investment",
+      "status": "done",
+      "sources_done": 0,
+      "sources_total": 11,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "failure",
+      "label": "Failure",
+      "status": "done",
+      "sources_done": 0,
+      "sources_total": 12,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "data_availability",
+      "label": "Data availability",
+      "status": "done",
+      "sources_done": 20,
+      "sources_total": 25,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "hackathon",
+      "label": "Hackathon",
+      "status": "done",
+      "sources_done": 1,
+      "sources_total": 10,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "expert",
+      "label": "Expert",
+      "status": "done",
+      "sources_done": 4,
+      "sources_total": 15,
+      "kept": 0,
+      "reason": ""
+    }
+  ]
+}

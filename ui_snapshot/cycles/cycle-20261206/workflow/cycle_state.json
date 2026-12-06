@@ -1,0 +1,120 @@
+{
+  "cycle_id": "20261206",
+  "status": "completed",
+  "started_at": "2026-12-06T05:55:13.361958+00:00",
+  "ends_at": "2026-12-13T05:55:13.361958+00:00",
+  "cycle_days": 7,
+  "created_at": "2026-12-06T05:55:13.362114+00:00",
+  "updated_at": "2026-12-06T06:12:18.420515+00:00",
+  "day": 1,
+  "stages": {
+    "funding": {
+      "status": "done",
+      "started_at": "2026-12-06T05:55:13.366047+00:00",
+      "ended_at": "2026-12-06T06:05:23.532330+00:00",
+      "detail": "1 valid call(s)",
+      "attempts": 1
+    },
+    "collect": {
+      "status": "done",
+      "started_at": "2026-12-06T06:05:23.902545+00:00",
+      "ended_at": "2026-12-06T06:11:51.978196+00:00",
+      "detail": "11 agent(s) finished (6 produced evidence)",
+      "attempts": 1
+    },
+    "downstream": {
+      "status": "done",
+      "started_at": "2026-12-06T06:11:52.390811+00:00",
+      "ended_at": "2026-12-06T06:12:17.451822+00:00",
+      "detail": "1 call(s) processed",
+      "attempts": 1
+    },
+    "report": {
+      "status": "done",
+      "started_at": "2026-12-06T06:12:18.417121+00:00",
+      "ended_at": "2026-12-06T06:12:18.418753+00:00",
+      "detail": "cycle report written",
+      "attempts": 1
+    }
+  },
+  "agents": {
+    "company": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.956282+00:00",
+      "detail": "partial_success"
+    },
+    "data_availability": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.957826+00:00",
+      "detail": "partial_success"
+    },
+    "expert": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.959057+00:00",
+      "detail": "partial_success"
+    },
+    "failure": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.960132+00:00",
+      "detail": "partial_success"
+    },
+    "hackathon": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.961161+00:00",
+      "detail": "partial_success"
+    },
+    "investment": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.962173+00:00",
+      "detail": "partial_success"
+    },
+    "lab": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.963233+00:00",
+      "detail": "success"
+    },
+    "literature": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.964305+00:00",
+      "detail": "partial_success"
+    },
+    "opensource": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.965381+00:00",
+      "detail": "partial_success"
+    },
+    "practitioner": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.966435+00:00",
+      "detail": "partial_success"
+    },
+    "regulation": {
+      "status": "done",
+      "attempts": 1,
+      "ended_at": "2026-12-06T06:11:51.970348+00:00",
+      "detail": "partial_limit"
+    }
+  },
+  "calls": {
+    "CALL-61221696587E": {
+      "title": "Academic Research Grants",
+      "deadline": "2026-12-31",
+      "status": "completed_no_proposal",
+      "call_closed": false,
+      "updated_at": "2026-12-06T06:12:17.446901+00:00",
+      "detail": "0 proposal(s)"
+    }
+  },
+  "completed_at": "2026-12-06T06:12:18.420509+00:00",
+  "detail": "4/4 stages, 1 call(s) completed"
+}

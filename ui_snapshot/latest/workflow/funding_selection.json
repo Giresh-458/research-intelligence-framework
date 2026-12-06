@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261205",
+  "run_id": "cycle-20261206",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
@@ -206,16 +206,16 @@
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-12-05T16:50:29.782973+00:00",
-      "last_verified_at": "2026-12-05T16:50:29.782991+00:00",
-      "created_at": "2026-12-05T16:50:29.782973+00:00",
+      "retrieved_at": "2026-12-06T05:56:00.235160+00:00",
+      "last_verified_at": "2026-12-06T05:56:00.235177+00:00",
+      "created_at": "2026-12-06T05:56:00.235160+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
         "source_title": "Academic Research Grants | SDF Research",
@@ -571,20 +571,20 @@
       "source_url": "https://www.sbir.gov/topics/12564"
     },
     {
-      "title": "Materials for Biomedical Applications",
+      "title": "Robotic Applications",
       "status": "OPEN_CALL",
       "reasons": [
         "missing substantive applicant eligibility evidence"
       ],
-      "source_url": "https://www.sbir.gov/topics/1012349"
+      "source_url": "https://www.sbir.gov/topics/1012497"
     },
     {
-      "title": "Algorithms and Applications",
+      "title": "Human-to-Technology Interfaces and Decentralized Applications (dApps)",
       "status": "OPEN_CALL",
       "reasons": [
         "missing substantive applicant eligibility evidence"
       ],
-      "source_url": "https://www.sbir.gov/topics/1012361"
+      "source_url": "https://www.sbir.gov/topics/1012404"
     },
     {
       "title": "International dimension of the circular bio-based economy: seeking win-win opportunities",

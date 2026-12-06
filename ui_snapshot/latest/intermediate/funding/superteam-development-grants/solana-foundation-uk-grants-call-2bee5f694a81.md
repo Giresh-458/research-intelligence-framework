@@ -146,14 +146,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-uk-grants
         Application URL: https://docs.google.com/document/d/1FwSjGPfGsc6GNy7Yti8XNCr9iZrlgjrAnK9dredoM7Q/edit?tab=t.0
         Source Type: Web Traversal
-        Retrieved At: 2026-12-05T16:53:23.379254+00:00
+        Retrieved At: 2026-12-06T05:58:51.511577+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-uk-grants
-        - Retrieved At: 2026-12-05T16:53:23.379254+00:00
+        - Retrieved At: 2026-12-06T05:58:51.511577+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -167,7 +167,7 @@ About
         - Funding Call Id: CALL-2BEE5F694A81
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261205
+        - Run Id: cycle-20261206
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

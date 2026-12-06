@@ -1,0 +1,231 @@
+{
+  "run_id": "cycle-20261206",
+  "selected": {
+    "funding_body": "Stellar Academic Research Grants",
+    "program_name": "Academic Research Grants",
+    "call_id": "CALL-61221696587E",
+    "title": "Academic Research Grants",
+    "status": "OPEN_CALL",
+    "is_open_call": true,
+    "opening_date": null,
+    "deadline": "2026-12-31",
+    "funding_amount": null,
+    "currency": null,
+    "duration": null,
+    "eligibility": "To qualify, your institution must be a degree-granting institution whose primary mission is research or higher education, and your institution must be able to confirm that you are authorized to lead research (PI status).",
+    "geography": null,
+    "trl": null,
+    "eligible_costs": null,
+    "application_url": "https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form",
+    "opportunity_type": "FUNDING_CALL",
+    "focus_area": "Stablecoins",
+    "research_area": "General",
+    "research_priorities": [],
+    "domain_relevance": [
+      {
+        "domain": "Stablecoins",
+        "score": 0.625,
+        "raw_score": 2.5,
+        "matched_terms": [
+          "cross-border payments"
+        ],
+        "evidence": "1 domain-specific term(s) matched",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 1
+      },
+      {
+        "domain": "DID",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "No direct domain-specific evidence found",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 2
+      },
+      {
+        "domain": "DePIN",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "No direct domain-specific evidence found",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 3
+      },
+      {
+        "domain": "ESG",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "ESG requires a direct ESG-specific anchor term; 'new european bauhaus' alone needs a corroborating ESG term",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 4
+      },
+      {
+        "domain": "MEV",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "No direct domain-specific evidence found",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 5
+      },
+      {
+        "domain": "RWA",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "No direct domain-specific evidence found",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 6
+      },
+      {
+        "domain": "ZK-IoV",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "matched_terms": [],
+        "evidence": "ZK-IoV requires direct evidence for both zero-knowledge cryptography and Internet-of-Vehicles/connected-vehicle technology",
+        "scoring_method": "weighted canonical phrase/term evidence ratio",
+        "rank": 7
+      }
+    ],
+    "source_research_domains": [
+      "RWA",
+      "DID",
+      "MEV",
+      "Stablecoins",
+      "ZK-IoV",
+      "DePIN"
+    ],
+    "primary_domain": null,
+    "secondary_domains": [],
+    "required_partners": null,
+    "deliverables": null,
+    "evaluation_criteria": null,
+    "research_context": {
+      "funding_call_id": "CALL-61221696587E",
+      "domain": "General",
+      "technology_themes": [
+        "distributed systems",
+        "networks",
+        "distributed ledgers decentralized exchanges"
+      ],
+      "funding_priorities": [],
+      "target_outcomes": [],
+      "investigation_questions": [
+        "What challenges or constraints does the call identify for distributed systems, networks, distributed ledgers decentralized exchanges?",
+        "What evidence, evaluation, or coordination gaps are described for distributed systems, networks, distributed ledgers decentralized exchanges?",
+        "Which existing initiatives or approaches does the call name, and what gaps does it say remain?"
+      ],
+      "inferred_challenges": [
+        "Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages"
+      ],
+      "evidence_refs": [
+        "https://research.stellar.org/research-grants"
+      ],
+      "inference_provenance": [
+        "funder_listed_research_topics"
+      ],
+      "confidence": "Low",
+      "research_intent": "research",
+      "research_intent_evidence": [
+        "The Stellar Development Foundation is soliciting proposals for scientific, technological, economic, and legal research advancing the foundation’s goals of financial inclusion, fast and inexpensive cross-border payments, efficient decentralized markets, and other beneficial applications of blockchain technology.",
+        "## Applying for a grant[​](https://research.stellar.org/research-grants#applying-for-a-grant \"Direct link to Applying for a grant\")",
+        "* One paragraph biography of principal investigator, including their current academic appointment and highlighting relevant research results and/or former students",
+        "* Statement of intent not to patent the results, including a brief description of the principal investigator’s track record in patenting or not patenting research"
+      ],
+      "domain_relevance": [
+        {
+          "domain": "Stablecoins",
+          "score": 0.625,
+          "raw_score": 2.5,
+          "matched_terms": [
+            "cross-border payments"
+          ],
+          "evidence": "1 domain-specific term(s) matched",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 1
+        },
+        {
+          "domain": "DID",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "No direct domain-specific evidence found",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 2
+        },
+        {
+          "domain": "DePIN",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "No direct domain-specific evidence found",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 3
+        },
+        {
+          "domain": "ESG",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "ESG requires a direct ESG-specific anchor term; 'new european bauhaus' alone needs a corroborating ESG term",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 4
+        },
+        {
+          "domain": "MEV",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "No direct domain-specific evidence found",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 5
+        },
+        {
+          "domain": "RWA",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "No direct domain-specific evidence found",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 6
+        },
+        {
+          "domain": "ZK-IoV",
+          "score": 0.0,
+          "raw_score": 0.0,
+          "matched_terms": [],
+          "evidence": "ZK-IoV requires direct evidence for both zero-knowledge cryptography and Internet-of-Vehicles/connected-vehicle technology",
+          "scoring_method": "weighted canonical phrase/term evidence ratio",
+          "rank": 7
+        }
+      ],
+      "selected_domains": []
+    },
+    "source_url": "https://research.stellar.org/research-grants",
+    "source_title": "Academic Research Grants | SDF Research",
+    "published_at": null,
+    "retrieved_at": "2026-12-06T05:56:00.235160+00:00",
+    "last_verified_at": "2026-12-06T05:56:00.235177+00:00",
+    "created_at": "2026-12-06T05:56:00.235160+00:00",
+    "problem": null,
+    "problem_signal": null,
+    "problem_type": "unresolved",
+    "problem_signal_status": "unresolved",
+    "problem_confidence": "None",
+    "problem_evidence": [],
+    "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+    "evidence": {
+      "source_url": "https://research.stellar.org/research-grants",
+      "source_title": "Academic Research Grants | SDF Research",
+      "eligibility": "To qualify, your institution must be a degree-granting institution whose primary mission is research or higher education, and your institution must be able to confirm that you are authorized to lead research (PI status).",
+      "application_url": "## Applying for a grant[​](https://research.stellar.org/research-grants#applying-for-a-grant \"Direct link to Applying for a grant\")",
+      "recurring_deadline": "The submission deadlines are March 31, June 30, September 30, and December 31."
+    },
+    "provenance_type": "observed_source_with_deterministic_extraction",
+    "matched_rif_domains": [
+      "Stablecoins"
+    ],
+    "selection_score": 0.99
+  }
+}

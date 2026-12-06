@@ -1,0 +1,125 @@
+# Grant: Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus
+
+        ## Problem Intelligence
+        **Selected Problem**: Neighbourhoods are currently planned for short and medium term, typically with a 5 to 10-year perspective [7] , often influenced by insufficient coordination with broader regional and national levels or changing political directions in local governance, for instance.
+        **Confidence**: Medium
+
+        ## Status
+        UPCOMING_CALL
+
+        ## Funding Body
+        EU Open and Forthcoming Funding Calls
+
+        ## Deadlines
+        Opening Date: 2027-05-05
+        Deadline: 2027-12-01
+
+        ## Funding Details
+        Amount: topic budget EUR 7,000,000; EU contribution per project EUR 3,500,000; expected grants 2 EUR
+        Duration: Unknown
+        Eligible Costs: Unknown
+
+        ## Requirements
+        Eligibility: Annex B of the Work Programme General Annexes (cited for eligibility by the topic conditions): To be eligible for funding, applicants must be established in one of the following countries: – the Member States of the European Union, including their outermost regions: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ire land, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. – the Overseas Countries and Territories (OCTs) linked to the Member States: Aruba (NL), Bonaire (NL), Curação (NL), French Polynesia (FR), French Southern and Antarctic Territories (FR), Greenland (DK), New Caledonia (FR), Saba (NL), Saint Barthélemy (FR), Sint Eustatius (NL), Sint Maarten (NL), St. Pierre and Miquelon (FR), Wallis and Futuna Islands (FR). – countries associated to Horizon Europe30; Albania, Arab Republic of Egypt, Armenia, Bosnia and Herzegovina, Canada, Faroe Islands, Georgia, Iceland, Israel, Kosov o31, Moldova, Montenegro, New Zealand, North Macedonia, Norway, Republic of Korea, Serbia, Switzerland, Tunisia, Türkiye, Ukraine, United Kingdom 32 . Unless otherwise provided for in the specific call/topic conditions, only legal entities forming a consortium are eligible to participate i n actions provided that the consortium includes, as beneficiaries, three legal entities independent from each other and each established in a different country as follows: – at least one independent legal entity established in a Member State; and – at least two other independent legal entities, each established in different Member States or Associated Countries.
+        Geography: Unknown
+        TRL: Unknown
+        Required Partners: Unknown
+
+        ## Evaluation & Deliverables
+        Evaluation Criteria: Unknown
+        Deliverables: Project results are expected to contribute to all of the following expected outcomes: Local stakeholders adopt long-term stewardship and participate [1] in anticipating and envisioning the long-term future [2] of their existing neighbourhoods [3] .
+
+        ## Problem Preview
+        Title: Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus
+Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+Status: Forthcoming
+Topic identifier: HORIZON-NEB-2027-01-BUSINESS-03
+Call identifier: HORIZON-NEB-2027-01
+Type of action: HORIZON-RIA HORIZON Research and Innovation Actions
+Opening Date: 2027-05-05T00:00:00.000+0000
+Deadline: 2027-12-01 (official topicDetails next deadline)
+Funding amount or budget: topic budget EUR 7,000,000; EU contribution per project EUR 3,500,000; expected grants 2
+Eligibility: Annex B of the Work Programme General Annexes (cited for eligibility by the topic conditions): To be eligible for funding, applicants must be established in one of the following countries: – the Member States of the European Union, including their outermost regions: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ire land, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. – the Overseas Countries and Territories (OCTs) linked to the Member States: Aruba (NL), Bonaire (NL), Curação (NL), French Polynesia (FR), French Southern and Antarctic Territories (FR), Greenland (DK), New Caledonia (FR), Saba (NL), Saint Barthélemy (FR), Sint Eustatius (NL), Sint Maarten (NL), St. Pierre and Miquelon (FR), Wallis and Futuna Islands (FR). – countries associated to Horizon Europe30; Albania, Arab Republic of Egypt, Armenia, Bosnia and Herzegovina, Canada, Faroe Islands, Georgia, Iceland, Israel, Kosov o31, Moldova, Montenegro, New Zealand, North Macedonia, Norway, Republic of Korea, Serbia, Switzerland, Tunisia, Türkiye, Ukraine, United Kingdom 32 . Unless otherwise provided for in the specific call/topic conditions, only legal entities forming a consortium are eligible to participate i n actions provided that the consortium includes, as beneficiaries, three legal entities independent from each other and each established in a different country as follows: – at least one independent legal entity established in a Member State; and – at least two other independent legal entities, each established in different Member States or Associated Countries.
+Description: Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Local stakeholders adopt long-term stewardship and participate [1] in anticipating and envisioning the long-term future [2] of their existing neighbourhoods [3] . Existing neighbourhoods are more resilient and can adapt to changing socioeconomic, cultural, demographic, and climatic conditions, challenges and needs. Scope: The New European Bauhaus (NEB) is redefining the way neighbourhoods across Europe and beyond are presently planned, designed, developed, and revitalised by fostering a new paradigm for sustainable [3] , inclusive [3] , and beautiful [3] living environments and lifestyles. Neighbourhoods are currently planned for short and medium term, typically with a 5 to 10-year perspective [7] , often influenced by insufficient coordination with broader regional and national levels or changing political directions in local governance, for instance. However, fundamental changes in socioeconomic, cultural, demographic, and/or climatic conditions can challenge the long-term [8] future resilience and adaptability of neighbourhoods. Concurrently, there is a need to include local stakeholders in anticipating and envisioning the long-term future of their existing neighbourhoods by anticipating their changing needs, circumstances, and preferences. Participatory foresight approaches can help address these challenges. Proposals are expected to address all of the following: Develop and validate a participatory foresight approach to inform the long-term planning, (re)design and development of existing neighbourhoods. The approach must cover at least the following: Analysis of socioeconomic, cultural, demographic and climate [9] conditions, long-term trends (e.g. population decline; shift in population composition and diversity; migration between urban, peri-urban, and rural areas; societal and aesthetic acceptance in neighbourhoods), as well as the drivers for those long-term changes in the targeted neighbourhoods. Development of scenarios and visions for potential futures for the neighbourhood, including objectives, measurable targets and packages of measures. This should include intergenerational fairness [3] perspectives that will have a major influence on neighbourhoods in the future. Use of co-creation [3] approaches to foster the participation of diverse local stakeholders (including marginalised or underrepresented groups as well as those in a vulnerable situation). Develop and validate the participatory foresight approach in at least three neighbourhoods in different Member States and/or Associated Countries. Provide recommendations to inform local authorities, decision makers, and the public on applying the participatory foresight approach. Proposals are expected to follow a participatory [3] and transdisciplinary [3] approach through the integration of different actors and disciplines. This topic requires the effective contribution of social sciences and humanities (SSH) [3] disciplines and the involvement of SSH experts, institutions, as well as the inclusion of relevant SSH expertise, in order to produce meaningful and significant effects enhancing the societal impact of the related research activities. In order to achieve the expected outcomes, international cooperation [15] is encouraged. Proposals are encouraged to exploit synergies with successful proposals from the topic ‘HORIZON-NEB-2027-01-PARTICIPATION-02: Intergenerational neighbourhoods and communities aligned with the New European Bauhaus’ and ‘HORIZON-CL2-2025-01-TRANSFO-10: Intergenerational fairness in the context of demographic change in the EU’ to avoid duplication and exploit opportunities for increased impact. Proposals are expected to allocate at least 0.8% of their budget for engaging with the Horizon Europe-funded 'New European Bauhaus hub for results and impact' to share their intermediate and final results, findings and learnings, as well as to contribute to impact assessment. [1] See definition of "participatory process" in the Glossary section of the NEB part of the HE WP26-27. [2] Long-term future assumes a timeframe of 20+ years here. [3] See definition in the Glossary section of the NEB part of the HE WP26-27. [4] See definition in the Glossary section of the NEB part of the HE WP26-27. [5] See definition in the Glossary section of the NEB part of the HE WP26-27. [6] See definition in the Glossary section of the NEB part of the HE WP26-27. [7] Regional Foundation, Neighborhood Planning: Strategies for Success , Regional Foundation website, accessed 29 September 2025, https://www.regionalfoundation.org/wp-content/uploads/2023/05/About-Neighborhood-Planning_RF_2023-06.pdf [8] Long-term assumes a timeframe of 20+ years here. [9] Including data provided by the European State of the Climate Report 2024. Copernicus, ‘European State of the Climate Report 2024’, 2025, https://climate.copernicus.eu/esotc/2024#:~:text=The%20ESOTC%20provides%20descriptions%20and%20analyses%20of%20climate,a%20focus%20on%20resilience%20of%20the%20built%20environment. [10] See definition in the Glossary section of the NEB part of the HE WP26-27. [11] See definition in the Glossary section of the NEB part of the HE WP26-27. [12] See definition in the Glossary section of the NEB part of the HE WP26-27. [13] See definition in the Glossary section of the NEB part of the HE WP26-27. [14] See definition in the Glossary section of the NEB part of the HE WP26-27. [15] International cooperation and participation of countries beyond EU Member States, associated countries, or third countries under the Horizon Europe programme.
+
+        ## Research Mission
+        Neighbourhoods are currently planned for short and medium term, typically with a 5 to 10-year perspective [7] , often influenced by insufficient coordination with broader regional and national levels or changing political directions in local governance, for instance.
+
+        ## Investigation Questions
+                - What challenges or constraints does the call identify for ESG?
+        - What evidence, evaluation, or coordination gaps are described for ESG?
+        - Which existing initiatives or approaches does the call name, and what gaps does it say remain?
+
+        ## Focus Area
+        ESG
+
+        ## Domain Relevance
+                - 1. ESG: 1.00 (climate, new european bauhaus)
+        - 2. DID: 0.00 (no direct evidence)
+        - 3. DePIN: 0.00 (no direct evidence)
+        - 4. MEV: 0.00 (no direct evidence)
+        - 5. RWA: 0.00 (no direct evidence)
+        - 6. Stablecoins: 0.00 (no direct evidence)
+        - 7. ZK-IoV: 0.00 (no direct evidence)
+
+        ## Keywords
+        #esg
+
+        ## Source Details
+        Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+        Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+        Source Type: Official EU Funding & Tenders Search API
+        Retrieved At: 2026-12-06T06:03:17.708000+00:00
+
+        ## Layer
+        Funding
+
+        ## Provenance
+        - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+        - Retrieved At: 2026-12-06T06:03:17.708000+00:00
+
+        ## Evidence Bundle
+        ### Evidence Snippets
+        - **status**: Opening Date: 2027
+        - **opening_date**: official EU topicDetails opening date: 2027-05-05T00:00:00.000+0000
+        - **deadline**: official EU topicDetails deadline: 2027-12-01 (official topicDetails next deadline)
+        - **funding_amount**: official EU topicDetails metadata: topic budget EUR 7,000,000; EU contribution per project EUR 3,500,000; expected grants 2
+        - **eligibility**: Official EU field topicDetails.conditions + cited Annex B: Annex B of the Work Programme General Annexes (cited for eligibility by the topic conditions): To be eligible for funding, applicants must be established in one of the following countries: – the Member States of the European Union, including their outermost regions: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ire land, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. – the Overseas Countries and Territories (OCTs) linked to the Member States: Aruba (NL), Bonaire (NL), Curação (NL), French Polynesia (FR), French Southern and Antarctic Territories (FR), Greenland (DK), New Caledonia (FR), Saba (NL), Saint Barthélemy (FR), Sint Eustatius (NL), Sint Maarten (NL), St. Pierre and Miquelon (FR), Wallis and Futuna Islands (FR). – countries associated to Horizon Europe30; Albania, Arab Republic of Egypt, Armenia, Bosnia and Herzegovina, Canada, Faroe Islands, Georgia, Iceland, Israel, Kosov o31, Moldova, Montenegro, New Zealand, North Macedonia, Norway, Republic of Korea, Serbia, Switzerland, Tunisia, Türkiye, Ukraine, United Kingdom 32 . Unless otherwise provided for in the specific call/topic conditions, only legal entities forming a consortium are eligible to participate i n actions provided that the consortium includes, as beneficiaries, three legal entities independent from each other and each established in a different country as follows: – at least one independent legal entity established in a Member State; and – at least two other independent legal entities, each established in different Member States or Associated Countries.
+        - **research_intent_provenance**: Official EU topicDetails type of action: Official EU type of action: HORIZON-RIA HORIZON Research and Innovation Actions
+        - **application_url**: Official EU Funding & Tenders topic-details submission landing page: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+        - **parent_call_identifier**: HORIZON-NEB-2027-01
+        - **source_status**: Forthcoming
+        - **source_status_provenance**: Official EU Funding & Tenders topicDetails document (per-action status), cross-checked against the public Search API
+        - **status_cross_check**: Search API status '31094501'; official topicDetails action status 'Forthcoming'
+        - **eligibility_provenance**: Official EU topicDetails document https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-neb-2027-01-business-03.json; eligibility annex https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-15-general-annexes_horizon-2026-2027_en.pdf
+
+        ## Shared Metadata
+        - Agent: funding
+        - Title: Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus
+        - Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+        - Funding Call Id: HORIZON-NEB-2027-01-BUSINESS-03
+        - Layer: Funding
+        - Research Area: ESG
+        - Run Id: cycle-20261206
+
+        ## Agent-Specific Body
+        - Funding Body: EU Open and Forthcoming Funding Calls
+        - Opportunity Type: FUNDING_CALL
+        - Funding Amount: topic budget EUR 7,000,000; EU contribution per project EUR 3,500,000; expected grants 2
+        - Evaluation Criteria: Unknown
+
+        ## Raw Content
+        Title: Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus
+Official detail URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03
+Status: Forthcoming
+Topic identifier: HORIZON-NEB-2027-01-BUSINESS-03
+Call identifier: HORIZON-NEB-2027-01
+Type of action: HORIZON-RIA HORIZON Research and Innovation Actions
+Opening Date: 2027-05-05T00:00:00.000+0000
+Deadline: 2027-12-01 (official topicDetails next deadline)
+Funding amount or budget: topic budget EUR 7,000,000; EU contribution per project EUR 3,500,000; expected grants 2
+Eligibility: Annex B of the Work Programme General Annexes (cited for eligibility by the topic conditions): To be eligible for funding, applicants must be established in one of the following countries: – the Member States of the European Union, including their outermost regions: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ire land, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. – the Overseas Countries and Territories (OCTs) linked to the Member States: Aruba (NL), Bonaire (NL), Curação (NL), French Polynesia (FR), French Southern and Antarctic Territories (FR), Greenland (DK), New Caledonia (FR), Saba (NL), Saint Barthélemy (FR), Sint Eustatius (NL), Sint Maarten (NL), St. Pierre and Miquelon (FR), Wallis and Futuna Islands (FR). – countries associated to Horizon Europe30; Albania, Arab Republic of Egypt, Armenia, Bosnia and Herzegovina, Canada, Faroe Islands, Georgia, Iceland, Israel, Kosov o31, Moldova, Montenegro, New Zealand, North Macedonia, Norway, Republic of Korea, Serbia, Switzerland, Tunisia, Türkiye, Ukraine, United Kingdom 32 . Unless otherwise provided for in the specific call/topic conditions, only legal entities forming a consortium are eligible to participate i n actions provided that the consortium includes, as beneficiaries, three legal entities independent from each other and each established in a different country as follows: – at least one independent legal entity established in a Member State; and – at least two other independent legal entities, each established in different Member States or Associated Countries.
+Description: Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Local stakeholders adopt long-term stewardship and participate [1] in anticipating and envisioning the long-term future [2] of their existing neighbourhoods [3] . Existing neighbourhoods are more resilient and can adapt to changing socioeconomic, cultural, demographic, and climatic conditions, challenges and needs. Scope: The New European Bauhaus (NEB) is redefining the way neighbourhoods across Europe and beyond are presently planned, designed, developed, and revitalised by fostering a new paradigm for sustainable [3] , inclusive [3] , and beautiful [3] living environments and lifestyles. Neighbourhoods are currently planned for short and medium term, typically with a 5 to 10-year perspective [7] , often influenced by insufficient coordination with broader regional and national levels or changing political directions in local governance, for instance. However, fundamental changes in socioeconomic, cultural, demographic, and/or climatic conditions can challenge the long-term [8] future resilience and adaptability of neighbourhoods. Concurrently, there is a need to include local stakeholders in anticipating and envisioning the long-term future of their existing neighbourhoods by anticipating their changing needs, circumstances, and preferences. Participatory foresight approaches can help address these challenges. Proposals are expected to address all of the following: Develop and validate a participatory foresight approach to inform the long-term planning, (re)design and development of existing neighbourhoods. The approach must cover at least the following: Analysis of socioeconomic, cultural, demographic and climate [9] conditions, long-term trends (e.g. population decline; shift in population composition and diversity; migration between urban, peri-urban, and rural areas; societal and aesthetic acceptance in neighbourhoods), as well as the drivers for those long-term changes in the targeted neighbourhoods. Development of scenarios and visions for potential futures for the neighbourhood, including objectives, measurable targets and packages of measures. This should include intergenerational fairness [3] perspectives that will have a major influence on neighbourhoods in the future. Use of co-creation [3] approaches to foster the participation of diverse local stakeholders (including marginalised or underrepresented groups as well as those in a vulnerable situation). Develop and validate the participatory foresight approach in at least three neighbourhoods in different Member States and/or Associated Countries. Provide recommendations to inform local authorities, decision makers, and the public on applying the participatory foresight approach. Proposals are expected to follow a participatory [3] and transdisciplinary [3] approach through the integration of different actors and disciplines. This topic requires the effective contribution of social sciences and humanities (SSH) [3] disciplines and the involvement of SSH experts, institutions, as well as the inclusion of relevant SSH expertise, in order to produce meaningful and significant effects enhancing the societal impact of the related research activities. In order to achieve the expected outcomes, international cooperation [15] is encouraged. Proposals are encouraged to exploit synergies with successful proposals from the topic ‘HORIZON-NEB-2027-01-PARTICIPATION-02: Intergenerational neighbourhoods and communities aligned with the New European Bauhaus’ and ‘HORIZON-CL2-2025-01-TRANSFO-10: Intergenerational fairness in the context of demographic change in the EU’ to avoid duplication and exploit opportunities for increased impact. Proposals are expected to allocate at least 0.8% of their budget for engaging with the Horizon Europe-funded 'New European Bauhaus hub for results and impact' to share their intermediate and final results, findings and learnings, as well as to contribute to impact assessment. [1] See definition of "participatory process" in the Glossary section of the NEB part of the HE WP26-27. [2] Long-term future assumes a timeframe of 20+ years here. [3] See definition in the Glossary section of the NEB part of the HE WP26-27. [4] See definition in the Glossary section of the NEB part of the HE WP26-27. [5] See definition in the Glossary section of the NEB part of the HE WP26-27. [6] See definition in the Glossary section of the NEB part of the HE WP26-27. [7] Regional Foundation, Neighborhood Planning: Strategies for Success , Regional Foundation website, accessed 29 September 2025, https://www.regionalfoundation.org/wp-content/uploads/2023/05/About-Neighborhood-Planning_RF_2023-06.pdf [8] Long-term assumes a timeframe of 20+ years here. [9] Including data provided by the European State of the Climate Report 2024. Copernicus, ‘European State of the Climate Report 2024’, 2025, https://climate.copernicus.eu/esotc/2024#:~:text=The%20ESOTC%20provides%20descriptions%20and%20analyses%20of%20climate,a%20focus%20on%20resilience%20of%20the%20built%20environment. [10] See definition in the Glossary section of the NEB part of the HE WP26-27. [11] See definition in the Glossary section of the NEB part of the HE WP26-27. [12] See definition in the Glossary section of the NEB part of the HE WP26-27. [13] See definition in the Glossary section of the NEB part of the HE WP26-27. [14] See definition in the Glossary section of the NEB part of the HE WP26-27. [15] International cooperation and participation of countries beyond EU Member States, associated countries, or third countries under the Horizon Europe programme.
+
+        ## Tags
+        #Funding #Blockchain #esg
