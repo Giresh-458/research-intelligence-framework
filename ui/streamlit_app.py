@@ -462,12 +462,14 @@ def _workflow_html(data: Any, *, now: Any = None) -> str:
                 meta = f"kept {kept}"
                 # sources_done counts pages read (crawling follows links), so it
                 # can exceed the number of configured sources.
+                pages = f"{done_n} page{'' if done_n == 1 else 's'}"
+                sources = f"{total_n} source{'' if total_n == 1 else 's'}"
                 if done_n and total_n:
-                    meta += f" · {done_n} pages from {total_n} sources"
+                    meta += f" · {pages} from {sources}"
                 elif done_n:
-                    meta += f" · {done_n} pages"
+                    meta += f" · {pages}"
                 elif total_n:
-                    meta += f" · {total_n} sources"
+                    meta += f" · {sources}"
             elif status == "running":
                 done_n = int(agent.get("sources_done") or 0)
                 total_n = int(agent.get("sources_total") or 0)
