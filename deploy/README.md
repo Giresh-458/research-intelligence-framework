@@ -66,6 +66,9 @@ daily at 02:17 UTC and on demand (**Actions → RIF cycle (cloud) → Run workfl
 - `outputs/` (cycle state, source registry, ledgers) is kept between runs with
   `actions/cache`, so an interrupted cycle resumes on the next run. Logs are
   uploaded as a run artifact for 14 days.
+- Every daily cycle refetches every source (`RIF_CYCLE_FORCE_REFRESH=1`). The
+  weekly/monthly `fetch_frequency` in `sources/` assumes week-long cycles; with a
+  new cycle each day, following it would leave most cycles nearly empty.
 - Secrets: `OPENALEX_API_KEY` (recommended), `GROQ_API_KEY` (optional).
 
 Do not run the lab-server timers at the same time: both would push snapshots for

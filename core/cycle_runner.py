@@ -11,6 +11,7 @@ agents are skipped, so a restart continues instead of starting over.
 from __future__ import annotations
 
 import json
+import os
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, Callable
@@ -41,6 +42,17 @@ from core.mission_gate import relevance as mission_relevance
 
 FUNDING_RELATIVE = Path("intermediate") / "funding"
 CONTEXTS_RELATIVE = Path("workflow") / "funding_contexts.json"
+
+
+def force_refresh_each_cycle() -> bool:
+    """``RIF_CYCLE_FORCE_REFRESH=1``: every cycle refetches every source.
+
+    Sources carry a weekly or monthly ``fetch_frequency``, and a cycle only shows
+    the evidence it fetched itself. That fits a cycle that lasts a week; the cloud
+    runner instead completes one cycle per day, so without this the cycles after
+    the first would skip most sources and show almost no findings.
+    """
+    return os.environ.get("RIF_CYCLE_FORCE_REFRESH", "").strip().lower() in {"1", "true", "yes", "on"}
 
 
 def cycle_run_id(cycle: Cycle) -> str:
@@ -80,8 +92,9 @@ def run_funding(cycle: Cycle, *, sources_path: str = "sources/funding_sources.ya
         "output_dir": str(root / FUNDING_RELATIVE),
         "run_id": run_id,
         # A cycle crawls for days: do not force a full refetch on every day, or
-        # day 2 would repeat day 1's work instead of continuing it.
-        "force_refresh": not scheduled_refresh,
+        # day 2 would repeat day 1's work instead of continuing it (unless every
+        # cycle is meant to start fresh, see force_refresh_each_cycle).
+        "force_refresh": (not scheduled_refresh) or force_refresh_each_cycle(),
         "require_domain_mappings": True,
     }
     cycle.mark("funding", "running", "scanning configured sources")
@@ -222,7 +235,7 @@ def run_collect(cycle: Cycle, agent_names: list[str] | None = None) -> dict[str,
                 "analysis_mode": "collect_only",
                 "run_id": run_id,
                 "pipeline_run_dir": str(root),
-                "force_refresh": False,
+                "force_refresh": force_refresh_each_cycle(),
                 "allow_llm_refinement": False,
                 "allow_llm_analysis": False,
             },

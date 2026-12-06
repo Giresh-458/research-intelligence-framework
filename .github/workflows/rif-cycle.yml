@@ -26,6 +26,9 @@ jobs:
       PYTHONUTF8: "1"
       # Do not start a second cycle in the same run after one completes.
       RIF_CYCLE_COOLDOWN_MINUTES: "120"
+      # One cycle per day: refetch every source each cycle instead of following
+      # the weekly/monthly fetch_frequency, which assumes week-long cycles.
+      RIF_CYCLE_FORCE_REFRESH: "1"
       OLLAMA_HOST: http://127.0.0.1:11434
       OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       # Optional: used only when the local Ollama request fails.
