@@ -166,14 +166,14 @@ Matched solicitation identifier: PA-27-101
         Source: https://www.sbir.gov/topics/12566
         Application URL: https://simpler.grants.gov/opportunity/a44b38f2-6d15-4b5b-b1df-788a730bb203
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T06:02:31.006927+00:00
+        Retrieved At: 2026-12-06T10:35:13.456854+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/12566
-        - Retrieved At: 2026-12-06T06:02:31.006927+00:00
+        - Retrieved At: 2026-12-06T10:35:13.456854+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -188,7 +188,7 @@ Matched solicitation identifier: PA-27-101
         - Funding Call Id: PA-27-101
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206
+        - Run Id: cycle-20261206-1
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics

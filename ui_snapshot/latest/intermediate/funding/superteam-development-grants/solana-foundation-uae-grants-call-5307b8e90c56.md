@@ -62,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/united-arab-emirates)
+This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/uae)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -161,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T05:58:52.928591+00:00
+        Retrieved At: 2026-12-06T10:32:15.872692+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
-        - Retrieved At: 2026-12-06T05:58:52.928591+00:00
+        - Retrieved At: 2026-12-06T10:32:15.872692+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -182,7 +182,7 @@ About
         - Funding Call Id: CALL-5307B8E90C56
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206
+        - Run Id: cycle-20261206-1
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -223,7 +223,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/united-arab-emirates)
+This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/uae)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT

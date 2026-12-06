@@ -69,14 +69,14 @@ Description: Expected Outcome: Innovative advanced materials designed for circul
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-06
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46830?topic=HORIZON-CL4-2027-01-MAT-PROD-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-06T06:03:59.859172+00:00
+        Retrieved At: 2026-12-06T10:36:37.726466+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-06
-        - Retrieved At: 2026-12-06T06:03:59.859172+00:00
+        - Retrieved At: 2026-12-06T10:36:37.726466+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -101,7 +101,7 @@ Description: Expected Outcome: Innovative advanced materials designed for circul
         - Funding Call Id: HORIZON-CL4-2027-01-MAT-PROD-06
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261206
+        - Run Id: cycle-20261206-1
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

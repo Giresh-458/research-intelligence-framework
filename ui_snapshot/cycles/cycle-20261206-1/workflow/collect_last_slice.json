@@ -1,0 +1,20 @@
+{
+  "run_id": "cycle-20261206-1",
+  "agents_run": [
+    "company",
+    "data_availability",
+    "expert",
+    "failure",
+    "hackathon",
+    "investment",
+    "lab",
+    "literature",
+    "opensource",
+    "practitioner",
+    "regulation"
+  ],
+  "agents_finished": 11,
+  "agents_remaining": [],
+  "agents_given_up": [],
+  "artifact_audit_status": "passed"
+}

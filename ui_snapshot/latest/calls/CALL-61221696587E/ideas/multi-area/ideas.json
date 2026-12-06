@@ -19,8 +19,8 @@
     "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
     "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
     "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Stellar Horizon API Endpoints.",
-    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
-    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-7dccfaa682c7ac29.md",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-b20a2f9d96caf9ca.md",
     "supporting_layers": [
       "DataAvailability"
     ],
@@ -110,8 +110,8 @@
     "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
     "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
     "likely_collaborators": "Not identified: the cited evidence does not name authors or organisations.",
-    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-release-commits-can-now-keep-gitmodules-pointed-at-the-public.md",
-    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-eb0fb581a6081787.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261205/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-release-commits-can-now-keep-gitmodules-pointed-at-the-public.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-eb0fb581a6081787.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md",
     "supporting_layers": [
       "OpenSource",
       "Practitioner"

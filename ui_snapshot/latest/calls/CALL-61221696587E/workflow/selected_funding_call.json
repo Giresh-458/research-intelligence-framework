@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261206",
+  "run_id": "cycle-20261206-1",
   "selected": {
     "funding_body": "Stellar Academic Research Grants",
     "program_name": "Academic Research Grants",
@@ -205,16 +205,16 @@
     "source_url": "https://research.stellar.org/research-grants",
     "source_title": "Academic Research Grants | SDF Research",
     "published_at": null,
-    "retrieved_at": "2026-12-06T05:56:00.235160+00:00",
-    "last_verified_at": "2026-12-06T05:56:00.235177+00:00",
-    "created_at": "2026-12-06T05:56:00.235160+00:00",
+    "retrieved_at": "2026-12-06T10:29:34.846404+00:00",
+    "last_verified_at": "2026-12-06T10:29:34.846420+00:00",
+    "created_at": "2026-12-06T10:29:34.846404+00:00",
     "problem": null,
     "problem_signal": null,
     "problem_type": "unresolved",
     "problem_signal_status": "unresolved",
     "problem_confidence": "None",
     "problem_evidence": [],
-    "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+    "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
     "evidence": {
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",

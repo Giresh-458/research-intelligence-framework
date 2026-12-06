@@ -170,14 +170,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-usa-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T05:58:51.028436+00:00
+        Retrieved At: 2026-12-06T10:32:13.996234+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-usa-grants
-        - Retrieved At: 2026-12-06T05:58:51.028436+00:00
+        - Retrieved At: 2026-12-06T10:32:13.996234+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -191,7 +191,7 @@ About
         - Funding Call Id: CALL-ECAA3CF7425C
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206
+        - Run Id: cycle-20261206-1
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
