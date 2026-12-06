@@ -368,6 +368,11 @@ def run_downstream(cycle: Cycle, *, max_calls_per_slice: int = 2) -> dict[str, A
 
     remaining = cycle.pending_calls(call_ids)
     if progress is not None:
+        # The Pipeline page shows "kept N" per agent from the progress file; total
+        # what each agent kept across every call processed so far (this slice and
+        # earlier ones).
+        for agent_name, kept in _kept_counts_for_calls(root, call_ids).items():
+            progress.set_agent_kept(agent_name, kept)
         status = "running" if remaining else "done"
         for stage_id in ("relevance_gate", "synthesis", "ideas", "proposals"):
             progress.stage(stage_id, status)
@@ -486,6 +491,28 @@ def _apply_agent_kept_records(call_root: Path, records: list[dict[str, Any]]) ->
 
     counts = Counter(str(record.get("agent_name") or "") for record in records if isinstance(record, dict))
     atomic_write_json(call_root / "workflow" / "agent_kept.json", dict(counts))
+
+
+def _kept_counts_for_calls(root: Path, call_ids: list[str]) -> dict[str, int]:
+    """Sum each call's ``agent_kept.json`` into one count per agent."""
+    from collections import Counter
+
+    totals: Counter[str] = Counter()
+    for call_id in call_ids:
+        path = root / "calls" / str(call_id) / "workflow" / "agent_kept.json"
+        try:
+            counts = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(counts, dict):
+            continue
+        for agent_name, kept in counts.items():
+            try:
+                totals[str(agent_name)] += max(int(kept), 0)
+            except (TypeError, ValueError):
+                continue
+    totals.pop("", None)
+    return dict(totals)
 
 
 # ----------------------------------------------------------------------- report
