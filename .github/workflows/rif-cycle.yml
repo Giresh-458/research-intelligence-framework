@@ -33,12 +33,12 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Check out main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -58,7 +58,7 @@ jobs:
         run: echo "name=$(sed -n 's/^model:[[:space:]]*//p' config.yaml | head -1 | tr -d "\"' ")" >> "$GITHUB_OUTPUT"
 
       - name: Restore the Ollama model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.ollama/models
           key: ollama-${{ steps.model.outputs.name }}
@@ -73,7 +73,7 @@ jobs:
           ollama list
 
       - name: Restore pipeline state
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: outputs
           key: rif-outputs-${{ github.run_id }}
@@ -94,14 +94,14 @@ jobs:
 
       - name: Save pipeline state
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: outputs
           key: rif-outputs-${{ github.run_id }}
 
       - name: Upload logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rif-cycle-logs-${{ github.run_id }}
           path: |
