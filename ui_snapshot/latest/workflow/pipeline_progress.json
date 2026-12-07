@@ -1,9 +1,9 @@
 {
-  "run_id": "cycle-20261206-1",
+  "run_id": "cycle-20261207",
   "status": "completed",
-  "started_at": "2026-12-06T10:28:35.511796+00:00",
-  "updated_at": "2026-12-06T10:53:05.648363+00:00",
-  "ended_at": "2026-12-06T10:53:05.648353+00:00",
+  "started_at": "2026-12-07T11:40:27.359662+00:00",
+  "updated_at": "2026-12-07T12:04:43.097726+00:00",
+  "ended_at": "2026-12-07T12:04:43.097718+00:00",
   "stopped_at": null,
   "detail": "cycle report written",
   "stages": [
@@ -11,56 +11,56 @@
       "id": "funding",
       "label": "Funding",
       "status": "done",
-      "started_at": "2026-12-06T10:28:35.512621+00:00",
-      "ended_at": "2026-12-06T10:53:05.644051+00:00",
+      "started_at": "2026-12-07T11:40:27.360304+00:00",
+      "ended_at": "2026-12-07T12:04:43.095166+00:00",
       "detail": "1 valid call(s)"
     },
     {
       "id": "call_gate",
       "label": "Call gate",
       "status": "done",
-      "started_at": "2026-12-06T10:37:58.959761+00:00",
-      "ended_at": "2026-12-06T10:53:05.644691+00:00",
+      "started_at": "2026-12-07T11:49:07.776961+00:00",
+      "ended_at": "2026-12-07T12:04:43.095597+00:00",
       "detail": ""
     },
     {
       "id": "collection",
       "label": "Collector agents",
       "status": "done",
-      "started_at": "2026-12-06T10:37:58.960367+00:00",
-      "ended_at": "2026-12-06T10:53:05.645318+00:00",
+      "started_at": "2026-12-07T11:49:07.777259+00:00",
+      "ended_at": "2026-12-07T12:04:43.095968+00:00",
       "detail": "11 agent(s) finished (10 produced evidence)"
     },
     {
       "id": "relevance_gate",
       "label": "Relevance gate",
       "status": "done",
-      "started_at": "2026-12-06T10:49:46.366814+00:00",
-      "ended_at": "2026-12-06T10:53:05.645899+00:00",
+      "started_at": "2026-12-07T12:02:38.250464+00:00",
+      "ended_at": "2026-12-07T12:04:43.096316+00:00",
       "detail": "1 call(s) pending"
     },
     {
       "id": "synthesis",
       "label": "Synthesis",
       "status": "done",
-      "started_at": "2026-12-06T10:53:04.655690+00:00",
-      "ended_at": "2026-12-06T10:53:05.646478+00:00",
+      "started_at": "2026-12-07T12:04:42.354294+00:00",
+      "ended_at": "2026-12-07T12:04:43.096636+00:00",
       "detail": ""
     },
     {
       "id": "ideas",
       "label": "Ideas",
       "status": "done",
-      "started_at": "2026-12-06T10:53:04.656311+00:00",
-      "ended_at": "2026-12-06T10:53:05.647122+00:00",
+      "started_at": "2026-12-07T12:04:42.354610+00:00",
+      "ended_at": "2026-12-07T12:04:43.096954+00:00",
       "detail": ""
     },
     {
       "id": "proposals",
       "label": "Proposals",
       "status": "done",
-      "started_at": "2026-12-06T10:53:04.656899+00:00",
-      "ended_at": "2026-12-06T10:53:05.647698+00:00",
+      "started_at": "2026-12-07T12:04:42.354911+00:00",
+      "ended_at": "2026-12-07T12:04:43.097271+00:00",
       "detail": ""
     }
   ],
@@ -96,7 +96,7 @@
       "name": "regulation",
       "label": "Regulation",
       "status": "done",
-      "sources_done": 16,
+      "sources_done": 19,
       "sources_total": 21,
       "kept": 0,
       "reason": ""
@@ -114,7 +114,7 @@
       "name": "practitioner",
       "label": "Practitioner",
       "status": "done",
-      "sources_done": 32,
+      "sources_done": 34,
       "sources_total": 15,
       "kept": 2,
       "reason": ""
@@ -132,7 +132,7 @@
       "name": "failure",
       "label": "Failure",
       "status": "done",
-      "sources_done": 23,
+      "sources_done": 21,
       "sources_total": 12,
       "kept": 0,
       "reason": ""

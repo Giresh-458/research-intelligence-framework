@@ -46,13 +46,13 @@ Not yet determined: the cited evidence does not name the datasets this direction
 Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Stellar Horizon API Endpoints.
 
 ## Based On
-/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md
+/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md
 
 ## Supporting Layers
 DataAvailability
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-b20a2f9d96caf9ca.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-b20a2f9d96caf9ca.md
 
 ## Confidence
 Unassessed

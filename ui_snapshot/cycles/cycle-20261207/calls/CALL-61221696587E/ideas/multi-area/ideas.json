@@ -1,0 +1,192 @@
+[
+  {
+    "title": "Stablecoins research idea: Any operation that would cause an account to be unable to satisfy...",
+    "problem": "Any operation that would cause an account to be unable to satisfy its obligations — such as sending away too much balance — will fail.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint",
+    "layer": "Idea",
+    "research_area": "Stablecoins",
+    "why_important": "This synthesis draws on 1 clustered signal(s) from 1 independent source(s) across 1 layer(s). It rests on a single source and is not repeated evidence.",
+    "existing_solutions": "Observed solution/activity signals include evaluation support, with activity associated with Stellar Horizon API Endpoints. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
+    "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Any operation that would cause an account to be unable to satisfy its obligations — such as sending away too much balance — will fail.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
+    "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Stellar Horizon API Endpoints.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-b20a2f9d96caf9ca.md",
+    "supporting_layers": [
+      "DataAvailability"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Stablecoins",
+      "#layer-dataavailability"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": false,
+        "testable_hypothesis": true,
+        "measurable_experiment": false,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 0.667,
+      "ready_for_proposal": false,
+      "ready_for_external_review": false,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "Emergence and the Realist Account of Cause",
+            "url": "https://openalex.org/W2000281377",
+            "authors": [
+              "Dave Elder‐Vass"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Assignment, Sequencing, and Comparison: An Account of the Operations Underlying Conscious Motion",
+            "url": "https://openalex.org/W7212416384",
+            "authors": [
+              "Orion Simerl"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "The 2003 Iraq War: Operations, Causes, and Consequences",
+            "url": "https://openalex.org/W2326919091",
+            "authors": [
+              "Youssef Bassil"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  },
+  {
+    "title": "Unscoped research idea: Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while...",
+    "problem": "Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while their env commits are still only in `internal-soroban-env`, but local builds then fail until the env is public.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://github.com/stellar/stellar-core",
+    "layer": "Idea",
+    "research_area": "Unscoped",
+    "why_important": "This synthesis draws on 3 clustered signal(s) from 2 independent source(s) across 2 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem.",
+    "existing_solutions": "Observed solution/activity signals include practitioner pain point, with activity associated with Unknown. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
+    "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while their env commits are still only in `internal-soroban-env`, but local builds then fail until the env is public.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
+    "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Not identified: the cited evidence does not name authors or organisations.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-release-commits-can-now-keep-gitmodules-pointed-at-the-public.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-a2e46617cf86d3ae.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md",
+    "supporting_layers": [
+      "OpenSource",
+      "Practitioner"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Unscoped",
+      "#layer-opensource",
+      "#layer-practitioner"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": false,
+        "testable_hypothesis": true,
+        "measurable_experiment": false,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 0.667,
+      "ready_for_proposal": false,
+      "ready_for_external_review": false,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "PyRadar: Towards Automatically Retrieving and Validating Source Code Repository Information for PyPI Packages",
+            "url": "https://openalex.org/W4400581974",
+            "authors": [
+              "Kai Gao",
+              "Weiwei Xu",
+              "Wenhao Yang",
+              "Minghui Zhou"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Adapting Installation Instructions in Rapidly Evolving Software Ecosystems",
+            "url": "https://openalex.org/W4408565093",
+            "authors": [
+              "Haoyu Gao",
+              "Christoph Treude",
+              "Mansooreh Zahedi"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "An Empirical Study of Dotfiles Repositories Containing User-Specific Configuration Files",
+            "url": "https://openalex.org/W4407012629",
+            "authors": [
+              "Wenhan Zhu",
+              "Michael W. Godfrey"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  }
+]

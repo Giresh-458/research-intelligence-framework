@@ -30,31 +30,7 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        [![Solana Foundation](https://solana.org/pages/branding/logotype/logo.svg)](https://solana.org/)
-☰
-  * [About](https://solana.org/about)
-  * [Delegation Program](https://solana.org/delegation-program)
-    * [Overview](https://solana.org/delegation-program)
-    * [Participant Statuses](https://solana.org/validators-search)
-    * [Delegation Criteria](https://solana.org/delegation-criteria)
-    * [Dashboard](https://solana.org/delegation-dashboard)
-    * [FAQ](https://solana.org/faq)
-  * [Grants and Funding](https://solana.org/grants-funding)
-  * Turn on dark theme
-
-
-  * [About](https://solana.org/about)
-  * [Delegation Program](https://solana.org/delegation-program)
-    * [Overview](https://solana.org/delegation-program)
-    * [Participant Statuses](https://solana.org/validators-search)
-    * [Delegation Criteria](https://solana.org/delegation-criteria)
-    * [Dashboard](https://solana.org/delegation-dashboard)
-    * [FAQ](https://solana.org/faq)
-  * [Grants and Funding](https://solana.org/grants-funding)
-  * Turn on dark theme
-
-
-# Grants and Funding
+        # Grants and Funding
 Learn more about different grant and funding opportunities within the Solana ecosystem.
 [Foundation Grants](https://airtable.com/app683f1deSq018D4/pagPjvaFp8VZsSD3A/form)[Browse RFPs](https://airtable.com/apppDmK2Pin9WX8jV/shrR0uMKu4N57TGW7/tbli2ERM3sdhyHJYB)[Ecosystem Funding](https://solana.org/grants-funding#ecosystem_funding)
 * **500+** projects funded
@@ -174,14 +150,14 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         Source: https://solana.org/grants-funding
         Application URL: https://solana.org/grants-funding#how_to_apply
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T10:29:37.563181+00:00
+        Retrieved At: 2026-12-07T11:41:16.180500+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://solana.org/grants-funding
-        - Retrieved At: 2026-12-06T10:29:37.563181+00:00
+        - Retrieved At: 2026-12-07T11:41:16.180500+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -195,7 +171,7 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         - Funding Call Id: CALL-141B86F3E91D
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: Solana Grants and Funding
@@ -204,31 +180,7 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        [![Solana Foundation](https://solana.org/pages/branding/logotype/logo.svg)](https://solana.org/)
-☰
-  * [About](https://solana.org/about)
-  * [Delegation Program](https://solana.org/delegation-program)
-    * [Overview](https://solana.org/delegation-program)
-    * [Participant Statuses](https://solana.org/validators-search)
-    * [Delegation Criteria](https://solana.org/delegation-criteria)
-    * [Dashboard](https://solana.org/delegation-dashboard)
-    * [FAQ](https://solana.org/faq)
-  * [Grants and Funding](https://solana.org/grants-funding)
-  * Turn on dark theme
-
-
-  * [About](https://solana.org/about)
-  * [Delegation Program](https://solana.org/delegation-program)
-    * [Overview](https://solana.org/delegation-program)
-    * [Participant Statuses](https://solana.org/validators-search)
-    * [Delegation Criteria](https://solana.org/delegation-criteria)
-    * [Dashboard](https://solana.org/delegation-dashboard)
-    * [FAQ](https://solana.org/faq)
-  * [Grants and Funding](https://solana.org/grants-funding)
-  * Turn on dark theme
-
-
-# Grants and Funding
+        # Grants and Funding
 Learn more about different grant and funding opportunities within the Solana ecosystem.
 [Foundation Grants](https://airtable.com/app683f1deSq018D4/pagPjvaFp8VZsSD3A/form)[Browse RFPs](https://airtable.com/apppDmK2Pin9WX8jV/shrR0uMKu4N57TGW7/tbli2ERM3sdhyHJYB)[Ecosystem Funding](https://solana.org/grants-funding#ecosystem_funding)
 * **500+** projects funded

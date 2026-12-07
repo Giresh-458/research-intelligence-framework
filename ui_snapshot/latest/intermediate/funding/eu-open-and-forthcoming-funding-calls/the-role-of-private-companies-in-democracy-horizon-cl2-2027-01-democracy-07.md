@@ -69,14 +69,14 @@ Description: Expected Outcome: Projects should contribute to all of the followin
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-07
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-07
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-06T10:36:58.567523+00:00
+        Retrieved At: 2026-12-07T11:48:15.769408+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-07
-        - Retrieved At: 2026-12-06T10:36:58.567523+00:00
+        - Retrieved At: 2026-12-07T11:48:15.769408+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Projects should contribute to all of the followin
         - Funding Call Id: HORIZON-CL2-2027-01-DEMOCRACY-07
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

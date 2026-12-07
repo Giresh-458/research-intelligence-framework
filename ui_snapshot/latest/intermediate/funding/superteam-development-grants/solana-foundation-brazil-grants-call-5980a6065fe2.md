@@ -154,20 +154,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #infrastructure #decision #network
+        #infrastructure #decision #climate
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/solana-foundation-brazil-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T10:32:16.018547+00:00
+        Retrieved At: 2026-12-07T11:43:18.280256+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-brazil-grants
-        - Retrieved At: 2026-12-06T10:32:16.018547+00:00
+        - Retrieved At: 2026-12-07T11:43:18.280256+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +181,7 @@ About
         - Funding Call Id: CALL-5980A6065FE2
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -296,4 +296,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #infrastructure #decision #network
+        #Funding #general #infrastructure #decision #climate

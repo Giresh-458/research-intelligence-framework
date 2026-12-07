@@ -67,14 +67,14 @@ Description: Expected Outcome: In support to the implementation of the EU Adapta
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-06T10:36:56.678826+00:00
+        Retrieved At: 2026-12-07T11:48:13.613412+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-01
-        - Retrieved At: 2026-12-06T10:36:56.678826+00:00
+        - Retrieved At: 2026-12-07T11:48:13.613412+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -98,7 +98,7 @@ Description: Expected Outcome: In support to the implementation of the EU Adapta
         - Funding Call Id: HORIZON-MISS-2027-01-CLIMA-01
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

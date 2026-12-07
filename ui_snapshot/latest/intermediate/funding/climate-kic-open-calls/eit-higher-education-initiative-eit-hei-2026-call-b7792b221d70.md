@@ -72,14 +72,14 @@ Applications are now open for the EIT Higher Education Initiative (EIT HEI) call
         Source: https://www.climate-kic.org/open-call/eit-higher-education-initiative-eit-hei-2026/
         Application URL: https://www.climate-kic.org/open-call/eit-higher-education-initiative-eit-hei-2026/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2026-12-06T10:33:36.136655+00:00
+        Retrieved At: 2026-12-07T11:44:29.978034+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/eit-higher-education-initiative-eit-hei-2026/
-        - Retrieved At: 2026-12-06T10:33:36.136655+00:00
+        - Retrieved At: 2026-12-07T11:44:29.978034+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -93,7 +93,7 @@ Applications are now open for the EIT Higher Education Initiative (EIT HEI) call
         - Funding Call Id: CALL-B7792B221D70
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls

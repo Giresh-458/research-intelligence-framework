@@ -4,9 +4,9 @@
 Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while their env commits are still only in `internal-soroban-env`, but local builds then fail until the env is public.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-eb0fb581a6081787.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-a2e46617cf86d3ae.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -64,7 +64,7 @@ Low
 - evidence_input_count: 12
 
 ## Provenance
-- synthesized_at: 2026-12-06T10:52:29.013124+00:00
+- synthesized_at: 2026-12-07T12:04:13.656095+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -80,9 +80,9 @@ Low
 - The evidence has cross-layer support. | support=2 | confidence=Medium
 - There are unresolved-limitation signals in the collected evidence. | support=1 | confidence=Low
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-eb0fb581a6081787.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261206-1/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-a2e46617cf86d3ae.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md
 - source_urls:
   - https://github.com/stellar/stellar-core
   - https://github.com/stellar/stellar-protocol

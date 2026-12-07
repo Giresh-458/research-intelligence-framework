@@ -67,14 +67,14 @@ Description: Expected Outcome: Proposals are expected to contribute to all the f
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-06T10:36:55.777929+00:00
+        Retrieved At: 2026-12-07T11:48:13.007945+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
-        - Retrieved At: 2026-12-06T10:36:55.777929+00:00
+        - Retrieved At: 2026-12-07T11:48:13.007945+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Proposals are expected to contribute to all the f
         - Funding Call Id: HORIZON-CID-2027-01-01
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261206-1
+        - Run Id: cycle-20261207
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
