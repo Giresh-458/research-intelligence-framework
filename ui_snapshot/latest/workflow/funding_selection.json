@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261207",
+  "run_id": "cycle-20261208",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
@@ -206,16 +206,16 @@
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-12-07T11:41:13.955433+00:00",
-      "last_verified_at": "2026-12-07T11:41:13.955450+00:00",
-      "created_at": "2026-12-07T11:41:13.955433+00:00",
+      "retrieved_at": "2026-12-08T13:20:40.111057+00:00",
+      "last_verified_at": "2026-12-08T13:20:40.111073+00:00",
+      "created_at": "2026-12-08T13:20:40.111057+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
         "source_title": "Academic Research Grants | SDF Research",
@@ -571,36 +571,12 @@
       "source_url": "https://www.sbir.gov/topics/12564"
     },
     {
-      "title": "Materials for Biomedical Applications",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012349"
-    },
-    {
-      "title": "Algorithms and Applications",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012361"
-    },
-    {
       "title": "Human-to-Technology Interfaces and Decentralized Applications (dApps)",
       "status": "OPEN_CALL",
       "reasons": [
         "missing substantive applicant eligibility evidence"
       ],
       "source_url": "https://www.sbir.gov/topics/1012404"
-    },
-    {
-      "title": "Robotic Applications",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012497"
     },
     {
       "title": "International dimension of the circular bio-based economy: seeking win-win opportunities",
@@ -1249,20 +1225,28 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
     },
     {
-      "title": "Capacity Building in Higher Education: Caribbean",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11"
-    },
-    {
       "title": "Capacity Building in Higher Education: Latin America",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Middle East",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Caribbean",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11"
     },
     {
       "title": "Capacity Building in Higher Education: Neighbourhood East",
@@ -1279,14 +1263,6 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
-    },
-    {
-      "title": "Capacity Building in Higher Education: Middle East",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a"
     },
     {
       "title": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health",
@@ -1546,6 +1522,15 @@
         "status=CLOSED_CALL"
       ],
       "source_url": "https://www.idapthub.org/applications/call_for_proposals"
+    },
+    {
+      "title": "Chanakya Fellowships",
+      "status": "CLOSED_CALL",
+      "reasons": [
+        "closed or deadline has passed",
+        "status=CLOSED_CALL"
+      ],
+      "source_url": "https://www.idapthub.org/applications/chanakya_fellowships"
     }
   ],
   "rejected_non_research": [],

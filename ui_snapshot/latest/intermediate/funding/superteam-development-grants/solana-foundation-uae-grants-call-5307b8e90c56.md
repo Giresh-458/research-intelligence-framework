@@ -49,6 +49,7 @@ Open
 |
 AE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Month
@@ -160,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-07T11:43:18.188493+00:00
+        Retrieved At: 2026-12-08T13:22:59.799817+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
-        - Retrieved At: 2026-12-07T11:43:18.188493+00:00
+        - Retrieved At: 2026-12-08T13:22:59.799817+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +182,7 @@ About
         - Funding Call Id: CALL-5307B8E90C56
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261207
+        - Run Id: cycle-20261208
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -209,6 +210,7 @@ Open
 |
 AE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Month

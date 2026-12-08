@@ -110,14 +110,14 @@ Official status page (https://raw.githubusercontent.com/flashbots/mev-research/m
         Source: https://raw.githubusercontent.com/flashbots/mev-research/main/grants.md
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-07T11:44:03.840053+00:00
+        Retrieved At: 2026-12-08T13:23:48.939843+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://raw.githubusercontent.com/flashbots/mev-research/main/grants.md
-        - Retrieved At: 2026-12-07T11:44:03.840053+00:00
+        - Retrieved At: 2026-12-08T13:23:48.939843+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -131,7 +131,7 @@ Official status page (https://raw.githubusercontent.com/flashbots/mev-research/m
         - Funding Call Id: CALL-C8407EF9D91D
         - Layer: Funding
         - Research Area: MEV
-        - Run Id: cycle-20261207
+        - Run Id: cycle-20261208
 
         ## Agent-Specific Body
         - Funding Body: Flashbots MEV Research Grants

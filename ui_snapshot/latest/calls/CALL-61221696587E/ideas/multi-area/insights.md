@@ -32,8 +32,8 @@ High
 - Unscoped: 1
 
 ## Generated Ideas
-- Stablecoins | Stablecoins research idea: Any operation that would cause an account to be unable to satisfy... | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/ideas/multi-area/stablecoins-research-idea-any-operation-that-would-cause-an-account-to-be-unable-to-satisfy.md
-- Unscoped | Unscoped research idea: Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while... | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/ideas/multi-area/unscoped-research-idea-release-commits-can-now-keep-gitmodules-pointed-at-the-public-rs-soroban-env-while.md
+- Stablecoins | Stablecoins research idea: Any operation that would cause an account to be unable to satisfy... | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/calls/CALL-61221696587E/ideas/multi-area/stablecoins-research-idea-any-operation-that-would-cause-an-account-to-be-unable-to-satisfy.md
+- Unscoped | Unscoped research idea: Submodules are tried from the public repo first and only the ones... | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/calls/CALL-61221696587E/ideas/multi-area/unscoped-research-idea-submodules-are-tried-from-the-public-repo-first-and-only-the-ones.md
 
 ## Tags
 #Idea #Intelligence #Insights

@@ -67,14 +67,14 @@ Description: Expected Outcome: A growing number of cities across Europe is devel
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-07T11:48:16.406822+00:00
+        Retrieved At: 2026-12-08T13:28:06.637660+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
-        - Retrieved At: 2026-12-07T11:48:16.406822+00:00
+        - Retrieved At: 2026-12-08T13:28:06.637660+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -98,7 +98,7 @@ Description: Expected Outcome: A growing number of cities across Europe is devel
         - Funding Call Id: HORIZON-MISS-2027-04-CIT-02
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261207
+        - Run Id: cycle-20261208
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

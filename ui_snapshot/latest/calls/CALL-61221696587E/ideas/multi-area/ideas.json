@@ -19,8 +19,8 @@
     "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
     "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
     "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Stellar Horizon API Endpoints.",
-    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
-    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-b20a2f9d96caf9ca.md",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-7dccfaa682c7ac29.md",
     "supporting_layers": [
       "DataAvailability"
     ],
@@ -91,8 +91,8 @@
     }
   },
   {
-    "title": "Unscoped research idea: Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while...",
-    "problem": "Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while their env commits are still only in `internal-soroban-env`, but local builds then fail until the env is public.",
+    "title": "Unscoped research idea: Submodules are tried from the public repo first and only the ones...",
+    "problem": "Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.",
     "funding_call_id": "CALL-61221696587E",
     "funding_call_ids": [
       "CALL-61221696587E"
@@ -105,13 +105,13 @@
     "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
     "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
     "feasibility": "Unassessed",
-    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Release commits can now keep `.gitmodules` pointed at the public `rs-soroban-env` while their env commits are still only in `internal-soroban-env`, but local builds then fail until the env is public.\", then a measurable improvement over the current baseline should be observable.",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.\", then a measurable improvement over the current baseline should be observable.",
     "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
     "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
     "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
     "likely_collaborators": "Not identified: the cited evidence does not name authors or organisations.",
-    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-release-commits-can-now-keep-gitmodules-pointed-at-the-public.md",
-    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-9af88d0f1a7059a3.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-a2e46617cf86d3ae.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261207/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-5c0bf42d6b443c65.md",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-5880bbb324b2b326.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-0557549fee347d38.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-a7113cdc4a3987cf.md",
     "supporting_layers": [
       "OpenSource",
       "Practitioner"
@@ -141,34 +141,32 @@
       "novelty_search": {
         "similar_work": [
           {
-            "title": "PyRadar: Towards Automatically Retrieving and Validating Source Code Repository Information for PyPI Packages",
-            "url": "https://openalex.org/W4400581974",
+            "title": "Sustainable Diets - A submodule in the SustainComp Curriculum",
+            "url": "https://openalex.org/W4405905387",
             "authors": [
-              "Kai Gao",
-              "Weiwei Xu",
-              "Wenhao Yang",
-              "Minghui Zhou"
+              "Frøydis Nordgård Vik",
+              "Margrethe Hovda Røed",
+              "Camilla Bjornes"
             ],
             "overlap_type": "UNKNOWN",
             "limitations": []
           },
           {
-            "title": "Adapting Installation Instructions in Rapidly Evolving Software Ecosystems",
-            "url": "https://openalex.org/W4408565093",
+            "title": "Computing submodules of points of general Drinfeld modules over finite fields",
+            "url": "https://openalex.org/W7127580235",
             "authors": [
-              "Haoyu Gao",
-              "Christoph Treude",
-              "Mansooreh Zahedi"
+              "Antoine Leudière",
+              "Renate Scheidler"
             ],
             "overlap_type": "UNKNOWN",
             "limitations": []
           },
           {
-            "title": "An Empirical Study of Dotfiles Repositories Containing User-Specific Configuration Files",
-            "url": "https://openalex.org/W4407012629",
+            "title": "Safety and Sensing: submodule of the Environment Observation Module",
+            "url": "https://openalex.org/W2736266674",
             "authors": [
-              "Wenhan Zhu",
-              "Michael W. Godfrey"
+              "Sander S. van Leeuwen",
+              "Peggy Goris"
             ],
             "overlap_type": "UNKNOWN",
             "limitations": []

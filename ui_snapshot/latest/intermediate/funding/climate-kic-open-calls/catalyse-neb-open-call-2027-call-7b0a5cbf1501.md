@@ -89,8 +89,9 @@ Menu
 **Deadline:** January 15, 2027 | 17:00 CEST
 ## Apply today
 [ Apply here ](https://neb.awardsplatform.com/)
+[ Download FAQ ](https://neb.eitcommunity.eu/wp-content/uploads/2026/12/CATALYSE-2027-FAQs.pdf)
 [ Download call manual  ](https://neb.eitcommunity.eu/wp-content/uploads/2026/10/Call-for-Catalyse-NEB-2027-v3.pdf)
-[ Register for the info session ](https://events.teams.microsoft.com/event/143d4a18-6701-4056-a31d-a1f78f9730cd@28818939-0afb-44b2-b6c2-8eb0a57cca64?source=copyLinkLegacyShareLinkDialog)
+[ Watch the infosession recording ](https://youtu.be/tgd7C75Z5qk)
 ## Grow your startup with the New European Bauhaus​
 Catalyse NEB is the EIT Community New European Bauhaus accelerator for start-ups integrating sustainability, aesthetics and inclusion into their businesses, products and services.
 Built on the foundation of the [**New European Bauhaus (NEB),**](https://new-european-bauhaus.europa.eu/index_en) Catalyse NEB helps you **scale your business** **and your purpose,** while connecting you to Europe’s most vibrant innovation community.
@@ -140,7 +141,7 @@ Applicants progressing through selection must confirm their willingness to sign 
 ## Timeline  
 | Call opens  | 29 October 2026  |  
 | --- | --- |  
-| Information session |[ register here](https://events.teams.microsoft.com/event/143d4a18-6701-4056-a31d-a1f78f9730cd@28818939-0afb-44b2-b6c2-8eb0a57cca64?source=copyLinkLegacyShareLinkDialog)  | 25 November 2026, 17:00 CET  |  
+| Information session | [watch recording](https://youtu.be/tgd7C75Z5qk)  | 25 November 2026, 17:00 CET  |  
 | Deadline for call content questions  | 2 December 2026  |  
 | FAQ publication  | 9 December 2026  |  
 | Application deadline  | 15 January 2027, 17:00 CET  |  
@@ -152,6 +153,9 @@ Applicants progressing through selection must confirm their willingness to sign 
 Read the call manual for the full eligibility criteria, strategic focus areas, selection process and agreement conditions.
 For questions, contact neb@eitcommunity.eu.
 This call falls under the EIT Business Plan 2026–2028, which remains subject to formal EIT approval. Conditions and funding allocations may change. Applicants should check the call page regularly for updates.
+[ Download call manual  ](https://neb.eitcommunity.eu/wp-content/uploads/2026/10/Call-for-Catalyse-NEB-2027-v3.pdf)
+[ Download FAQ ](https://neb.eitcommunity.eu/wp-content/uploads/2026/12/CATALYSE-2027-FAQs.pdf)
+[ Watch the infosession recording ](https://youtu.be/tgd7C75Z5qk)
 ## Explore Catalyse NEB news & stories
 [ ![](https://neb.eitcommunity.eu/wp-content/uploads/2026/11/Seastex-Copyright-2024.9-RAM_02-1-300x233.jpg) ](https://neb.eitcommunity.eu/the-harder-path-how-catalyse-neb-2026-startups-build-their-solutions/)
 ###  [ The harder path: how Catalyse NEB 2026 startups build their solutions ](https://neb.eitcommunity.eu/the-harder-path-how-catalyse-neb-2026-startups-build-their-solutions/)
@@ -198,14 +202,14 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         Source: https://neb.eitcommunity.eu/catalyse-neb-2027/
         Application URL: https://neb.awardsplatform.com/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-07T11:44:30.089010+00:00
+        Retrieved At: 2026-12-08T13:24:18.328431+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://neb.eitcommunity.eu/catalyse-neb-2027/
-        - Retrieved At: 2026-12-07T11:44:30.089010+00:00
+        - Retrieved At: 2026-12-08T13:24:18.328431+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -223,7 +227,7 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         - Funding Call Id: CALL-7B0A5CBF1501
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261207
+        - Run Id: cycle-20261208
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
@@ -291,8 +295,9 @@ Menu
 **Deadline:** January 15, 2027 | 17:00 CEST
 ## Apply today
 [ Apply here ](https://neb.awardsplatform.com/)
+[ Download FAQ ](https://neb.eitcommunity.eu/wp-content/uploads/2026/12/CATALYSE-2027-FAQs.pdf)
 [ Download call manual  ](https://neb.eitcommunity.eu/wp-content/uploads/2026/10/Call-for-Catalyse-NEB-2027-v3.pdf)
-[ Register for the info session ](https://events.teams.microsoft.com/event/143d4a18-6701-4056-a31d-a1f78f9730cd@28818939-0afb-44b2-b6c2-8eb0a57cca64?source=copyLinkLegacyShareLinkDialog)
+[ Watch the infosession recording ](https://youtu.be/tgd7C75Z5qk)
 ## Grow your startup with the New European Bauhaus​
 Catalyse NEB is the EIT Community New European Bauhaus accelerator for start-ups integrating sustainability, aesthetics and inclusion into their businesses, products and services.
 Built on the foundation of the [**New European Bauhaus (NEB),**](https://new-european-bauhaus.europa.eu/index_en) Catalyse NEB helps you **scale your business** **and your purpose,** while connecting you to Europe’s most vibrant innovation community.
@@ -342,7 +347,7 @@ Applicants progressing through selection must confirm their willingness to sign 
 ## Timeline  
 | Call opens  | 29 October 2026  |  
 | --- | --- |  
-| Information session |[ register here](https://events.teams.microsoft.com/event/143d4a18-6701-4056-a31d-a1f78f9730cd@28818939-0afb-44b2-b6c2-8eb0a57cca64?source=copyLinkLegacyShareLinkDialog)  | 25 November 2026, 17:00 CET  |  
+| Information session | [watch recording](https://youtu.be/tgd7C75Z5qk)  | 25 November 2026, 17:00 CET  |  
 | Deadline for call content questions  | 2 December 2026  |  
 | FAQ publication  | 9 December 2026  |  
 | Application deadline  | 15 January 2027, 17:00 CET  |  
@@ -354,6 +359,9 @@ Applicants progressing through selection must confirm their willingness to sign 
 Read the call manual for the full eligibility criteria, strategic focus areas, selection process and agreement conditions.
 For questions, contact neb@eitcommunity.eu.
 This call falls under the EIT Business Plan 2026–2028, which remains subject to formal EIT approval. Conditions and funding allocations may change. Applicants should check the call page regularly for updates.
+[ Download call manual  ](https://neb.eitcommunity.eu/wp-content/uploads/2026/10/Call-for-Catalyse-NEB-2027-v3.pdf)
+[ Download FAQ ](https://neb.eitcommunity.eu/wp-content/uploads/2026/12/CATALYSE-2027-FAQs.pdf)
+[ Watch the infosession recording ](https://youtu.be/tgd7C75Z5qk)
 ## Explore Catalyse NEB news & stories
 [ ![](https://neb.eitcommunity.eu/wp-content/uploads/2026/11/Seastex-Copyright-2024.9-RAM_02-1-300x233.jpg) ](https://neb.eitcommunity.eu/the-harder-path-how-catalyse-neb-2026-startups-build-their-solutions/)
 ###  [ The harder path: how Catalyse NEB 2026 startups build their solutions ](https://neb.eitcommunity.eu/the-harder-path-how-catalyse-neb-2026-startups-build-their-solutions/)

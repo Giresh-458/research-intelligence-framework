@@ -1,12 +1,12 @@
 {
-  "run_id": "cycle-20261207",
-  "input_records": 102,
-  "accepted_records": 6,
+  "run_id": "cycle-20261208",
+  "input_records": 101,
+  "accepted_records": 5,
   "rejected_records": 96,
-  "normalized_records": 6,
+  "normalized_records": 5,
   "details": [
     {
-      "record_id": "94fc6db36a4ae662",
+      "record_id": "e048276e529fc309",
       "agent_name": "investment",
       "title": "Writing | Paradigm",
       "source_url": "https://www.paradigm.xyz/writing",
@@ -18,7 +18,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "d86d12f44397de59",
+      "record_id": "01ef31103eae71dc",
       "agent_name": "investment",
       "title": "Writing – Variant",
       "source_url": "https://variant.fund/writing",
@@ -66,7 +66,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "9b19e1135c322682",
+      "record_id": "b91584ce76a4a7c1",
       "agent_name": "investment",
       "title": "CoinFund | Visionary investors to support visionary founders",
       "source_url": "https://www.coinfund.io/insights",
@@ -76,167 +76,6 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "dfab92dc2d1dd121",
-      "agent_name": "lab",
-      "title": "Ethereum Foundation",
-      "source_url": "https://ethereum.foundation/ef",
-      "passed": false,
-      "score": 0.222,
-      "matched_terms": [
-        "distributed",
-        "networks"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.373,
-      "call_specific_phrases": [
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.373 < 0.45)"
-    },
-    {
-      "record_id": "fad4da4e6552497b",
-      "agent_name": "lab",
-      "title": "Chainlink Labs",
-      "source_url": "https://chain.link/insights",
-      "passed": false,
-      "score": 0.556,
-      "matched_terms": [
-        "decentralized",
-        "exchanges",
-        "networks",
-        "payments",
-        "stablecoins"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.398,
-      "call_specific_phrases": [
-        "decentralized finance",
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [
-        "stablecoins"
-      ],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.398 < 0.45)"
-    },
-    {
-      "record_id": "e96f0c3241460911",
-      "agent_name": "lab",
-      "title": "Protocol Labs",
-      "source_url": "https://protocol.ai/work",
-      "passed": false,
-      "score": 0.778,
-      "matched_terms": [
-        "cross-border",
-        "decentralized",
-        "distributed",
-        "networks",
-        "payments",
-        "stablecoins",
-        "systems"
-      ],
-      "matched_phrases": [
-        "cross-border payments"
-      ],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.268,
-      "call_specific_phrases": [
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [
-        "cross border payments",
-        "stablecoins"
-      ],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.268 < 0.45)"
-    },
-    {
-      "record_id": "44267c1f5683a94f",
-      "agent_name": "lab",
-      "title": "Offchain Labs",
-      "source_url": "https://offchainlabs.com/research",
-      "passed": false,
-      "score": 0.222,
-      "matched_terms": [
-        "decentralized",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": null,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
-    },
-    {
-      "record_id": "67938df97d9ad573",
-      "agent_name": "lab",
-      "title": "Input Output Global",
-      "source_url": "https://iohk.io/en/research/",
-      "passed": false,
-      "score": 0.333,
-      "matched_terms": [
-        "decentralized",
-        "distributed",
-        "systems"
-      ],
-      "matched_phrases": [
-        "distributed systems"
-      ],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.376,
-      "call_specific_phrases": [
-        "distributed systems",
-        "fault tolerant",
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.376 < 0.45)"
-    },
-    {
-      "record_id": "ed4f9924ee17be5a",
-      "agent_name": "lab",
-      "title": "ConsenSys Research",
-      "source_url": "https://consensys.io/research",
-      "passed": false,
-      "score": 0.222,
-      "matched_terms": [
-        "decentralized",
-        "networks"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.348,
-      "call_specific_phrases": [
-        "decentralized finance"
-      ],
-      "domain_anchor_terms": [],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.348 < 0.45)"
-    },
-    {
-      "record_id": "8d27dbb585555a17",
-      "agent_name": "lab",
-      "title": "Singapore University of Technology and Design iTrust",
-      "source_url": "https://itrust.sutd.edu.sg/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.225,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.225 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "60443691db8a3808",
@@ -353,6 +192,167 @@
       "reason": "no listed topic matched; semantic similarity 0.245 is below the 0.6 bar for a topic-listing programme"
     },
     {
+      "record_id": "dfab92dc2d1dd121",
+      "agent_name": "lab",
+      "title": "Ethereum Foundation",
+      "source_url": "https://ethereum.foundation/ef",
+      "passed": false,
+      "score": 0.222,
+      "matched_terms": [
+        "distributed",
+        "networks"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.373,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.373 < 0.45)"
+    },
+    {
+      "record_id": "a7bd130d9f054f8d",
+      "agent_name": "lab",
+      "title": "Chainlink Labs",
+      "source_url": "https://chain.link/insights",
+      "passed": false,
+      "score": 0.556,
+      "matched_terms": [
+        "decentralized",
+        "exchanges",
+        "networks",
+        "payments",
+        "stablecoins"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.398,
+      "call_specific_phrases": [
+        "decentralized finance",
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "stablecoins"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.398 < 0.45)"
+    },
+    {
+      "record_id": "e96f0c3241460911",
+      "agent_name": "lab",
+      "title": "Protocol Labs",
+      "source_url": "https://protocol.ai/work",
+      "passed": false,
+      "score": 0.778,
+      "matched_terms": [
+        "cross-border",
+        "decentralized",
+        "distributed",
+        "networks",
+        "payments",
+        "stablecoins",
+        "systems"
+      ],
+      "matched_phrases": [
+        "cross-border payments"
+      ],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.268,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "cross border payments",
+        "stablecoins"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.268 < 0.45)"
+    },
+    {
+      "record_id": "44267c1f5683a94f",
+      "agent_name": "lab",
+      "title": "Offchain Labs",
+      "source_url": "https://offchainlabs.com/research",
+      "passed": false,
+      "score": 0.222,
+      "matched_terms": [
+        "decentralized",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": null,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
+    },
+    {
+      "record_id": "67938df97d9ad573",
+      "agent_name": "lab",
+      "title": "Input Output Global",
+      "source_url": "https://iohk.io/en/research/",
+      "passed": false,
+      "score": 0.333,
+      "matched_terms": [
+        "decentralized",
+        "distributed",
+        "systems"
+      ],
+      "matched_phrases": [
+        "distributed systems"
+      ],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.376,
+      "call_specific_phrases": [
+        "distributed systems",
+        "fault tolerant",
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.376 < 0.45)"
+    },
+    {
+      "record_id": "ec66bbc22ad74cba",
+      "agent_name": "lab",
+      "title": "ConsenSys Research",
+      "source_url": "https://consensys.io/research",
+      "passed": false,
+      "score": 0.222,
+      "matched_terms": [
+        "decentralized",
+        "networks"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.316,
+      "call_specific_phrases": [
+        "decentralized finance"
+      ],
+      "domain_anchor_terms": [],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.316 < 0.45)"
+    },
+    {
+      "record_id": "1019a65b6859f61b",
+      "agent_name": "lab",
+      "title": "Singapore University of Technology and Design iTrust",
+      "source_url": "https://itrust.sutd.edu.sg/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.102,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.102 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
       "record_id": "51a7b117247b3839",
       "agent_name": "company",
       "title": "The full-stack infrastructure for onchain funds",
@@ -377,7 +377,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "dcfde5249811d402",
+      "record_id": "092ad3a9d23b0017",
       "agent_name": "company",
       "title": "Welcome to the Open Economy",
       "source_url": "https://ondo.finance/",
@@ -485,7 +485,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "3a06b422ac8e799b",
+      "record_id": "92edafa976829a05",
       "agent_name": "company",
       "title": "PayPal USD (PYUSD) Stablecoin",
       "source_url": "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd",
@@ -618,7 +618,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.182 < 0.45)"
     },
     {
-      "record_id": "eac10d05619cc021",
+      "record_id": "c011e1596cb0b7a9",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Privacy-preserving+technology+blockchain&per-page=5",
@@ -628,7 +628,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.131,
+      "semantic_similarity": 0.134,
       "call_specific_phrases": [
         "privacy preserving technology"
       ],
@@ -636,7 +636,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "1b06334ae82b7213",
+      "record_id": "843e623e8b4640e5",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Formal+verification+blockchain&per-page=5",
@@ -646,7 +646,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.154,
+      "semantic_similarity": 0.156,
       "call_specific_phrases": [
         "formal verification"
       ],
@@ -672,23 +672,28 @@
       "reason": "no listed topic matched; semantic similarity 0.284 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "574792ef040918fa",
+      "record_id": "97c5d784a613f76d",
       "agent_name": "failure",
       "title": "DeFi Hacks & Exploits Database - DefiLlama",
       "source_url": "https://defillama.com/hacks",
       "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
+      "score": 0.111,
+      "matched_terms": [
+        "stablecoins"
+      ],
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.272,
+      "semantic_similarity": 0.307,
       "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.272 is below the 0.6 bar for a topic-listing programme"
+      "domain_anchor_terms": [
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "no listed topic matched; semantic similarity 0.307 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "3beaa05afbbdcdc1",
+      "record_id": "5901df41eab19c56",
       "agent_name": "failure",
       "title": "The Immunefi Blog",
       "source_url": "https://immunefi.com/blog/",
@@ -704,7 +709,7 @@
       "reason": "no listed topic matched; semantic similarity 0.257 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "a5272a52d4c4275c",
+      "record_id": "a776628b9ccc7927",
       "agent_name": "failure",
       "title": "Blog - Chainalysis",
       "source_url": "https://www.chainalysis.com/blog/",
@@ -730,7 +735,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.317 < 0.45)"
     },
     {
-      "record_id": "ef2a982397871f90",
+      "record_id": "25afb95f6eda2be8",
       "agent_name": "failure",
       "title": "Blog | CertiK",
       "source_url": "https://www.certik.com/resources/blog",
@@ -748,7 +753,7 @@
       "reason": "no listed topic matched; semantic similarity 0.130 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "772a973b91e8e7ae",
+      "record_id": "0cd2937a8771488b",
       "agent_name": "failure",
       "title": "The Trail of Bits Blog",
       "source_url": "https://blog.trailofbits.com/",
@@ -798,7 +803,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "fe1648a155a65fda",
+      "record_id": "85b09a5eaaff9363",
       "agent_name": "opensource",
       "title": "smartcontractkit/chainlink",
       "source_url": "https://github.com/smartcontractkit/chainlink",
@@ -820,7 +825,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "df5f44d9632eed84",
+      "record_id": "ad6f420c957a76c8",
       "agent_name": "opensource",
       "title": "0xPolygon/kurtosis-cdk",
       "source_url": "https://github.com/0xPolygon/kurtosis-cdk",
@@ -856,7 +861,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "9bcc6c76090e41ac",
+      "record_id": "6a5b537dabecf7e9",
       "agent_name": "opensource",
       "title": "anza-xyz/agave",
       "source_url": "https://github.com/anza-xyz/agave",
@@ -874,7 +879,7 @@
       "reason": "no listed topic matched; semantic similarity 0.189 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "92079a009bed5cff",
+      "record_id": "a1052254576186eb",
       "agent_name": "opensource",
       "title": "filecoin-project/lotus",
       "source_url": "https://github.com/filecoin-project/lotus",
@@ -1002,7 +1007,7 @@
       "reason": "no listed topic matched; semantic similarity 0.239 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "7841d87b863e0bba",
+      "record_id": "2b798c26ea0a5149",
       "agent_name": "opensource",
       "title": "carla-simulator/carla",
       "source_url": "https://github.com/carla-simulator/carla",
@@ -1020,7 +1025,7 @@
       "reason": "no listed topic matched; semantic similarity 0.137 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "812f726542253524",
+      "record_id": "01632818bbed973a",
       "agent_name": "opensource",
       "title": "eclipse-sumo/sumo",
       "source_url": "https://github.com/eclipse-sumo/sumo",
@@ -1085,6 +1090,24 @@
       "reason": "no listed topic matched; semantic similarity 0.273 is below the 0.6 bar for a topic-listing programme"
     },
     {
+      "record_id": "64a00dd2cf30c6d6",
+      "agent_name": "practitioner",
+      "title": "Ethereum Research",
+      "source_url": "https://ethresear.ch/",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "payments"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.483,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.483 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
       "record_id": "797b9bd89ad90e1c",
       "agent_name": "practitioner",
       "title": "Chainlink Documentation | Chainlink Documentation",
@@ -1103,6 +1126,22 @@
         "usdc"
       ],
       "reason": "insufficient substantive mission overlap"
+    },
+    {
+      "record_id": "bea4380145f9d357",
+      "agent_name": "practitioner",
+      "title": "Ethereum Go Client Issues — Ethereum execution client bugs, performance, developer pain points",
+      "source_url": "https://github.com/ethereum/go-ethereum",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.219,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.219 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "0e9d0f7bb5ce6155",
@@ -1165,7 +1204,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "03fe6b3dceaee481",
+      "record_id": "afdd0f95d3471d32",
       "agent_name": "practitioner",
       "title": "Devcon Archive",
       "source_url": "https://archive.devcon.org/",
@@ -1187,7 +1226,7 @@
       "reason": "domain term only; semantically unrelated to the call (cosine 0.298 < 0.45)"
     },
     {
-      "record_id": "2669ca3a1c952936",
+      "record_id": "5dc52a00a96baf18",
       "agent_name": "practitioner",
       "title": "Writing | Paradigm",
       "source_url": "https://www.paradigm.xyz/writing",
@@ -1208,7 +1247,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.431 < 0.45)"
     },
     {
-      "record_id": "441000cd41cdbad7",
+      "record_id": "f062c409aa38d71b",
       "agent_name": "data_availability",
       "title": "RWA.xyz",
       "source_url": "https://app.rwa.xyz/",
@@ -1220,7 +1259,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "2c0303e477ab4509",
+      "record_id": "f5c365e71ea87701",
       "agent_name": "data_availability",
       "title": "DeFiLlama",
       "source_url": "https://defillama.com/",
@@ -1245,30 +1284,6 @@
         "stablecoins"
       ],
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.424 < 0.45)"
-    },
-    {
-      "record_id": "38ccd44ec2d9cc1b",
-      "agent_name": "data_availability",
-      "title": "Dune Analytics",
-      "source_url": "https://dune.com/home",
-      "passed": false,
-      "score": 0.333,
-      "matched_terms": [
-        "exchanges",
-        "payments",
-        "stablecoins"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.428,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [
-        "stablecoin",
-        "stablecoins",
-        "usdc"
-      ],
-      "reason": "domain term only; semantically unrelated to the call (cosine 0.428 < 0.45)"
     },
     {
       "record_id": "728a3a23724ea6d3",
@@ -1327,7 +1342,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "4fd30e513535f9eb",
+      "record_id": "e131f86599d7a235",
       "agent_name": "data_availability",
       "title": "DePINscan",
       "source_url": "https://depinscan.io/",
@@ -1350,7 +1365,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.223 < 0.45)"
     },
     {
-      "record_id": "7789535259651187",
+      "record_id": "01d5b621a035a5ca",
       "agent_name": "data_availability",
       "title": "Filecoin Network Data",
       "source_url": "https://filfox.info/en",
@@ -1360,10 +1375,10 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.189,
+      "semantic_similarity": 0.187,
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.189 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.187 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "c56cf5e01ff9723d",
@@ -1382,19 +1397,37 @@
       "reason": "no listed topic matched; semantic similarity 0.206 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "58d0e9c0a324adfd",
+      "record_id": "8d1921b9dd958d6a",
       "agent_name": "data_availability",
       "title": "DeFiLlama Stablecoins",
       "source_url": "https://defillama.com/stablecoins",
       "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
+      "score": 0.556,
+      "matched_terms": [
+        "decentralized",
+        "networks",
+        "payments",
+        "stablecoins",
+        "systems"
+      ],
       "matched_phrases": [],
       "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
+      "relevance_tier": null,
+      "semantic_similarity": 0.348,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "depeg",
+        "pyusd",
+        "stablecoin",
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.348 < 0.45)"
     },
     {
-      "record_id": "6145badc58ecc948",
+      "record_id": "e07317f6f5354c5d",
       "agent_name": "regulation",
       "title": "Home-Reserve Bank of India",
       "source_url": "https://www.rbi.org.in/",
@@ -1430,7 +1463,7 @@
       "reason": "no listed topic matched; semantic similarity 0.329 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "3eb960bcdcb5d937",
+      "record_id": "03aad1adc49de017",
       "agent_name": "regulation",
       "title": "Welcome to the BIS",
       "source_url": "https://www.bis.org/",
@@ -1513,7 +1546,7 @@
       "reason": "no listed topic matched; semantic similarity 0.324 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "b66af9ddc502b4eb",
+      "record_id": "0b9567a4442e6222",
       "agent_name": "regulation",
       "title": "Crypto-assets",
       "source_url": "https://finance.ec.europa.eu/digital-finance/crypto-assets_en",
@@ -1544,20 +1577,22 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "9a2b3c189dc6bf46",
+      "record_id": "2bd7a30d3cdae336",
       "agent_name": "regulation",
       "title": "Verifiable Credentials Data Model v2.0",
       "source_url": "https://www.w3.org/TR/vc-data-model-2.0/",
       "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
+      "score": 0.111,
+      "matched_terms": [
+        "decentralized"
+      ],
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.334,
+      "semantic_similarity": 0.319,
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.334 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.319 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "3daa4bb05e9d12d2",
@@ -1580,18 +1615,6 @@
       ],
       "domain_anchor_terms": [],
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.445 < 0.45)"
-    },
-    {
-      "record_id": "0b31e53783d78401",
-      "agent_name": "regulation",
-      "title": "The Core Carbon Principles | ICVCM",
-      "source_url": "https://icvcm.org/core-carbon-principles/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
       "record_id": "e3343b022e927fa8",

@@ -1,38 +1,38 @@
 {
-  "cycle_id": "20261207",
+  "cycle_id": "20261208",
   "status": "completed",
-  "started_at": "2026-12-07T11:40:27.357554+00:00",
-  "ends_at": "2026-12-14T11:40:27.357554+00:00",
+  "started_at": "2026-12-08T13:19:55.124769+00:00",
+  "ends_at": "2026-12-15T13:19:55.124769+00:00",
   "cycle_days": 7,
-  "created_at": "2026-12-07T11:40:27.357682+00:00",
-  "updated_at": "2026-12-07T12:04:43.099593+00:00",
+  "created_at": "2026-12-08T13:19:55.124884+00:00",
+  "updated_at": "2026-12-08T13:43:38.029954+00:00",
   "day": 1,
   "stages": {
     "funding": {
       "status": "done",
-      "started_at": "2026-12-07T11:40:27.360722+00:00",
-      "ended_at": "2026-12-07T11:49:07.309696+00:00",
+      "started_at": "2026-12-08T13:19:55.128276+00:00",
+      "ended_at": "2026-12-08T13:29:02.282498+00:00",
       "detail": "1 valid call(s)",
       "attempts": 1
     },
     "collect": {
       "status": "done",
-      "started_at": "2026-12-07T11:49:07.588877+00:00",
-      "ended_at": "2026-12-07T12:02:37.886238+00:00",
+      "started_at": "2026-12-08T13:29:02.704025+00:00",
+      "ended_at": "2026-12-08T13:41:07.876334+00:00",
       "detail": "11 agent(s) finished (10 produced evidence)",
       "attempts": 1
     },
     "downstream": {
       "status": "done",
-      "started_at": "2026-12-07T12:02:38.247034+00:00",
-      "ended_at": "2026-12-07T12:04:42.355210+00:00",
+      "started_at": "2026-12-08T13:41:08.369748+00:00",
+      "ended_at": "2026-12-08T13:43:36.890004+00:00",
       "detail": "1 call(s) processed",
       "attempts": 1
     },
     "report": {
       "status": "done",
-      "started_at": "2026-12-07T12:04:43.098053+00:00",
-      "ended_at": "2026-12-07T12:04:43.098732+00:00",
+      "started_at": "2026-12-08T13:43:38.027309+00:00",
+      "ended_at": "2026-12-08T13:43:38.028490+00:00",
       "detail": "cycle report written",
       "attempts": 1
     }
@@ -41,67 +41,67 @@
     "company": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.872995+00:00",
+      "ended_at": "2026-12-08T13:41:07.852424+00:00",
       "detail": "partial_limit"
     },
     "data_availability": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.874715+00:00",
+      "ended_at": "2026-12-08T13:41:07.854080+00:00",
       "detail": "partial_success"
     },
     "expert": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.875362+00:00",
+      "ended_at": "2026-12-08T13:41:07.855377+00:00",
       "detail": "partial_success"
     },
     "failure": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.875994+00:00",
+      "ended_at": "2026-12-08T13:41:07.856750+00:00",
       "detail": "partial_success"
     },
     "hackathon": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.876582+00:00",
+      "ended_at": "2026-12-08T13:41:07.857953+00:00",
       "detail": "partial_success"
     },
     "investment": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.877194+00:00",
+      "ended_at": "2026-12-08T13:41:07.859209+00:00",
       "detail": "partial_success"
     },
     "lab": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.877819+00:00",
+      "ended_at": "2026-12-08T13:41:07.860401+00:00",
       "detail": "success"
     },
     "literature": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.878426+00:00",
+      "ended_at": "2026-12-08T13:41:07.861622+00:00",
       "detail": "partial_success"
     },
     "opensource": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.879057+00:00",
+      "ended_at": "2026-12-08T13:41:07.862793+00:00",
       "detail": "partial_success"
     },
     "practitioner": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.879699+00:00",
+      "ended_at": "2026-12-08T13:41:07.864007+00:00",
       "detail": "partial_success"
     },
     "regulation": {
       "status": "done",
       "attempts": 1,
-      "ended_at": "2026-12-07T12:02:37.880471+00:00",
+      "ended_at": "2026-12-08T13:41:07.865511+00:00",
       "detail": "partial_success"
     }
   },
@@ -111,10 +111,10 @@
       "deadline": "2026-12-31",
       "status": "completed_no_proposal",
       "call_closed": false,
-      "updated_at": "2026-12-07T12:04:42.353203+00:00",
+      "updated_at": "2026-12-08T13:43:36.885677+00:00",
       "detail": "0 proposal(s)"
     }
   },
-  "completed_at": "2026-12-07T12:04:43.099580+00:00",
+  "completed_at": "2026-12-08T13:43:38.029950+00:00",
   "detail": "4/4 stages, 1 call(s) completed"
 }

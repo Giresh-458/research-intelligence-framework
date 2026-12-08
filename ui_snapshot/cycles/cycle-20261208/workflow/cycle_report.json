@@ -1,0 +1,62 @@
+{
+  "cycle_id": "20261208",
+  "status": "completed",
+  "started_at": "2026-12-08T13:19:55.124769+00:00",
+  "ends_at": "2026-12-15T13:19:55.124769+00:00",
+  "completed_at": "2026-12-08T13:43:38.029950+00:00",
+  "day_at_report": 1,
+  "stages": {
+    "funding": "done",
+    "collect": "done",
+    "downstream": "done",
+    "report": "done"
+  },
+  "stages_done": 4,
+  "agents": {
+    "company": "done",
+    "data_availability": "done",
+    "expert": "done",
+    "failure": "done",
+    "hackathon": "done",
+    "investment": "done",
+    "lab": "done",
+    "literature": "done",
+    "opensource": "done",
+    "practitioner": "done",
+    "regulation": "done"
+  },
+  "agents_done": 11,
+  "calls": {
+    "CALL-61221696587E": "completed_no_proposal"
+  },
+  "calls_completed": 1,
+  "pruning": {
+    "keep": [
+      {
+        "cycle_id": "20261208",
+        "status": "running",
+        "calls": 1,
+        "closed_calls": 0
+      },
+      {
+        "cycle_id": "20261207",
+        "status": "completed",
+        "calls": 1,
+        "closed_calls": 0
+      },
+      {
+        "cycle_id": "20261206-1",
+        "status": "completed",
+        "calls": 1,
+        "closed_calls": 0
+      },
+      {
+        "cycle_id": "20261206",
+        "status": "completed",
+        "calls": 1,
+        "closed_calls": 0
+      }
+    ],
+    "prunable": []
+  }
+}

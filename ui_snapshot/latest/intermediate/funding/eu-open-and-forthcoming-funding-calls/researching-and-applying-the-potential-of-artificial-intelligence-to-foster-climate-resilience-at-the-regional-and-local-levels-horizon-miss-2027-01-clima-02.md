@@ -69,14 +69,14 @@ Description: Expected Outcome: AI has the potential to support or facilitate vir
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-07T11:48:14.878456+00:00
+        Retrieved At: 2026-12-08T13:28:05.433870+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-01-CLIMA-02
-        - Retrieved At: 2026-12-07T11:48:14.878456+00:00
+        - Retrieved At: 2026-12-08T13:28:05.433870+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: AI has the potential to support or facilitate vir
         - Funding Call Id: HORIZON-MISS-2027-01-CLIMA-02
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261207
+        - Run Id: cycle-20261208
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
