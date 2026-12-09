@@ -11,9 +11,28 @@ from core.normalization import save_normalized_collection_records
 from tests.test_all_collection_agents import COLLECTION_AGENTS, TEXTS, AREAS
 
 
-def test_full_collection_to_proposal_pipeline(tmp_path: Path):
+def test_full_collection_to_proposal_pipeline(tmp_path: Path, monkeypatch):
     root = tmp_path / "rif"
     root.mkdir()
+
+    # conftest blocks every real LLM call and stubs generate() with a reply that has no
+    # "status" field, so the ambiguous-cluster review always came back "uncertain" and
+    # synthesis never produced a gap (-> no proposal-ready idea). Patch the review
+    # explicitly with a well-formed "supported" verdict, as conftest instructs.
+    import agents.synthesis_agent as synthesis_agent
+
+    monkeypatch.setattr(
+        synthesis_agent,
+        "_llm_synthesis_review",
+        lambda **kwargs: {
+            "used": True,
+            "available": True,
+            "gap_supported": True,
+            "confidence": 0.8,
+            "status": "supported",
+            "reason": "test stub: evidence reports an unresolved verification limitation",
+        },
+    )
 
     # Reuse the established evidence-rich local fixtures for all 12 collectors.
     for name in COLLECTION_AGENTS:
