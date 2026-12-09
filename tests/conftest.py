@@ -49,6 +49,32 @@ def _isolate_source_registry_writes(monkeypatch, tmp_path):
     yield
 
 
+@pytest.fixture(autouse=True)
+def _isolate_ui_snapshot_writes(monkeypatch):
+    """Tests must never rewrite the tracked ui_snapshot/ tree.
+
+    run_pipeline.main() and the cycle runner hand ProgressWriter the tracked
+    ui_snapshot/latest/workflow directory, and ProgressWriter mirrors every progress
+    write into it when it exists, so any test that runs the pipeline overwrote the
+    committed pipeline_progress.json. Drop only snapshot dirs inside the real
+    ui_snapshot/; tests that pass their own tmp snapshot_dir are unaffected.
+    """
+    from pathlib import Path
+
+    import core.pipeline_progress as pipeline_progress
+
+    tracked = (Path(__file__).resolve().parent.parent / "ui_snapshot").resolve()
+    original_init = pipeline_progress.ProgressWriter.__init__
+
+    def isolated_init(self, *args, **kwargs):
+        snapshot_dir = kwargs.get("snapshot_dir")
+        if snapshot_dir is not None and Path(snapshot_dir).resolve().is_relative_to(tracked):
+            kwargs["snapshot_dir"] = None
+        return original_init(self, *args, **kwargs)
+
+    monkeypatch.setattr(pipeline_progress.ProgressWriter, "__init__", isolated_init)
+
+
 @pytest.fixture(autouse=True, scope="session")
 def _tracked_registry_unchanged_guard():
     """Fail the run if any test still modifies the tracked registry file."""
