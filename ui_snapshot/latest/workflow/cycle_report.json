@@ -1,9 +1,9 @@
 {
-  "cycle_id": "20261208",
+  "cycle_id": "20261209",
   "status": "completed",
-  "started_at": "2026-12-08T13:19:55.124769+00:00",
-  "ends_at": "2026-12-15T13:19:55.124769+00:00",
-  "completed_at": "2026-12-08T13:43:38.029950+00:00",
+  "started_at": "2026-12-09T15:02:09.209097+00:00",
+  "ends_at": "2026-12-16T15:02:09.209097+00:00",
+  "completed_at": "2026-12-10T13:48:53.936602+00:00",
   "day_at_report": 1,
   "stages": {
     "funding": "done",
@@ -27,31 +27,25 @@
   },
   "agents_done": 11,
   "calls": {
-    "CALL-61221696587E": "completed_no_proposal"
+    "CALL-61221696587E": "completed"
   },
   "calls_completed": 1,
   "pruning": {
     "keep": [
       {
-        "cycle_id": "20261208",
+        "cycle_id": "20261209",
         "status": "running",
         "calls": 1,
         "closed_calls": 0
       },
       {
+        "cycle_id": "20261208",
+        "status": "completed",
+        "calls": 1,
+        "closed_calls": 0
+      },
+      {
         "cycle_id": "20261207",
-        "status": "completed",
-        "calls": 1,
-        "closed_calls": 0
-      },
-      {
-        "cycle_id": "20261206-1",
-        "status": "completed",
-        "calls": 1,
-        "closed_calls": 0
-      },
-      {
-        "cycle_id": "20261206",
         "status": "completed",
         "calls": 1,
         "closed_calls": 0

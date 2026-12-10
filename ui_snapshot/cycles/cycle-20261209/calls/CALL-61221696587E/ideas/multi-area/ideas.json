@@ -1,0 +1,384 @@
+[
+  {
+    "title": "Stablecoins research idea: Any operation that would cause an account to be unable to satisfy...",
+    "problem": "Any operation that would cause an account to be unable to satisfy its obligations — such as sending away too much balance — will fail.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint",
+    "layer": "Idea",
+    "research_area": "Stablecoins",
+    "why_important": "This synthesis draws on 1 clustered signal(s) from 1 independent source(s) across 1 layer(s). It rests on a single source and is not repeated evidence.",
+    "existing_solutions": "Observed solution/activity signals include evaluation support, with activity associated with Stellar Horizon API Endpoints. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
+    "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Any operation that would cause an account to be unable to satisfy its obligations — such as sending away too much balance — will fail.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
+    "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Stellar Horizon API Endpoints.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/calls/CALL-61221696587E/synthesis/generated/stablecoins/stablecoins-research-synthesis-any-operation-that-would-cause-an-account-to-be-unable.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md",
+    "supporting_layers": [
+      "DataAvailability"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Stablecoins",
+      "#layer-dataavailability"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": false,
+        "testable_hypothesis": true,
+        "measurable_experiment": false,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 0.667,
+      "ready_for_proposal": false,
+      "ready_for_external_review": false,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "Emergence and the Realist Account of Cause",
+            "url": "https://openalex.org/W2000281377",
+            "authors": [
+              "Dave Elder‐Vass"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Assignment, Sequencing, and Comparison: An Account of the Operations Underlying Conscious Motion",
+            "url": "https://openalex.org/W7212416384",
+            "authors": [
+              "Orion Simerl"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "The 2003 Iraq War: Operations, Causes, and Consequences",
+            "url": "https://openalex.org/W2326919091",
+            "authors": [
+              "Youssef Bassil"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  },
+  {
+    "title": "Unscoped research idea: Submodules are tried from the public repo first and only the ones...",
+    "problem": "Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://github.com/stellar/stellar-core",
+    "layer": "Idea",
+    "research_area": "Unscoped",
+    "why_important": "This synthesis draws on 3 clustered signal(s) from 2 independent source(s) across 2 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem.",
+    "existing_solutions": "Observed solution/activity signals include practitioner pain point, with activity associated with Unknown. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
+    "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
+    "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Not identified: the cited evidence does not name authors or organisations.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-7b7a194ffa0841e5.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-57348315aaa089d3.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md",
+    "supporting_layers": [
+      "OpenSource",
+      "Practitioner"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Unscoped",
+      "#layer-opensource",
+      "#layer-practitioner"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": false,
+        "testable_hypothesis": true,
+        "measurable_experiment": false,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 0.667,
+      "ready_for_proposal": false,
+      "ready_for_external_review": false,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "Sustainable Diets - A submodule in the SustainComp Curriculum",
+            "url": "https://openalex.org/W4405905387",
+            "authors": [
+              "Frøydis Nordgård Vik",
+              "Margrethe Hovda Røed",
+              "Camilla Bjornes"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Computing submodules of points of general Drinfeld modules over finite fields",
+            "url": "https://openalex.org/W7127580235",
+            "authors": [
+              "Antoine Leudière",
+              "Renate Scheidler"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Safety and Sensing: submodule of the Environment Observation Module",
+            "url": "https://openalex.org/W2736266674",
+            "authors": [
+              "Sander S. van Leeuwen",
+              "Peggy Goris"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  },
+  {
+    "title": "Unscoped research idea: The findings indicate that price shocks may have a signaling effect but...",
+    "problem": "The findings indicate that price shocks may have a signaling effect but also that market capitalization may be an insufficient metric for assessing the liquidity and valuation of (inefficient) crypto assets.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://doi.org/10.2139/ssrn.4183105",
+    "layer": "Idea",
+    "research_area": "Unscoped",
+    "why_important": "This synthesis draws on 1 clustered signal(s) from 1 independent source(s) across 1 layer(s). It rests on a single source and is not repeated evidence.",
+    "existing_solutions": "Observed solution/activity signals include research problem, with activity associated with Lennart Ante. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "No defensible unresolved research gap can be established from the current evidence alone. Further corroboration and existing-solution review are required before promoting this cluster as a research gap.",
+    "idea": "No research idea is proposed from this cluster yet: the evidence does not establish a research gap. Review the cited sources first. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"The findings indicate that price shocks may have a signaling effect but also that market capitalization may be an insufficient metric for assessing the liquidity and valuation of (inefficient) crypto assets.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Not designed: the synthesis does not establish a research gap to evaluate.",
+    "prototype_scope": "Not scoped: the synthesis does not establish a research gap to prototype against.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Lennart Ante.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-the-findings-indicate-that-price-shocks-may-have-a-signaling.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md",
+    "supporting_layers": [
+      "Literature"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Unscoped",
+      "#layer-literature",
+      "#liquidity"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": false,
+        "testable_hypothesis": true,
+        "measurable_experiment": false,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 0.667,
+      "ready_for_proposal": false,
+      "ready_for_external_review": false,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "Oil price shocks and agricultural commodity prices",
+            "url": "https://openalex.org/W2024678400",
+            "authors": [
+              "Yudong Wang",
+              "Chongfeng Wu",
+              "Li Yang"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "The impact of uncertainty shocks on the volatility of commodity prices",
+            "url": "https://openalex.org/W2776069088",
+            "authors": [
+              "Dimitrios Bakas",
+              "Athanasios Triantafyllou"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "World shocks, world prices, and business cycles: An empirical investigation",
+            "url": "https://openalex.org/W2476128343",
+            "authors": [
+              "Andrés Fernández",
+              "Stephanie Schmitt‐Grohé",
+              "Martín Uribe"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  },
+  {
+    "title": "Unscoped research idea: Through meticulous scrutiny of smart contract code, formal verification serves to identify...",
+    "problem": "Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://doi.org/10.2139/ssrn.4883840",
+    "layer": "Idea",
+    "research_area": "Unscoped",
+    "why_important": "This synthesis draws on 8 clustered signal(s) from 8 independent source(s) across 1 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem.",
+    "existing_solutions": "Observed solution/activity signals include research problem, with activity associated with Abhishek Rawat, Rajat Verma, Bernardinus Harnadi, Erdhi Widyarto, Elliot Jones, William J. Knottenbelt, Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "Provisional research gap: the collected evidence contains 3 unresolved-limitation signal(s) across 7 independent evidence unit(s). This is a candidate gap, not a novelty claim, and requires external literature/open-source validation.",
+    "idea": "Scope a study of the source-stated problem \"Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.\" and validate it against the cited evidence before any prototype. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "hypothesis": "If a scoped intervention addresses the source-stated problem \"Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.\", then a measurable improvement over the current baseline should be observable.",
+    "experiment_direction": "Define 2-3 measurable metrics for the source-stated problem and compare the current baseline with the proposed intervention. Data: not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "prototype_scope": "Not scoped yet: the cited evidence does not describe a prototype; derive it from the source-stated problem.",
+    "expected_dataset_need": "Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "likely_collaborators": "Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Abhishek Rawat, Rajat Verma; Bernardinus Harnadi, Erdhi Widyarto; Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón; René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas; Md Tauseef Alam, Raju Halder, Abyayananda Maiti.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-through-meticulous-scrutiny-of-smart-contract-code-formal-verification-serves.md",
+    "source_inputs": "- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md\n- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md",
+    "supporting_layers": [
+      "Literature"
+    ],
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Unscoped",
+      "#layer-literature"
+    ],
+    "validation": {
+      "checks": {
+        "problem_present": true,
+        "gap_present": true,
+        "testable_hypothesis": true,
+        "measurable_experiment": true,
+        "feasibility_stated": true,
+        "evidence_linked": true
+      },
+      "validation_score": 1.0,
+      "ready_for_proposal": true,
+      "ready_for_external_review": true,
+      "novelty_status": "external_search_completed",
+      "novelty_claim": "External search completed; novelty is not proven and any overlap must be reviewed.",
+      "novelty_search": {
+        "similar_work": [
+          {
+            "title": "Advancing Blockchain Security: The Imperative of Formal Verification for Smart Contracts Editorial",
+            "url": "https://openalex.org/W4402185654",
+            "authors": [
+              "Abhishek Rawat",
+              "Rajat Verma"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Advancing Blockchain Security: The Imperative of Formal Verification for Smart Contracts Editorial",
+            "url": "https://openalex.org/W4401222102",
+            "authors": [
+              "Abhishek Rawat",
+              "Rajat Verma"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          },
+          {
+            "title": "Empowering Agriculture: Microgrid Optimization with Dynamic Evolutionary Swarm Algorithm for Sustainable Smart Farm in Coastal Morocco",
+            "url": "https://openalex.org/W4392943044",
+            "authors": [
+              "Raja Mouachi",
+              "Mohammed Ali Jallal",
+              "Remmach Hassnae",
+              "Mustapha Raoufi",
+              "Fatima Gharnati"
+            ],
+            "overlap_type": "UNKNOWN",
+            "limitations": []
+          }
+        ],
+        "strongest_overlap": "",
+        "remaining_gap": "External search completed; returned works are related search results and are not treated as overlap unless title-level similarity is substantial.",
+        "search_coverage": 1.0,
+        "query_executed": true,
+        "result_count": 3,
+        "novelty_status": "NO_OVERLAP_IN_SEARCH",
+        "novelty_confidence": "Unassessed",
+        "search_mode": "external",
+        "search_sources": [
+          "OpenAlex"
+        ],
+        "coverage_note": "Single-database title search; absence of overlap here does not establish novelty."
+      }
+    }
+  }
+]

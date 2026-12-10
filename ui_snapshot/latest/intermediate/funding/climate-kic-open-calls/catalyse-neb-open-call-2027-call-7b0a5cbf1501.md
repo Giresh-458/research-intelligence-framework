@@ -56,6 +56,8 @@
 
 **We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
 Accept all Accept only necessary
+**We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
+Accept all Accept only necessary
 [![EU, EIT Community and NEB logos](https://neb.eitcommunity.eu/wp-content/uploads/2024/02/Logos.png)](https://neb.eitcommunity.eu/)
   * [Open Calls](https://neb.eitcommunity.eu/open-calls/)
     * [Catalyse NEB – Open Call 2027](https://neb.eitcommunity.eu/catalyse-neb-2027/)
@@ -202,14 +204,14 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         Source: https://neb.eitcommunity.eu/catalyse-neb-2027/
         Application URL: https://neb.awardsplatform.com/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-08T13:24:18.328431+00:00
+        Retrieved At: 2026-12-09T15:06:48.671811+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://neb.eitcommunity.eu/catalyse-neb-2027/
-        - Retrieved At: 2026-12-08T13:24:18.328431+00:00
+        - Retrieved At: 2026-12-09T15:06:48.671811+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -227,7 +229,7 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         - Funding Call Id: CALL-7B0A5CBF1501
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
@@ -260,6 +262,8 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
   * [Contact](https://neb.eitcommunity.eu/contact/)
 
 
+**We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
+Accept all Accept only necessary
 **We use cookies** on our website to enable the self-assessment tool, and to analyze website traffic by using Google analytics. By clicking ‘accept all’, you consent to our use of cookies and Google Analytics. You can find more information about the use of your data in our [Privacy Policy.](https://www.eitcommunity.eu/privacy-policy)
 Accept all Accept only necessary
 [![EU, EIT Community and NEB logos](https://neb.eitcommunity.eu/wp-content/uploads/2024/02/Logos.png)](https://neb.eitcommunity.eu/)

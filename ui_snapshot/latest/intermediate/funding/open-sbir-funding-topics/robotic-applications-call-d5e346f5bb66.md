@@ -1,4 +1,4 @@
-# Grant: Human-to-Technology Interfaces and Decentralized Applications (dApps)
+# Grant: Robotic Applications
 
         ## Problem Intelligence
         **Selected Problem**: Insufficient problem signal
@@ -44,7 +44,7 @@ A **lock** (Lock A locked padlock) or **https://** means you’ve safely connect
 Menu
 ![Close](https://www.sbir.gov/sites/all/themes/sbir/dist/uswds-img/usa-icons/close.svg)
 [Contact Us ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/comment-small-icon.svg)](https://www.sbir.gov/contact-us)
-[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012404#dashboard-login-modal)
+[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012497#dashboard-login-modal)
 [Register ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/pencil-blue.svg)](https://app.www.sbir.gov/company-registration/overview)
   * About
 Learn how we help, and about our programs 
@@ -82,12 +82,12 @@ Stay connected with our innovation ecosystem
 # Topic
 Funding Opportunities
 [![Icon: back arrow](https://www.sbir.gov/sites/all/themes/sbir/dist/img/back-icon.svg)Back to Funding Opportunities Search](https://www.sbir.gov/topics)
-## Human-to-Technology Interfaces and Decentralized Applications (dApps)
+## Robotic Applications
 ![Seal of the Agency: NSF](https://www.sbir.gov/sites/all/themes/sbir/dist/img/govt-seals/nsf-seal-small.png)
 ### Funding Agency
 NSF
 **Year:** 2026
-**Topic Number:** DL12
+**Topic Number:** R3
 **Solicitation Number:** NSF 26-510
 Tagged as:
 BOTH
@@ -170,17 +170,17 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         #https #sbir #gov-sites
 
         ## Source Details
-        Source: https://www.sbir.gov/topics/1012404
+        Source: https://www.sbir.gov/topics/1012497
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-08T13:26:04.878991+00:00
+        Retrieved At: 2026-12-09T15:08:27.631870+00:00
 
         ## Layer
         Funding
 
         ## Provenance
-        - Source URL: https://www.sbir.gov/topics/1012404
-        - Retrieved At: 2026-12-08T13:26:04.878991+00:00
+        - Source URL: https://www.sbir.gov/topics/1012497
+        - Retrieved At: 2026-12-09T15:08:27.631870+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -188,12 +188,12 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
 
         ## Shared Metadata
         - Agent: funding
-        - Title: Human-to-Technology Interfaces and Decentralized Applications (dApps)
-        - Source: https://www.sbir.gov/topics/1012404
-        - Funding Call Id: CALL-725ACD589134
+        - Title: Robotic Applications
+        - Source: https://www.sbir.gov/topics/1012497
+        - Funding Call Id: CALL-D5E346F5BB66
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -216,7 +216,7 @@ A **lock** (Lock A locked padlock) or **https://** means you’ve safely connect
 Menu
 ![Close](https://www.sbir.gov/sites/all/themes/sbir/dist/uswds-img/usa-icons/close.svg)
 [Contact Us ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/comment-small-icon.svg)](https://www.sbir.gov/contact-us)
-[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012404#dashboard-login-modal)
+[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012497#dashboard-login-modal)
 [Register ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/pencil-blue.svg)](https://app.www.sbir.gov/company-registration/overview)
   * About
 Learn how we help, and about our programs 
@@ -254,12 +254,12 @@ Stay connected with our innovation ecosystem
 # Topic
 Funding Opportunities
 [![Icon: back arrow](https://www.sbir.gov/sites/all/themes/sbir/dist/img/back-icon.svg)Back to Funding Opportunities Search](https://www.sbir.gov/topics)
-## Human-to-Technology Interfaces and Decentralized Applications (dApps)
+## Robotic Applications
 ![Seal of the Agency: NSF](https://www.sbir.gov/sites/all/themes/sbir/dist/img/govt-seals/nsf-seal-small.png)
 ### Funding Agency
 NSF
 **Year:** 2026
-**Topic Number:** DL12
+**Topic Number:** R3
 **Solicitation Number:** NSF 26-510
 Tagged as:
 BOTH

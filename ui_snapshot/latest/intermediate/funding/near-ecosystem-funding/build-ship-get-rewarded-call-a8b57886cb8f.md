@@ -105,14 +105,14 @@ Activities
         Source: https://www.nearprotocolrewards.com/
         Application URL: https://airtable.com/appFoIqAoY0ikoVIb/shr4u30KcGeNJwhKu
         Source Type: Web Traversal
-        Retrieved At: 2026-12-08T13:23:26.988579+00:00
+        Retrieved At: 2026-12-09T15:06:03.302850+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.nearprotocolrewards.com/
-        - Retrieved At: 2026-12-08T13:23:26.988579+00:00
+        - Retrieved At: 2026-12-09T15:06:03.302850+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -126,7 +126,7 @@ Activities
         - Funding Call Id: CALL-A8B57886CB8F
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: NEAR Ecosystem Funding

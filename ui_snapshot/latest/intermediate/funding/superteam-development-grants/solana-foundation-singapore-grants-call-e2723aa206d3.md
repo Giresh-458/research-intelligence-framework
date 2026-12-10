@@ -49,6 +49,7 @@ Open
 |
 SG
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-sg-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-sg-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -163,20 +164,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #decision #infrastructure #climate
+        #decision #infrastructure #network
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/solana-foundation-sg-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-08T13:22:59.256241+00:00
+        Retrieved At: 2026-12-09T15:05:25.697885+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-sg-grants
-        - Retrieved At: 2026-12-08T13:22:59.256241+00:00
+        - Retrieved At: 2026-12-09T15:05:25.697885+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -190,7 +191,7 @@ About
         - Funding Call Id: CALL-E2723AA206D3
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -218,6 +219,7 @@ Open
 |
 SG
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-sg-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-sg-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -314,4 +316,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #decision #infrastructure #climate
+        #Funding #general #decision #infrastructure #network

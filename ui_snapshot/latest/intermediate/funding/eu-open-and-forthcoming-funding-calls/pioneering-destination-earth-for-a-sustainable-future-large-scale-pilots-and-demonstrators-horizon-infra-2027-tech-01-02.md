@@ -69,14 +69,14 @@ Description: Expected Outcome: Actionable and widely tested research-to-action p
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-TECH-01-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-TECH-01-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-08T13:28:30.137263+00:00
+        Retrieved At: 2026-12-09T15:10:54.546803+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-TECH-01-02
-        - Retrieved At: 2026-12-08T13:28:30.137263+00:00
+        - Retrieved At: 2026-12-09T15:10:54.546803+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -101,7 +101,7 @@ Description: Expected Outcome: Actionable and widely tested research-to-action p
         - Funding Call Id: HORIZON-INFRA-2027-TECH-01-02
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

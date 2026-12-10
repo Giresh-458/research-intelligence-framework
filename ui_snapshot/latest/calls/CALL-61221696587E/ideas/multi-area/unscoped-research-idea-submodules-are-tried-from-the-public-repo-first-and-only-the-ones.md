@@ -46,15 +46,15 @@ Not yet determined: the cited evidence does not name the datasets this direction
 Not identified: the cited evidence does not name authors or organisations.
 
 ## Based On
-/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md
+/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md
 
 ## Supporting Layers
 OpenSource, Practitioner
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-5880bbb324b2b326.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-0557549fee347d38.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-a7113cdc4a3987cf.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-7b7a194ffa0841e5.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-57348315aaa089d3.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md
 
 ## Confidence
 Unassessed

@@ -174,14 +174,14 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         Source: https://solana.org/grants-funding
         Application URL: https://solana.org/grants-funding#how_to_apply
         Source Type: Web Traversal
-        Retrieved At: 2026-12-08T13:20:42.624784+00:00
+        Retrieved At: 2026-12-09T15:02:59.887289+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://solana.org/grants-funding
-        - Retrieved At: 2026-12-08T13:20:42.624784+00:00
+        - Retrieved At: 2026-12-09T15:02:59.887289+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -195,7 +195,7 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         - Funding Call Id: CALL-141B86F3E91D
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: Solana Grants and Funding

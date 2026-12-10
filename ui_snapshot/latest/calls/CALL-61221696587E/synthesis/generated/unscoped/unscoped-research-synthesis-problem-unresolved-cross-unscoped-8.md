@@ -1,10 +1,10 @@
-# Synthesis: Unscoped Research Synthesis (problem unresolved) cross-Unscoped-1
+# Synthesis: Unscoped Research Synthesis (problem unresolved) cross-Unscoped-8
 
 ## Problem
 No explicit problem statement found.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -53,7 +53,7 @@ Low
 - evidence_input_count: 3
 
 ## Provenance
-- synthesized_at: 2026-12-08T13:43:12.859205+00:00
+- synthesized_at: 2026-12-10T13:47:28.024700+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -69,7 +69,7 @@ Low
 - The evidence has cross-layer support. | support=1 | confidence=Low
 - There are unresolved-limitation signals in the collected evidence. | support=0 | confidence=None
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261208/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261209/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md
 - source_urls:
   - https://research.stellar.org/publications
 - notes: Cross-cluster synthesis over 1 source clusters.

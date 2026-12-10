@@ -69,14 +69,14 @@ Description: Expected Outcome: Activities under this topic will help progress to
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-08T13:27:56.367492+00:00
+        Retrieved At: 2026-12-09T15:10:26.530890+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage
-        - Retrieved At: 2026-12-08T13:27:56.367492+00:00
+        - Retrieved At: 2026-12-09T15:10:26.530890+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Activities under this topic will help progress to
         - Funding Call Id: HORIZON-MISS-2027-05-SOIL-06-two-stage
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261208
+        - Run Id: cycle-20261209
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
