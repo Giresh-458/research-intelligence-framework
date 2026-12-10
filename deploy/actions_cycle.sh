@@ -12,6 +12,7 @@
 #   RIF_BRANCH          branch to push the snapshot to (default main)
 #   RIF_MAX_SLICES      most slices in one run (default 12)
 #   RIF_CYCLE_ARGS      extra run_cycle.py arguments, e.g. "--collectors 4"
+#   RIF_CRASH_RETRIES   most retries of a slice killed by a signal (default 2)
 #
 # Exit codes: 0 ok (published or nothing new), 2 a slice failed (nothing pushed),
 #             3 publishing or pushing failed.
@@ -20,8 +21,11 @@ set -uo pipefail
 BRANCH="${RIF_BRANCH:-main}"
 MAX_SLICES="${RIF_MAX_SLICES:-12}"
 RIF_CYCLE_ARGS="${RIF_CYCLE_ARGS:-}"
+CRASH_RETRIES="${RIF_CRASH_RETRIES:-2}"
 LOG_DIR="logs"
 export PYTHONUTF8=1
+# Print every thread's Python stack if native code crashes the interpreter.
+export PYTHONFAULTHANDLER=1
 
 log() { printf '%s | %s\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" "$*"; }
 
@@ -46,6 +50,7 @@ PY
 
 slices_ok=0
 failed=0
+crashes=0
 for i in $(seq 1 "$MAX_SLICES"); do
     out="$LOG_DIR/slice-$i.json"
     log "slice $i: python run_cycle.py $RIF_CYCLE_ARGS"
@@ -55,6 +60,15 @@ for i in $(seq 1 "$MAX_SLICES"); do
     cat "$out"
     status="$(slice_status "$out")"
     log "slice $i: exit $code, status $status"
+    # An exit code of 128 or more means a signal killed the process (observed:
+    # "double free or corruption", exit 134, while collectors ran in parallel).
+    # Cycle state is saved, so running again resumes the unfinished stage.
+    # Ordinary errors (exit 1..127) still fail at once.
+    if [ "$code" -ge 128 ] && [ "$crashes" -lt "$CRASH_RETRIES" ]; then
+        crashes=$((crashes + 1))
+        log "slice $i crashed; retrying ($crashes of $CRASH_RETRIES)"
+        continue
+    fi
     if [ "$code" -ne 0 ]; then
         failed=1
         break
