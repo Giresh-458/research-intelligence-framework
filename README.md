@@ -28,7 +28,7 @@ RIF uses a structured, sequential pipeline to move from raw web data to structur
 - **3 Processing Agents**: Normalize, group, and trend the data (Tagging, Clustering, Trends).
 - **3 Intelligence Agents**: Generate insights and proposals (Ideas, Synthesis, Proposals).
 - **Shared Orchestrator**: Located in `core/`, handles caching, LLM routing, and network boundaries.
-- **Testing**: About 1,350 deterministic Pytest regression tests validate evidence gates and limits.
+- **Testing**: Over 1,600 deterministic Pytest regression tests validate evidence gates and limits.
 
 ## User interface
 
@@ -110,3 +110,7 @@ docs/          architecture and stage documentation (docs/history: past remediat
 run_cycle.py   advance the multi-day cycle by one stage-slice
 run_pipeline.py  run the whole pipeline once
 ```
+
+## License
+
+[MIT](LICENSE)
