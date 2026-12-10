@@ -137,16 +137,24 @@ def get_keywords(research_area: str | None) -> list[str]:
     return terms[:24] or ["research"]
 
 
+def _mission_queries() -> list[str]:
+    """The funding call's own search queries, cleaned and de-duplicated."""
+    queries = [cleaned_text(str(q)) for q in (current_funding_queries.get() or [])]
+    return list(dict.fromkeys(q for q in queries if q))
+
+
 def _search_terms(research_area: str | None) -> list[str]:
-    terms = list(get_keywords(research_area))
-    mission_queries = current_funding_queries.get() or []
-    for query in mission_queries:
-        text = cleaned_text(str(query))
-        if text and text not in terms:
-            terms.append(text)
+    # The call's full queries come first so the cap below can never drop them
+    # (observed live: with no area, get_keywords() returned 23 single words split
+    # out of those queries, they filled all 10 slots, and OpenAlex was searched
+    # for "technology" on its own).
+    mission = _mission_queries()
+    if mission and not research_area:
+        return mission[:10]
+    keywords = [term for term in get_keywords(research_area) if term not in mission]
     # Keep queries bounded; investigation questions are more informative than
     # a huge keyword OR expression and can otherwise make provider APIs noisy.
-    return terms[:10]
+    return (mission + keywords)[:10]
 
 
 def build_query(research_area: str | None) -> str:
@@ -299,7 +307,7 @@ def fetch_openalex_entries(
         [t for t in compact_terms if len(t.split()) >= 3]
         + [t for t in compact_terms if len(t.split()) < 3]
     )
-    queries = compact_terms[:4] or [research_area]
+    queries = compact_terms[:6] or [research_area]
     papers_by_id: dict[str, Paper] = {}
     for query in queries:
         enforce_api_spacing()
@@ -409,13 +417,24 @@ def fetch_semanticscholar_entries(research_area: str, max_results: int = MAX_PER
     return papers
 
 def fetch_crossref_entries(research_area: str, max_results: int = MAX_PER_SOURCE) -> list[Paper]:
-    enforce_api_spacing()
-    query = urllib.parse.quote(" ".join(_search_terms(research_area)))
-    url = f"https://api.crossref.org/works?query={query}&rows={max_results}"
-    data = _fetch_provider_json(url, "Crossref")
-    
+    # One request per call query: joining several topics into one string matches
+    # none of them well. Without call queries, keep the single keyword search.
+    queries = _mission_queries()[:6] or [" ".join(_search_terms(research_area))]
+    items: list[dict] = []
+    seen_dois: set[str] = set()
+    for text in queries:
+        enforce_api_spacing()
+        url = f"https://api.crossref.org/works?query={urllib.parse.quote(text)}&rows={max_results}"
+        data = _fetch_provider_json(url, "Crossref")
+        for item in data.get("message", {}).get("items", []):
+            doi_key = str(item.get("DOI") or "").lower()
+            if doi_key and doi_key in seen_dois:
+                continue
+            seen_dois.add(doi_key)
+            items.append(item)
+
     papers = []
-    for item in data.get("message", {}).get("items", []):
+    for item in items:
         title_list = item.get("title", [])
         title = title_list[0] if title_list else ""
         summary = item.get("abstract", "No abstract available.")
@@ -635,6 +654,11 @@ def process_area(
     
     scored_papers = []
     for p in unique_papers:
+        # The artifact contract requires authors, and one record without them
+        # raised during saving and failed the whole agent. Skip it; never invent one.
+        if not any(str(author).strip() for author in p.authors):
+            LOGGER.info("Skipping paper without authors: %s", p.title)
+            continue
         paper_year = p.published.year if p.published else 0
         # CLI/incremental scans keep the historical duplicate suppression. A
         # run-scoped pipeline scan must re-emit matching papers as this run's
