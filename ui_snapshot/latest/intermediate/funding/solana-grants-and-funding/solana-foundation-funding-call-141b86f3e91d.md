@@ -5,7 +5,7 @@
         **Confidence**: Medium
 
         ## Status
-        OPEN_CALL
+        UNKNOWN
 
         ## Funding Body
         Solana Grants and Funding
@@ -89,12 +89,7 @@ In the application, make sure to:
   * Lay out a well structured budget proposal, and include thoughtful milestones
 
 
-#### Application Review (~1 week)
-All applications are reviewed on a rolling basis.
-If an application warrants an in-depth review, Solana Foundation subject-matter experts (“SME”) will reach out to schedule a call. The due diligence process can include technical due diligence, market research, and other analyses to determine the project’s fit and usefulness to the Solana ecosystem.
-#### Decision & Contacting (~3 weeks)
-Applicants will be notified via the email provided in their application whether their proposal has been accepted or not.
-Approved applicants work with the Solana Foundation Legal Team to finalize the grant agreement.
+Given the large number of applications we receive, we will only contact you if we think your project is a good fit for funding. Not everyone will receive a response.
 ### Guidelines for Evaluation
 While the Solana Foundation appreciates a broad diversity of ideas in grant applications, there are a few common threads that the team always looks for.
   * Public Good
@@ -142,18 +137,11 @@ Resources
   * [Network Explorer](https://explorer.solana.com)
   * [Terms of Service](https://solana.org/tos)
 
-## Official Currentness Verification
-Official currentness verification: CURRENT APPLICATION EVIDENCE CONFIRMED
-Official currentness URL: https://solana.org/grants-funding
-sal, and include thoughtful milestones</li></ul></section><section id="application_review" class="grants_body-section-condensed__mPpnQ"><h4>Application Review (~1 week)</h4><p>All applications are reviewed on a rolling basis.</p><p>If an application warrants an in-depth review, Solana Foundation subject-matter experts (“SME”) will reach out to schedule a call. The due diligence process can include technical due diligence, market research, and other analyses to
-
         ## Research Mission
         How does the Solana protocol help the team or project achieve its goals in ways that are not possible elsewhere?
 
         ## Investigation Questions
-                - What challenges or constraints does the call identify for network, decision, solana foundation?
-        - What evidence, evaluation, or coordination gaps are described for network, decision, solana foundation?
-        - Which existing initiatives or approaches does the call name, and what gaps does it say remain?
+                None
 
         ## Focus Area
         General
@@ -168,24 +156,23 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #network #decision #solana-foundation
+        #network #org-next-image #solana-foundation
 
         ## Source Details
         Source: https://solana.org/grants-funding
         Application URL: https://solana.org/grants-funding#how_to_apply
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:02:59.887289+00:00
+        Retrieved At: 2026-12-10T16:57:48.791498+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://solana.org/grants-funding
-        - Retrieved At: 2026-12-09T15:02:59.887289+00:00
+        - Retrieved At: 2026-12-10T16:57:48.791498+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
-        - **status**: applications are reviewed on a rolling basis
         - **application_url**: * [How to apply](https://solana.org/grants-funding#how_to_apply)
 
         ## Shared Metadata
@@ -195,7 +182,7 @@ sal, and include thoughtful milestones</li></ul></section><section id="applicati
         - Funding Call Id: CALL-141B86F3E91D
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Solana Grants and Funding
@@ -263,12 +250,7 @@ In the application, make sure to:
   * Lay out a well structured budget proposal, and include thoughtful milestones
 
 
-#### Application Review (~1 week)
-All applications are reviewed on a rolling basis.
-If an application warrants an in-depth review, Solana Foundation subject-matter experts (“SME”) will reach out to schedule a call. The due diligence process can include technical due diligence, market research, and other analyses to determine the project’s fit and usefulness to the Solana ecosystem.
-#### Decision & Contacting (~3 weeks)
-Applicants will be notified via the email provided in their application whether their proposal has been accepted or not.
-Approved applicants work with the Solana Foundation Legal Team to finalize the grant agreement.
+Given the large number of applications we receive, we will only contact you if we think your project is a good fit for funding. Not everyone will receive a response.
 ### Guidelines for Evaluation
 While the Solana Foundation appreciates a broad diversity of ideas in grant applications, there are a few common threads that the team always looks for.
   * Public Good
@@ -316,10 +298,5 @@ Resources
   * [Network Explorer](https://explorer.solana.com)
   * [Terms of Service](https://solana.org/tos)
 
-## Official Currentness Verification
-Official currentness verification: CURRENT APPLICATION EVIDENCE CONFIRMED
-Official currentness URL: https://solana.org/grants-funding
-sal, and include thoughtful milestones</li></ul></section><section id="application_review" class="grants_body-section-condensed__mPpnQ"><h4>Application Review (~1 week)</h4><p>All applications are reviewed on a rolling basis.</p><p>If an application warrants an in-depth review, Solana Foundation subject-matter experts (“SME”) will reach out to schedule a call. The due diligence process can include technical due diligence, market research, and other analyses to
-
         ## Tags
-        #Funding #general #network #decision #solana-foundation
+        #Funding #general #network #org-next-image #solana-foundation

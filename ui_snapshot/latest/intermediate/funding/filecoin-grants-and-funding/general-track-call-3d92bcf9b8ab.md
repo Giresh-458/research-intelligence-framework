@@ -31,6 +31,7 @@
 
         ## Problem Preview
         [ Skip to content ](https://www.filpgf.io/propgf/#main)
+Heads up: the last day for submissions to be reviewed this year is December 15. Any proposals, milestones, or invoices received after that will be reviewed in January. Happy holidays, Filecoin community! 
 [ filpgf.io ](https://www.filpgf.io/) /  ProPGF 
 Powered by ![Karma](https://www.filpgf.io/karma-wordmark-light.svg) ![Karma](https://www.filpgf.io/karma-wordmark-dark.svg)
 [ Dashboard ](https://app.filpgf.io/dashboard) Funding 
@@ -147,14 +148,14 @@ info@karmahq.xyz
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:06:23.718748+00:00
+        Retrieved At: 2026-12-10T17:01:18.753225+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-09T15:06:23.718748+00:00
+        - Retrieved At: 2026-12-10T17:01:18.753225+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -168,7 +169,7 @@ info@karmahq.xyz
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding
@@ -178,6 +179,7 @@ info@karmahq.xyz
 
         ## Raw Content
         [ Skip to content ](https://www.filpgf.io/propgf/#main)
+Heads up: the last day for submissions to be reviewed this year is December 15. Any proposals, milestones, or invoices received after that will be reviewed in January. Happy holidays, Filecoin community! 
 [ filpgf.io ](https://www.filpgf.io/) /  ProPGF 
 Powered by ![Karma](https://www.filpgf.io/karma-wordmark-light.svg) ![Karma](https://www.filpgf.io/karma-wordmark-dark.svg)
 [ Dashboard ](https://app.filpgf.io/dashboard) Funding 

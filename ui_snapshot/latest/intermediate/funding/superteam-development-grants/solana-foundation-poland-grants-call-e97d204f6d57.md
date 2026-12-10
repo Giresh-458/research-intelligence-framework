@@ -160,14 +160,14 @@ About
         Source: https://superteam.fun/earn/grants/Poland-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:05:26.834386+00:00
+        Retrieved At: 2026-12-10T17:00:21.928824+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/Poland-grants
-        - Retrieved At: 2026-12-09T15:05:26.834386+00:00
+        - Retrieved At: 2026-12-10T17:00:21.928824+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +181,7 @@ About
         - Funding Call Id: CALL-E97D204F6D57
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

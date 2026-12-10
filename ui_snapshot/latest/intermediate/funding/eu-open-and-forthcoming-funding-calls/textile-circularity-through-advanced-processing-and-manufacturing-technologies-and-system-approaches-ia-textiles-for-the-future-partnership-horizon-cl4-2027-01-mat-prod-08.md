@@ -67,14 +67,14 @@ Description: Expected Outcome: Increased economically viable and functionally eq
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-08
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46825?topic=HORIZON-CL4-2027-01-MAT-PROD-08
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-09T15:10:15.240710+00:00
+        Retrieved At: 2026-12-10T17:04:49.618078+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-08
-        - Retrieved At: 2026-12-09T15:10:15.240710+00:00
+        - Retrieved At: 2026-12-10T17:04:49.618078+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Increased economically viable and functionally eq
         - Funding Call Id: HORIZON-CL4-2027-01-MAT-PROD-08
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

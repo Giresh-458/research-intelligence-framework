@@ -159,14 +159,14 @@ About
         Source: https://superteam.fun/earn/grants/australia-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:05:26.950994+00:00
+        Retrieved At: 2026-12-10T17:00:22.065166+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/australia-grants
-        - Retrieved At: 2026-12-09T15:05:26.950994+00:00
+        - Retrieved At: 2026-12-10T17:00:22.065166+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -180,7 +180,7 @@ About
         - Funding Call Id: CALL-6DF827A3EA8B
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

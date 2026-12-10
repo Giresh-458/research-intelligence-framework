@@ -152,6 +152,7 @@ Company
   * [Ripple Impact](https://ripple.com/impact/)
   * [About XRP](https://ripple.com/xrp/)
   * [Investments](https://ripple.com/investments/)
+  * [Compliance](https://ripple.com/legal/compliance/)
 
 
 [](https://www.facebook.com/rippleofficial)[](https://x.com/Ripple)[](https://www.youtube.com/channel/UCjok1uTSBUgvRYQaASz6YWw)[](https://www.linkedin.com/company/ripple)
@@ -194,14 +195,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:06:06.019722+00:00
+        Retrieved At: 2026-12-10T17:01:01.216476+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-09T15:06:06.019722+00:00
+        - Retrieved At: 2026-12-10T17:01:01.216476+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -215,7 +216,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Funding Call Id: CALL-EE96706A932F
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Ripple UBRI
@@ -346,6 +347,7 @@ Company
   * [Ripple Impact](https://ripple.com/impact/)
   * [About XRP](https://ripple.com/xrp/)
   * [Investments](https://ripple.com/investments/)
+  * [Compliance](https://ripple.com/legal/compliance/)
 
 
 [](https://www.facebook.com/rippleofficial)[](https://x.com/Ripple)[](https://www.youtube.com/channel/UCjok1uTSBUgvRYQaASz6YWw)[](https://www.linkedin.com/company/ripple)

@@ -169,14 +169,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-netherlands-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:05:25.577350+00:00
+        Retrieved At: 2026-12-10T17:00:20.461700+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-netherlands-grants
-        - Retrieved At: 2026-12-09T15:05:25.577350+00:00
+        - Retrieved At: 2026-12-10T17:00:20.461700+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -190,7 +190,7 @@ About
         - Funding Call Id: CALL-1525B0A7FFE8
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

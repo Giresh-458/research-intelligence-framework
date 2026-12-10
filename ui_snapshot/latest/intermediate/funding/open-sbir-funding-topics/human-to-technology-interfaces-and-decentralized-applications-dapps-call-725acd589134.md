@@ -1,4 +1,4 @@
-# Grant: Materials for Biomedical Applications
+# Grant: Human-to-Technology Interfaces and Decentralized Applications (dApps)
 
         ## Problem Intelligence
         **Selected Problem**: Insufficient problem signal
@@ -44,7 +44,7 @@ A **lock** (Lock A locked padlock) or **https://** means you’ve safely connect
 Menu
 ![Close](https://www.sbir.gov/sites/all/themes/sbir/dist/uswds-img/usa-icons/close.svg)
 [Contact Us ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/comment-small-icon.svg)](https://www.sbir.gov/contact-us)
-[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012349#dashboard-login-modal)
+[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012404#dashboard-login-modal)
 [Register ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/pencil-blue.svg)](https://app.www.sbir.gov/company-registration/overview)
   * About
 Learn how we help, and about our programs 
@@ -82,12 +82,12 @@ Stay connected with our innovation ecosystem
 # Topic
 Funding Opportunities
 [![Icon: back arrow](https://www.sbir.gov/sites/all/themes/sbir/dist/img/back-icon.svg)Back to Funding Opportunities Search](https://www.sbir.gov/topics)
-## Materials for Biomedical Applications
+## Human-to-Technology Interfaces and Decentralized Applications (dApps)
 ![Seal of the Agency: NSF](https://www.sbir.gov/sites/all/themes/sbir/dist/img/govt-seals/nsf-seal-small.png)
 ### Funding Agency
 NSF
 **Year:** 2026
-**Topic Number:** BM4
+**Topic Number:** DL12
 **Solicitation Number:** NSF 26-510
 Tagged as:
 BOTH
@@ -167,20 +167,20 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #https #sbir #biomedical
+        #https #sbir #gov-sites
 
         ## Source Details
-        Source: https://www.sbir.gov/topics/1012349
+        Source: https://www.sbir.gov/topics/1012404
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-09T15:08:27.403737+00:00
+        Retrieved At: 2026-12-10T17:03:26.389820+00:00
 
         ## Layer
         Funding
 
         ## Provenance
-        - Source URL: https://www.sbir.gov/topics/1012349
-        - Retrieved At: 2026-12-09T15:08:27.403737+00:00
+        - Source URL: https://www.sbir.gov/topics/1012404
+        - Retrieved At: 2026-12-10T17:03:26.389820+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -188,12 +188,12 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
 
         ## Shared Metadata
         - Agent: funding
-        - Title: Materials for Biomedical Applications
-        - Source: https://www.sbir.gov/topics/1012349
-        - Funding Call Id: CALL-DC251B185A16
+        - Title: Human-to-Technology Interfaces and Decentralized Applications (dApps)
+        - Source: https://www.sbir.gov/topics/1012404
+        - Funding Call Id: CALL-725ACD589134
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261209
+        - Run Id: cycle-20261210
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -216,7 +216,7 @@ A **lock** (Lock A locked padlock) or **https://** means you’ve safely connect
 Menu
 ![Close](https://www.sbir.gov/sites/all/themes/sbir/dist/uswds-img/usa-icons/close.svg)
 [Contact Us ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/comment-small-icon.svg)](https://www.sbir.gov/contact-us)
-[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012349#dashboard-login-modal)
+[Login ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/exit-arrow-blue.svg)](https://www.sbir.gov/topics/1012404#dashboard-login-modal)
 [Register ![](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sm-icons/pencil-blue.svg)](https://app.www.sbir.gov/company-registration/overview)
   * About
 Learn how we help, and about our programs 
@@ -254,12 +254,12 @@ Stay connected with our innovation ecosystem
 # Topic
 Funding Opportunities
 [![Icon: back arrow](https://www.sbir.gov/sites/all/themes/sbir/dist/img/back-icon.svg)Back to Funding Opportunities Search](https://www.sbir.gov/topics)
-## Materials for Biomedical Applications
+## Human-to-Technology Interfaces and Decentralized Applications (dApps)
 ![Seal of the Agency: NSF](https://www.sbir.gov/sites/all/themes/sbir/dist/img/govt-seals/nsf-seal-small.png)
 ### Funding Agency
 NSF
 **Year:** 2026
-**Topic Number:** BM4
+**Topic Number:** DL12
 **Solicitation Number:** NSF 26-510
 Tagged as:
 BOTH
@@ -321,4 +321,4 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
 <p>Proposals submitted in response to this program solicitation will be reviewed by</p> Ad hoc Review and/or Panel Review, Internal NSF Review, or External or internal subject-matter-expert(s) may also review the proposal.</p>
 
         ## Tags
-        #Funding #general #https #sbir #biomedical
+        #Funding #general #https #sbir #gov-sites
