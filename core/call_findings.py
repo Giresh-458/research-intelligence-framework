@@ -88,6 +88,7 @@ def collect_call_findings(run_root: Path, call_dir: Path) -> dict[str, Any]:
 
     payload = _read_json(call_dir / "normalized" / "records.json")
     records = payload if isinstance(payload, list) else (payload or {}).get("records", []) if isinstance(payload, dict) else []
+    shown: set[tuple[str, str, str]] = set()
     for record in records:
         if not isinstance(record, dict):
             continue
@@ -97,6 +98,15 @@ def collect_call_findings(run_root: Path, call_dir: Path) -> dict[str, Any]:
         gate = record.get("mission_relevance") if isinstance(record.get("mission_relevance"), dict) else {}
         problem = str(record.get("problem_statement") or "").strip()
         snippets = [str(s) for s in (record.get("evidence_snippets") or []) if str(s).strip()]
+        # The same paper can be posted under two DOIs (observed live on SSRN) and
+        # was listed twice. Merge only when title AND quoted text both match, so
+        # different works that share a title are still shown.
+        title_key = " ".join(str(record.get("title") or "").casefold().split())
+        if title_key and snippets:
+            key = (agent, title_key, " ".join(snippets[0].casefold().split()))
+            if key in shown:
+                continue
+            shown.add(key)
         findings[agent]["relevant"].append({
             "title": str(record.get("title") or "Untitled"),
             "url": str(record.get("source_url") or ""),

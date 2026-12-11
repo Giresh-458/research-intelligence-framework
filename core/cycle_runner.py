@@ -386,14 +386,21 @@ def run_downstream(cycle: Cycle, *, max_calls_per_slice: int = 2) -> dict[str, A
         # earlier ones).
         for agent_name, kept in _kept_counts_for_calls(root, call_ids).items():
             progress.set_agent_kept(agent_name, kept)
-        status = "running" if remaining else "done"
-        for stage_id in ("relevance_gate", "synthesis", "ideas", "proposals"):
-            progress.stage(stage_id, status)
+        _mark_downstream_stages(progress, len(call_ids), len(remaining))
     if remaining:
         cycle.mark("downstream", "pending", f"{len(remaining)} call(s) still pending")
         return {"status": "partial", "processed": processed, "remaining": remaining}
     cycle.mark("downstream", "done", f"{len(processed)} call(s) processed")
     return {"status": "done", "processed": processed}
+
+
+def _mark_downstream_stages(progress: Any, total: int, remaining: int) -> None:
+    """Close or keep open the per-call stages, replacing the "pending" message."""
+    status = "running" if remaining else "done"
+    detail = f"{remaining} call(s) pending" if remaining else f"{total} call(s) processed"
+    progress.stage("relevance_gate", status, detail=detail)
+    for stage_id in ("synthesis", "ideas", "proposals"):
+        progress.stage(stage_id, status)
 
 
 def _process_one_call(cycle: Cycle, context: FundingCallContext, run_id: str) -> dict[str, Any]:

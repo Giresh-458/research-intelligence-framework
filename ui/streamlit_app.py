@@ -827,7 +827,12 @@ def _render_status_view(
             columns = st.columns(2, gap="medium")
             for column, call in zip(columns, bc[row_start:row_start + 2]):
                 with column:
-                    render_call_card(call) if rich else _render_upcoming_card(call)
+                    # A statement, not a conditional expression: Streamlit "magic"
+                    # prints a bare expression's value, which showed "None".
+                    if rich:
+                        render_call_card(call)
+                    else:
+                        _render_upcoming_card(call)
     elif not ob:
         st.info(empty_status)
 
