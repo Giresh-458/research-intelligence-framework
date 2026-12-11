@@ -49,7 +49,6 @@ Open
 |
 US
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -62,7 +61,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United States](https://superteam.fun/earn/regions/usa)
+This grant is only open for people in [United States](https://superteam.fun/earn/regions/united-states)
 SKILLS NEEDED
 [Blockchain](https://superteam.fun/earn/skill/blockchain)
 CONTACT
@@ -170,14 +169,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-usa-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:00:19.465020+00:00
+        Retrieved At: 2026-12-11T18:20:19.307384+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-usa-grants
-        - Retrieved At: 2026-12-10T17:00:19.465020+00:00
+        - Retrieved At: 2026-12-11T18:20:19.307384+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -191,7 +190,7 @@ About
         - Funding Call Id: CALL-ECAA3CF7425C
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -219,7 +218,6 @@ Open
 |
 US
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -232,7 +230,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United States](https://superteam.fun/earn/regions/usa)
+This grant is only open for people in [United States](https://superteam.fun/earn/regions/united-states)
 SKILLS NEEDED
 [Blockchain](https://superteam.fun/earn/skill/blockchain)
 CONTACT

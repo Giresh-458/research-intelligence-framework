@@ -76,7 +76,6 @@ Better understand the application process and eligibility
 Stay connected with our innovation ecosystem 
     * [ Community ](https://www.sbir.gov/community)
     * [ Federal and State Technology (FAST) ](https://www.sbir.gov/community/fast)
-    * [ Growth Accelerator Fund Competition (GAFC) ](https://www.sbir.gov/community/gafc)
 
 
 # Topic
@@ -173,14 +172,14 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         Source: https://www.sbir.gov/topics/1012361
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:03:26.258927+00:00
+        Retrieved At: 2026-12-11T18:23:04.654120+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/1012361
-        - Retrieved At: 2026-12-10T17:03:26.258927+00:00
+        - Retrieved At: 2026-12-11T18:23:04.654120+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -193,7 +192,7 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         - Funding Call Id: CALL-451C68F504A7
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -248,7 +247,6 @@ Better understand the application process and eligibility
 Stay connected with our innovation ecosystem 
     * [ Community ](https://www.sbir.gov/community)
     * [ Federal and State Technology (FAST) ](https://www.sbir.gov/community/fast)
-    * [ Growth Accelerator Fund Competition (GAFC) ](https://www.sbir.gov/community/gafc)
 
 
 # Topic

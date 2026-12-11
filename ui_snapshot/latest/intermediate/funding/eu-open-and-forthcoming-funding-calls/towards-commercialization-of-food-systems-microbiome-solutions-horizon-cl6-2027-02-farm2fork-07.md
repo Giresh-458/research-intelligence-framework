@@ -67,14 +67,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-07
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-07
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-10T17:04:09.671289+00:00
+        Retrieved At: 2026-12-11T18:23:48.017578+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-07
-        - Retrieved At: 2026-12-10T17:04:09.671289+00:00
+        - Retrieved At: 2026-12-11T18:23:48.017578+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Project results are expected to contribute to all
         - Funding Call Id: HORIZON-CL6-2027-02-FARM2FORK-07
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

@@ -160,14 +160,14 @@ About
         Source: https://superteam.fun/earn/grants/korea-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:00:19.828325+00:00
+        Retrieved At: 2026-12-11T18:20:19.498769+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/korea-grants
-        - Retrieved At: 2026-12-10T17:00:19.828325+00:00
+        - Retrieved At: 2026-12-11T18:20:19.498769+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +181,7 @@ About
         - Funding Call Id: CALL-A256689ECA52
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

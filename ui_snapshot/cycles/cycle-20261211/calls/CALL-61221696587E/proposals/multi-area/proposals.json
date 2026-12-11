@@ -1,0 +1,215 @@
+[
+  {
+    "title": "Unscoped research idea: Through meticulous scrutiny of smart contract code, formal verification serves to identify... Proposal",
+    "problem": "Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.",
+    "funding_call_id": "CALL-61221696587E",
+    "funding_call_ids": [
+      "CALL-61221696587E"
+    ],
+    "source": "https://doi.org/10.2139/ssrn.4883840",
+    "layer": "Proposal",
+    "research_area": "Unscoped",
+    "why_important": "This synthesis draws on 8 clustered signal(s) from 8 independent source(s) across 1 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem. The proposal should convert this into a scoped research and implementation program with explicit deliverables rather than leaving it as an open-ended ecosystem recommendation.",
+    "existing_solutions": "Observed solution/activity signals include research problem, with activity associated with Abhishek Rawat, Rajat Verma, Bernardinus Harnadi, Erdhi Widyarto, Elliot Jones, William J. Knottenbelt, Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.",
+    "gap": "Provisional research gap: the collected evidence contains 3 unresolved-limitation signal(s) across 7 independent evidence unit(s). This is a candidate gap, not a novelty claim, and requires external literature/open-source validation.",
+    "idea": "Scope a study of the source-stated problem \"Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.\" and validate it against the cited evidence before any prototype. The near-term research idea is to formalize this into a bounded hypothesis, measurable prototype, and evaluation plan rather than leaving it as a broad ecosystem recommendation.",
+    "feasibility": "Unassessed",
+    "motivation": "This synthesis draws on 8 clustered signal(s) from 8 independent source(s) across 1 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem. The proposal should convert this into a scoped research and implementation program with explicit deliverables rather than leaving it as an open-ended ecosystem recommendation.",
+    "proposed_method": "Use the hypothesis as the proposal core: If a scoped intervention addresses the source-stated problem \"Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.\", then a measurable improvement over the current baseline should be observable. Then implement the bounded prototype scope (Not scoped yet: the cited evidence does not describe a prototype; derive it from the source-stated problem.) and formalize the intervention into measurable system components.",
+    "evaluation_plan": "Define 2-3 measurable metrics for the source-stated problem and compare the current baseline with the proposed intervention. Data: not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation. Evaluation should explicitly use or construct the following benchmark/data support: Not yet determined: the cited evidence does not name the datasets this direction would need; identify them from the sources before experimentation.",
+    "funding_alignment": "Aligned with Stellar Academic Research Grants - Academic Research Grants (CALL-61221696587E). The call states no specific deliverables; its stated scope is: Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages. Eligibility constraints: To qualify, your institution must be a degree-granting institution whose primary mission is research or higher education, and your institution must be able to confirm that you are authorized to lead research (PI status).. Duration: not stated, Amount: not stated. Likely collaborators: Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Abhishek Rawat, Rajat Verma; Bernardinus Harnadi, Erdhi Widyarto; Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón; René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas; Md Tauseef Alam, Raju Halder, Abyayananda Maiti.",
+    "based_on": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-through-meticulous-scrutiny-of-smart-contract-code-formal-verification-serves.md",
+    "confidence": "Unassessed",
+    "tags": [
+      "#Idea",
+      "#Intelligence",
+      "#Unscoped",
+      "#layer-literature",
+      "#Proposal"
+    ],
+    "evidence": [
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "Formal verification is incorporated into smart contracts to strengthen their reliability and to accelerate the adoption of blockchain technology in various industries."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "<jats:p>Blockchain technology has significantly transformed the digital landscape by implementing hitherto unheard-of degrees of decentralization, security, and transparency."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "The advent of smart contracts, emblematic of blockchain innovation, has rapidly become indispensable across various industries."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "Formal verification is incorporated into smart contracts to strengthen their reliability and to accelerate the adoption of blockchain technology in various industries."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "<jats:p>Blockchain technology has significantly transformed the digital landscape by implementing hitherto unheard-of degrees of decentralization, security, and transparency."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Abhishek Rawat, Rajat Verma",
+        "evidence_snippet": "The advent of smart contracts, emblematic of blockchain innovation, has rapidly become indispensable across various industries."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Bernardinus Harnadi, Erdhi Widyarto",
+        "evidence_snippet": "<jats:p>Since the world experienced the Covid-19 pandemic, the role of MSMEs in the e-commerce sector has grown rapidly and contributed 50% of Indonesia's GDP."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Bernardinus Harnadi, Erdhi Widyarto",
+        "evidence_snippet": "This research builds a Blockchain-based MSME transaction model using Federated Byzantine Agreement (FBA) algorithm to solve validation time problems."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Bernardinus Harnadi, Erdhi Widyarto",
+        "evidence_snippet": "However, currently there are still validation problems if it is to be implemented in MSMEs."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Bernardinus Harnadi, Erdhi Widyarto",
+        "evidence_snippet": "This research aims to resolve validation time constraints in the implementation of MSMEs."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón",
+        "evidence_snippet": "evaluated for its impact on scalability, privacy, storage efficiency,"
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón",
+        "evidence_snippet": "in reducing blockchain storage costs, enhancing privacy, and maintaining"
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón",
+        "evidence_snippet": "at a higher cost and lower scalability. By combining these strategies, a"
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Manuel J. Fernández-Iglesias, Christian Delgado von Eitzen, Luis Anido Rifón",
+        "evidence_snippet": "effectively utilised to meet the demanding requirements of modern supply"
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas",
+        "evidence_snippet": "Satisfiability Modulo Theories provides a formal analysis to prove correctness of tender offers properties, verified properties ensures system reliability."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas",
+        "evidence_snippet": "Systems that provide formal verification, decentralization, authentication, trust and transparency can mitigate these risks."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas",
+        "evidence_snippet": "Tenders are developed using centralized unverified systems, which reduce transparency, fairness and trust on the process, it also reduces the ability to detect malicious attempts to manipulate the process. Systems that provide formal verification, decentralization, authentication, trust and transparency can mitigate..."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Rocío Aldeco-Pérez, Everardo Bárcenas",
+        "evidence_snippet": "Systems that provide formal verification, decentralization, authentication, trust and transparency can mitigate these risks. Satisfiability Modulo Theories provides a formal analysis to prove correctness of tender offers properties, verified properties ensures system reliability. In addition, one technology that cla..."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Md Tauseef Alam, Raju Halder, Abyayananda Maiti",
+        "evidence_snippet": "To ameliorate this, in this paper, we propose a systematic approach to model and formally verify the real-time properties of the pub-sub interoperability protocol, with a special focus on message communication through API calls among publishers, subscribers, and brokers."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Md Tauseef Alam, Raju Halder, Abyayananda Maiti",
+        "evidence_snippet": "<jats:p>In recent times, the research on blockchain interoperability has gained momentum, enabling the entities from different heterogeneous blockchain networks to communicate with each other seamlessly."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Md Tauseef Alam, Raju Halder, Abyayananda Maiti",
+        "evidence_snippet": "To the best of our knowledge, this is the first proposal of its kind to formally verify the blockchain pub-sub interoperability protocol using model checking.</jats:p>"
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Md Tauseef Alam, Raju Halder, Abyayananda Maiti",
+        "evidence_snippet": "<jats:p>In recent times, the research on blockchain interoperability has gained momentum, enabling the entities from different heterogeneous blockchain networks to communicate with each other seamlessly. Amid the proliferation of blockchain ventures, for ensuring the correctness of inter-blockchain communication pro..."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Everardo Bárcenas, Rocío Aldeco-Pérez",
+        "evidence_snippet": "Subsequently, this survey proposes an alternative formal verification based on description logic."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Everardo Bárcenas, Rocío Aldeco-Pérez",
+        "evidence_snippet": "These publications detail specifications, verification tools, and relevant experiments."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Everardo Bárcenas, Rocío Aldeco-Pérez",
+        "evidence_snippet": "Formal verification entails testing software to ensure it operates as specified."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "René Dávila, Everardo Bárcenas, Rocío Aldeco-Pérez",
+        "evidence_snippet": "Formal verification entails testing software to ensure it operates as specified. Smart contracts are self-executing contracts with the terms of the agreement directly written into lines of code."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Elliot Jones, William J. Knottenbelt",
+        "evidence_snippet": "We use the DeepSeek R1 API for this demonstration and found that we were able to generate correct proofs for each of the non-trivial lemmas present in the verification."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Elliot Jones, William J. Knottenbelt",
+        "evidence_snippet": "Formal verification allows us to ensure the correctness of such protocols, but requires high levels of effort and expertise to carry out and thus is often omitted in the development process."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Elliot Jones, William J. Knottenbelt",
+        "evidence_snippet": "For this reason, it is paramount to ensure their correct design and implementation to prevent such adversaries from carrying out malicious behaviour. Formal verification allows us to ensure the correctness of such protocols, but requires high levels of effort and expertise to carry out and thus is often omitted in t..."
+      },
+      {
+        "agent_name": "Literature",
+        "source_name": "Elliot Jones, William J. Knottenbelt",
+        "evidence_snippet": "We demonstrate the effectiveness of IsabeLLM by using it to develop a novel model of Bitcoin's Proof of Work consensus protocol and verify its correctness. We use the DeepSeek R1 API for this demonstration and found that we were able to generate correct proofs for each of the non-trivial lemmas present in the verifi..."
+      }
+    ],
+    "validation": {
+      "checks": {
+        "problem": true,
+        "gap": true,
+        "method": true,
+        "evaluation": true,
+        "funding_alignment": true,
+        "idea_validation_present": true,
+        "external_novelty_validation": true,
+        "human_submission_review": false
+      },
+      "validation_score": 0.875,
+      "funding_requirements": {},
+      "funding_compliance": {},
+      "ready_for_submission": false,
+      "status": "draft_requires_human_review"
+    },
+    "eligibility": {
+      "eligible_for_proposal_review": true,
+      "novelty_status": "external_search_completed",
+      "reason": "Idea passed its local validation and external novelty validation."
+    }
+  }
+]

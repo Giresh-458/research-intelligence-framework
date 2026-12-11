@@ -1,0 +1,168 @@
+{
+  "run_id": "cycle-20261211",
+  "status": "completed",
+  "started_at": "2026-12-11T18:17:35.562765+00:00",
+  "updated_at": "2026-12-11T18:40:00.297469+00:00",
+  "ended_at": "2026-12-11T18:40:00.297463+00:00",
+  "stopped_at": null,
+  "detail": "cycle report written",
+  "stages": [
+    {
+      "id": "funding",
+      "label": "Funding",
+      "status": "done",
+      "started_at": "2026-12-11T18:17:35.582882+00:00",
+      "ended_at": "2026-12-11T18:40:00.292968+00:00",
+      "detail": "1 valid call(s)"
+    },
+    {
+      "id": "call_gate",
+      "label": "Call gate",
+      "status": "done",
+      "started_at": "2026-12-11T18:25:26.628619+00:00",
+      "ended_at": "2026-12-11T18:40:00.293671+00:00",
+      "detail": ""
+    },
+    {
+      "id": "collection",
+      "label": "Collector agents",
+      "status": "done",
+      "started_at": "2026-12-11T18:25:26.629229+00:00",
+      "ended_at": "2026-12-11T18:40:00.294294+00:00",
+      "detail": "11 agent(s) finished (10 produced evidence)"
+    },
+    {
+      "id": "relevance_gate",
+      "label": "Relevance gate",
+      "status": "done",
+      "started_at": "2026-12-11T18:37:11.035775+00:00",
+      "ended_at": "2026-12-11T18:40:00.294930+00:00",
+      "detail": "1 call(s) processed"
+    },
+    {
+      "id": "synthesis",
+      "label": "Synthesis",
+      "status": "done",
+      "started_at": "2026-12-11T18:39:58.944360+00:00",
+      "ended_at": "2026-12-11T18:40:00.295598+00:00",
+      "detail": ""
+    },
+    {
+      "id": "ideas",
+      "label": "Ideas",
+      "status": "done",
+      "started_at": "2026-12-11T18:39:58.945056+00:00",
+      "ended_at": "2026-12-11T18:40:00.296155+00:00",
+      "detail": ""
+    },
+    {
+      "id": "proposals",
+      "label": "Proposals",
+      "status": "done",
+      "started_at": "2026-12-11T18:39:58.945692+00:00",
+      "ended_at": "2026-12-11T18:40:00.296847+00:00",
+      "detail": ""
+    }
+  ],
+  "agents": [
+    {
+      "name": "literature",
+      "label": "Literature",
+      "status": "done",
+      "sources_done": 33,
+      "sources_total": 0,
+      "kept": 9,
+      "reason": ""
+    },
+    {
+      "name": "lab",
+      "label": "Labs",
+      "status": "done",
+      "sources_done": 8,
+      "sources_total": 8,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "name": "company",
+      "label": "Company",
+      "status": "done",
+      "sources_done": 12,
+      "sources_total": 23,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "regulation",
+      "label": "Regulation",
+      "status": "done",
+      "sources_done": 14,
+      "sources_total": 21,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "opensource",
+      "label": "Open source",
+      "status": "done",
+      "sources_done": 29,
+      "sources_total": 29,
+      "kept": 2,
+      "reason": ""
+    },
+    {
+      "name": "practitioner",
+      "label": "Practitioner",
+      "status": "done",
+      "sources_done": 33,
+      "sources_total": 15,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "name": "investment",
+      "label": "Investment",
+      "status": "done",
+      "sources_done": 31,
+      "sources_total": 11,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "failure",
+      "label": "Failure",
+      "status": "done",
+      "sources_done": 23,
+      "sources_total": 12,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "data_availability",
+      "label": "Data availability",
+      "status": "done",
+      "sources_done": 35,
+      "sources_total": 25,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "name": "hackathon",
+      "label": "Hackathon",
+      "status": "done",
+      "sources_done": 6,
+      "sources_total": 10,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "expert",
+      "label": "Expert",
+      "status": "done",
+      "sources_done": 22,
+      "sources_total": 15,
+      "kept": 0,
+      "reason": ""
+    }
+  ]
+}

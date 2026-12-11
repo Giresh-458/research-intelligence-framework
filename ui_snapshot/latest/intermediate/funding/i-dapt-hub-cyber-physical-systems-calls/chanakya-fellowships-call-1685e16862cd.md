@@ -147,8 +147,8 @@ Remind Later  Got it
 [ ![I-DAPT Logo](https://www.idapthub.org/frontend/img/logo-for-website.gif) I-DAPT-HUB FOUNDATION ](https://www.idapthub.org/applications/index.html)
 office.idapt@iitbhu.ac.in
 www.idapthub.org
-VISITORS: **367910**
-Thu Dec 10 2026 17:05:37 GMT+0000 (Coordinated Universal Time)
+VISITORS: **371148**
+Fri Dec 11 2026 18:25:07 GMT+0000 (Coordinated Universal Time)
 #### Technology Areas
 [» Technology Development](https://www.idapthub.org/footer/technology_development) [» HR Skill Development](https://www.idapthub.org/footer/hr_skill) [» Start-up](https://www.idapthub.org/footer/start_up) [» Collaboration](https://www.idapthub.org/footer/collaboration) [» Data Center](https://www.idapthub.org/data) [» Awards](https://www.idapthub.org/awards)
 #### Sectors & Initiatives
@@ -189,14 +189,14 @@ mb-0">Apply Now</h4> </div> <div class="card-body"> <p class="mb-4">Applications
         Source: https://www.idapthub.org/applications/chanakya_fellowships
         Application URL: https://www.idapthub.org/frontend/docs/chanakya/1_chanakya_ug_fellowship_I.docx
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:05:39.730542+00:00
+        Retrieved At: 2026-12-11T18:25:09.298750+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.idapthub.org/applications/chanakya_fellowships
-        - Retrieved At: 2026-12-10T17:05:39.730542+00:00
+        - Retrieved At: 2026-12-11T18:25:09.298750+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -211,7 +211,7 @@ mb-0">Apply Now</h4> </div> <div class="card-body"> <p class="mb-4">Applications
         - Funding Call Id: CALL-1685E16862CD
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: I-DAPT Hub Cyber-Physical Systems Calls
@@ -337,8 +337,8 @@ Remind Later  Got it
 [ ![I-DAPT Logo](https://www.idapthub.org/frontend/img/logo-for-website.gif) I-DAPT-HUB FOUNDATION ](https://www.idapthub.org/applications/index.html)
 office.idapt@iitbhu.ac.in
 www.idapthub.org
-VISITORS: **367910**
-Thu Dec 10 2026 17:05:37 GMT+0000 (Coordinated Universal Time)
+VISITORS: **371148**
+Fri Dec 11 2026 18:25:07 GMT+0000 (Coordinated Universal Time)
 #### Technology Areas
 [» Technology Development](https://www.idapthub.org/footer/technology_development) [» HR Skill Development](https://www.idapthub.org/footer/hr_skill) [» Start-up](https://www.idapthub.org/footer/start_up) [» Collaboration](https://www.idapthub.org/footer/collaboration) [» Data Center](https://www.idapthub.org/data) [» Awards](https://www.idapthub.org/awards)
 #### Sectors & Initiatives

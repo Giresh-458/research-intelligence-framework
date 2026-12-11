@@ -6,8 +6,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -16,7 +16,7 @@
     "source_id": "doi:10.2139/ssrn.4908472",
     "source_url": "https://doi.org/10.2139/ssrn.4908472",
     "canonical_url": "https://doi.org/10.2139/ssrn.4908472",
-    "collected_at": "2026-12-10T17:10:17.413139+00:00",
+    "collected_at": "2026-12-11T18:29:21.848535+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -72,10 +72,10 @@
     "agent_specific_fields": {
       "Publication Date": "2024-01-01 00:00:00+00:00",
       "Authors": "- Abhishek Rawat - Rajat Verma",
-      "Combined Ranking Score": "0.252",
+      "Combined Ranking Score": "0.2519",
       "Relevance Score": "0.2174",
       "Impact Score": "0.16666666666666666",
-      "Recency Score": "0.4115",
+      "Recency Score": "0.411",
       "Problem Clarity Score": "0.3269",
       "Doi": "10.2139/ssrn.4908472",
       "Evidence Type": "Scholarly publication record",
@@ -145,10 +145,10 @@
         "doi": "10.2139/ssrn.4908472",
         "venue": "Elsevier BV",
         "retrieval_timestamp": "",
-        "score": 0.252,
+        "score": 0.2519,
         "relevance_score": 0.2174,
         "impact_score": 0.16666666666666666,
-        "recency_score": 0.4115,
+        "recency_score": 0.411,
         "problem_clarity_score": 0.3269,
         "semantic_score": 0.170059,
         "source_type": "Research publication",
@@ -306,8 +306,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.413139+00:00",
-    "last_seen": "2026-12-10T17:10:17.413139+00:00",
+    "first_seen": "2026-12-11T18:29:21.848535+00:00",
+    "last_seen": "2026-12-11T18:29:21.848535+00:00",
     "content_versions": [
       "9ac771da8da59ee4035de17b77fec959c357aa2118bf581cd78e2fba090bcb55"
     ],
@@ -343,8 +343,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -353,7 +353,7 @@
     "source_id": "doi:10.2139/ssrn.4883840",
     "source_url": "https://doi.org/10.2139/ssrn.4883840",
     "canonical_url": "https://doi.org/10.2139/ssrn.4883840",
-    "collected_at": "2026-12-10T17:10:17.442904+00:00",
+    "collected_at": "2026-12-11T18:29:21.858321+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -409,10 +409,10 @@
     "agent_specific_fields": {
       "Publication Date": "2024-01-01 00:00:00+00:00",
       "Authors": "- Abhishek Rawat - Rajat Verma",
-      "Combined Ranking Score": "0.252",
+      "Combined Ranking Score": "0.2519",
       "Relevance Score": "0.2174",
       "Impact Score": "0.16666666666666666",
-      "Recency Score": "0.4115",
+      "Recency Score": "0.411",
       "Problem Clarity Score": "0.3269",
       "Doi": "10.2139/ssrn.4883840",
       "Evidence Type": "Scholarly publication record",
@@ -482,10 +482,10 @@
         "doi": "10.2139/ssrn.4883840",
         "venue": "Elsevier BV",
         "retrieval_timestamp": "",
-        "score": 0.252,
+        "score": 0.2519,
         "relevance_score": 0.2174,
         "impact_score": 0.16666666666666666,
-        "recency_score": 0.4115,
+        "recency_score": 0.411,
         "problem_clarity_score": 0.3269,
         "semantic_score": 0.168337,
         "source_type": "Research publication",
@@ -643,8 +643,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.442904+00:00",
-    "last_seen": "2026-12-10T17:10:17.442904+00:00",
+    "first_seen": "2026-12-11T18:29:21.858321+00:00",
+    "last_seen": "2026-12-11T18:29:21.858321+00:00",
     "content_versions": [
       "383ceb4e9389e1de58e6f9217ade5d6fe1f9f018b32593e9d2e9e2e0a59a50a4"
     ],
@@ -680,8 +680,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -690,7 +690,7 @@
     "source_id": "doi:https://doi.org/10.48550/arxiv.2510.17865",
     "source_url": "http://arxiv.org/abs/2510.17865",
     "canonical_url": "http://arxiv.org/abs/2510.17865",
-    "collected_at": "2026-12-10T17:10:17.503706+00:00",
+    "collected_at": "2026-12-11T18:29:21.884199+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -746,10 +746,10 @@
     "agent_specific_fields": {
       "Publication Date": "2025-10-15 00:00:00+00:00",
       "Authors": "- René Dávila - Everardo Bárcenas - Rocío Aldeco-Pérez",
-      "Combined Ranking Score": "0.3462",
+      "Combined Ranking Score": "0.3461",
       "Relevance Score": "0.2174",
       "Impact Score": "0.25",
-      "Recency Score": "0.7693",
+      "Recency Score": "0.7688",
       "Problem Clarity Score": "0.3036",
       "Doi": "https://doi.org/10.48550/arxiv.2510.17865",
       "Evidence Type": "Scholarly publication record",
@@ -820,10 +820,10 @@
         "doi": "https://doi.org/10.48550/arxiv.2510.17865",
         "venue": "arXiv",
         "retrieval_timestamp": "",
-        "score": 0.3462,
+        "score": 0.3461,
         "relevance_score": 0.2174,
         "impact_score": 0.25,
-        "recency_score": 0.7693,
+        "recency_score": 0.7688,
         "problem_clarity_score": 0.3036,
         "semantic_score": 0.124805,
         "source_type": "Research publication",
@@ -954,8 +954,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.503706+00:00",
-    "last_seen": "2026-12-10T17:10:17.503706+00:00",
+    "first_seen": "2026-12-11T18:29:21.884199+00:00",
+    "last_seen": "2026-12-11T18:29:21.884199+00:00",
     "content_versions": [
       "1e4b49bd805d2b16e9a5001f4ee96b1735d0ab1af6e77d2a9524164196800a4e"
     ],
@@ -991,8 +991,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -1001,7 +1001,7 @@
     "source_id": "doi:10.3389/fbloc.2023.1248962",
     "source_url": "https://doi.org/10.3389/fbloc.2023.1248962",
     "canonical_url": "https://doi.org/10.3389/fbloc.2023.1248962",
-    "collected_at": "2026-12-10T17:10:17.642811+00:00",
+    "collected_at": "2026-12-11T18:29:21.930384+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -1053,10 +1053,10 @@
     "agent_specific_fields": {
       "Publication Date": "2023-09-14 00:00:00+00:00",
       "Authors": "- Md Tauseef Alam - Raju Halder - Abyayananda Maiti",
-      "Combined Ranking Score": "0.2726",
+      "Combined Ranking Score": "0.2725",
       "Relevance Score": "0.2174",
       "Impact Score": "0.25",
-      "Recency Score": "0.3518",
+      "Recency Score": "0.3512",
       "Problem Clarity Score": "0.4028",
       "Doi": "10.3389/fbloc.2023.1248962",
       "Evidence Type": "Scholarly publication record",
@@ -1127,10 +1127,10 @@
         "doi": "10.3389/fbloc.2023.1248962",
         "venue": "Frontiers Media SA",
         "retrieval_timestamp": "",
-        "score": 0.2726,
+        "score": 0.2725,
         "relevance_score": 0.2174,
         "impact_score": 0.25,
-        "recency_score": 0.3518,
+        "recency_score": 0.3512,
         "problem_clarity_score": 0.4028,
         "semantic_score": 0.105071,
         "source_type": "Research publication",
@@ -1295,8 +1295,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.642811+00:00",
-    "last_seen": "2026-12-10T17:10:17.642811+00:00",
+    "first_seen": "2026-12-11T18:29:21.930384+00:00",
+    "last_seen": "2026-12-11T18:29:21.930384+00:00",
     "content_versions": [
       "843862c69392b37d60946b81b5dd846e8ad797b3d8245402033b7648a1977393"
     ],
@@ -1333,8 +1333,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -1343,7 +1343,7 @@
     "source_id": "doi:https://doi.org/10.1134/s0361768822080096",
     "source_url": "https://doi.org/10.1134/s0361768822080096",
     "canonical_url": "https://doi.org/10.1134/s0361768822080096",
-    "collected_at": "2026-12-10T17:10:17.667033+00:00",
+    "collected_at": "2026-12-11T18:29:21.943046+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -1396,10 +1396,10 @@
     "agent_specific_fields": {
       "Publication Date": "2022-12-01 00:00:00+00:00",
       "Authors": "- René Dávila - Rocío Aldeco-Pérez - Everardo Bárcenas",
-      "Combined Ranking Score": "0.2292",
+      "Combined Ranking Score": "0.2291",
       "Relevance Score": "0.2174",
       "Impact Score": "0.25",
-      "Recency Score": "0.1945",
+      "Recency Score": "0.194",
       "Problem Clarity Score": "0.2839",
       "Doi": "https://doi.org/10.1134/s0361768822080096",
       "Evidence Type": "Scholarly publication record",
@@ -1470,10 +1470,10 @@
         "doi": "https://doi.org/10.1134/s0361768822080096",
         "venue": "Programming and Computer Software",
         "retrieval_timestamp": "",
-        "score": 0.2292,
+        "score": 0.2291,
         "relevance_score": 0.2174,
         "impact_score": 0.25,
-        "recency_score": 0.1945,
+        "recency_score": 0.194,
         "problem_clarity_score": 0.2839,
         "semantic_score": 0.104847,
         "source_type": "Research publication",
@@ -1607,8 +1607,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.667033+00:00",
-    "last_seen": "2026-12-10T17:10:17.667033+00:00",
+    "first_seen": "2026-12-11T18:29:21.943046+00:00",
+    "last_seen": "2026-12-11T18:29:21.943046+00:00",
     "content_versions": [
       "594f5f5da41acbe34a77bd77f8a320d3da82ec7f7357f781e166f5905bc1c639"
     ],
@@ -1645,8 +1645,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -1655,7 +1655,7 @@
     "source_id": "doi:10.24167/sisforma.v10i2.11698",
     "source_url": "https://doi.org/10.24167/sisforma.v10i2.11698",
     "canonical_url": "https://doi.org/10.24167/sisforma.v10i2.11698",
-    "collected_at": "2026-12-10T17:10:17.686805+00:00",
+    "collected_at": "2026-12-11T18:29:21.953906+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -1719,10 +1719,10 @@
     "agent_specific_fields": {
       "Publication Date": "2024-03-21 00:00:00+00:00",
       "Authors": "- Bernardinus Harnadi - Erdhi Widyarto",
-      "Combined Ranking Score": "0.3161",
+      "Combined Ranking Score": "0.316",
       "Relevance Score": "0.3043",
       "Impact Score": "0.16666666666666666",
-      "Recency Score": "0.4553",
+      "Recency Score": "0.4548",
       "Problem Clarity Score": "0.5333",
       "Doi": "10.24167/sisforma.v10i2.11698",
       "Evidence Type": "Scholarly publication record",
@@ -1792,10 +1792,10 @@
         "doi": "10.24167/sisforma.v10i2.11698",
         "venue": "Soegijapranata Catholic University",
         "retrieval_timestamp": "",
-        "score": 0.3161,
+        "score": 0.316,
         "relevance_score": 0.3043,
         "impact_score": 0.16666666666666666,
-        "recency_score": 0.4553,
+        "recency_score": 0.4548,
         "problem_clarity_score": 0.5333,
         "semantic_score": 0.095948,
         "source_type": "Research publication",
@@ -1955,8 +1955,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.686805+00:00",
-    "last_seen": "2026-12-10T17:10:17.686805+00:00",
+    "first_seen": "2026-12-11T18:29:21.953906+00:00",
+    "last_seen": "2026-12-11T18:29:21.953906+00:00",
     "content_versions": [
       "6ad65f319a79091e0d48b7f5884daebc6c039a1957856cca408db7fa7b3caa6f"
     ],
@@ -1992,8 +1992,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -2002,7 +2002,7 @@
     "source_id": "doi:https://doi.org/10.48550/arxiv.2601.07654",
     "source_url": "http://arxiv.org/abs/2601.07654",
     "canonical_url": "http://arxiv.org/abs/2601.07654",
-    "collected_at": "2026-12-10T17:10:17.752260+00:00",
+    "collected_at": "2026-12-11T18:29:21.993832+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -2061,10 +2061,10 @@
     "agent_specific_fields": {
       "Publication Date": "2026-01-12 00:00:00+00:00",
       "Authors": "- Elliot Jones - William J. Knottenbelt",
-      "Combined Ranking Score": "0.3305",
+      "Combined Ranking Score": "0.3304",
       "Relevance Score": "0.2174",
       "Impact Score": "0.16666666666666666",
-      "Recency Score": "0.8181",
+      "Recency Score": "0.8175",
       "Problem Clarity Score": "0.2994",
       "Doi": "https://doi.org/10.48550/arxiv.2601.07654",
       "Evidence Type": "Scholarly publication record",
@@ -2134,10 +2134,10 @@
         "doi": "https://doi.org/10.48550/arxiv.2601.07654",
         "venue": "arXiv",
         "retrieval_timestamp": "",
-        "score": 0.3305,
+        "score": 0.3304,
         "relevance_score": 0.2174,
         "impact_score": 0.16666666666666666,
-        "recency_score": 0.8181,
+        "recency_score": 0.8175,
         "problem_clarity_score": 0.2994,
         "semantic_score": 0.089594,
         "source_type": "Research publication",
@@ -2288,8 +2288,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:17.752260+00:00",
-    "last_seen": "2026-12-10T17:10:17.752260+00:00",
+    "first_seen": "2026-12-11T18:29:21.993832+00:00",
+    "last_seen": "2026-12-11T18:29:21.993832+00:00",
     "content_versions": [
       "c98e3ff85892cd22d5f907ce6f5a80b947275a750bb95f3272e5a2fb7d31664d"
     ],
@@ -2324,8 +2324,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -2334,7 +2334,7 @@
     "source_id": "doi:10.22541/au.172465854.45833346/v1",
     "source_url": "https://doi.org/10.22541/au.172465854.45833346/v1",
     "canonical_url": "https://doi.org/10.22541/au.172465854.45833346/v1",
-    "collected_at": "2026-12-10T17:10:18.150824+00:00",
+    "collected_at": "2026-12-11T18:29:22.216492+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -2392,10 +2392,10 @@
     "agent_specific_fields": {
       "Publication Date": "2024-08-26 00:00:00+00:00",
       "Authors": "- Manuel J. Fernández-Iglesias - Christian Delgado von Eitzen - Luis Anido Rifón",
-      "Combined Ranking Score": "0.3053",
+      "Combined Ranking Score": "0.3052",
       "Relevance Score": "0.2174",
       "Impact Score": "0.25",
-      "Recency Score": "0.5419",
+      "Recency Score": "0.5414",
       "Problem Clarity Score": "0.35",
       "Doi": "10.22541/au.172465854.45833346/v1",
       "Evidence Type": "Scholarly publication record",
@@ -2466,10 +2466,10 @@
         "doi": "10.22541/au.172465854.45833346/v1",
         "venue": "Wiley",
         "retrieval_timestamp": "",
-        "score": 0.3053,
+        "score": 0.3052,
         "relevance_score": 0.2174,
         "impact_score": 0.25,
-        "recency_score": 0.5419,
+        "recency_score": 0.5414,
         "problem_clarity_score": 0.35,
         "semantic_score": 0.047942,
         "source_type": "Research publication",
@@ -2622,8 +2622,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:18.150824+00:00",
-    "last_seen": "2026-12-10T17:10:18.150824+00:00",
+    "first_seen": "2026-12-11T18:29:22.216492+00:00",
+    "last_seen": "2026-12-11T18:29:22.216492+00:00",
     "content_versions": [
       "4be313590e536d5b7c7fdffbd6e18fa82a8bf7ff89c68e87efa8c82f8b5c7fc2"
     ],
@@ -2660,8 +2660,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "literature",
     "layer": "Literature",
@@ -2670,7 +2670,7 @@
     "source_id": "doi:10.2139/ssrn.4183105",
     "source_url": "https://doi.org/10.2139/ssrn.4183105",
     "canonical_url": "https://doi.org/10.2139/ssrn.4183105",
-    "collected_at": "2026-12-10T17:10:18.255840+00:00",
+    "collected_at": "2026-12-11T18:29:22.270571+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Research publication",
     "evidence_type": "Scholarly publication record",
@@ -2729,10 +2729,10 @@
     "agent_specific_fields": {
       "Publication Date": "2022-01-01 00:00:00+00:00",
       "Authors": "- Lennart Ante",
-      "Combined Ranking Score": "0.143",
+      "Combined Ranking Score": "0.1429",
       "Relevance Score": "0.1739",
       "Impact Score": "0.08333333333333333",
-      "Recency Score": "0.0115",
+      "Recency Score": "0.011",
       "Problem Clarity Score": "0.4611",
       "Doi": "10.2139/ssrn.4183105",
       "Evidence Type": "Scholarly publication record",
@@ -2801,10 +2801,10 @@
         "doi": "10.2139/ssrn.4183105",
         "venue": "Elsevier BV",
         "retrieval_timestamp": "",
-        "score": 0.143,
+        "score": 0.1429,
         "relevance_score": 0.1739,
         "impact_score": 0.08333333333333333,
-        "recency_score": 0.0115,
+        "recency_score": 0.011,
         "problem_clarity_score": 0.4611,
         "semantic_score": 0.011482,
         "source_type": "Research publication",
@@ -2948,8 +2948,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:18.255840+00:00",
-    "last_seen": "2026-12-10T17:10:18.255840+00:00",
+    "first_seen": "2026-12-11T18:29:22.270571+00:00",
+    "last_seen": "2026-12-11T18:29:22.270571+00:00",
     "content_versions": [
       "a7ec7bd9717c0710bf937aa9c8f6e5ed6b3f29bf2947197711061b6f54b45e6d"
     ],
@@ -2986,8 +2986,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/lab/unscoped/stellar-development-foundation-research-8a8747208db99e14-08a18e6674d9a316.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "lab",
     "layer": "Lab",
@@ -2996,7 +2996,7 @@
     "source_id": "url:https://research.stellar.org/publications",
     "source_url": "https://research.stellar.org/publications",
     "canonical_url": "https://research.stellar.org/publications",
-    "collected_at": "2026-12-10T17:10:20.761053+00:00",
+    "collected_at": "2026-12-11T18:29:34.769147+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Automatic",
     "evidence_type": "Research laboratory profile",
@@ -3645,8 +3645,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:10:20.761053+00:00",
-    "last_seen": "2026-12-10T17:10:20.761053+00:00",
+    "first_seen": "2026-12-11T18:29:34.769147+00:00",
+    "last_seen": "2026-12-11T18:29:34.769147+00:00",
     "content_versions": [
       "63c162044f9b6d01cf0a7be4d492683bc9867b31acbf7a1d0b543be30e776e8e"
     ],
@@ -3684,13 +3684,13 @@
   },
   {
     "evidence_id": "0c1402d4fe78eff8",
-    "record_id": "78bd4f00f1364794",
+    "record_id": "2da28ebb09e50c7c",
     "funding_call_id": "CALL-61221696587E",
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-7b7a194ffa0841e5.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-5880bbb324b2b326.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "opensource",
     "layer": "OpenSource",
@@ -3699,7 +3699,7 @@
     "source_id": "url:https://github.com/stellar/stellar-core",
     "source_url": "https://github.com/stellar/stellar-core",
     "canonical_url": "https://github.com/stellar/stellar-core",
-    "collected_at": "2026-12-10T17:13:31.461603+00:00",
+    "collected_at": "2026-12-11T18:32:24.680782+00:00",
     "collection_mode": "configured_scan",
     "source_type": "GitHub Repository",
     "evidence_type": "GitHub Activity",
@@ -3846,7 +3846,7 @@
     "evidence_strength": 0.9,
     "research_evidence": true,
     "search_text": "stellar/stellar-core OpenSource Unscoped GitHub Repository GitHub Activity Unknown Stellar Consensus Protocol (Federated Byzantine Agreement), payments network, smart contracts No explicit problem statement found. Description: Reference implementation for the peer-to-peer agent that manages the Stellar network. README: Creating equitable access to the global financial system Stellar Core Stellar-core is a replicated state machine that maintains a local copy of a cryptographic ledger and processes transactions against it, in consensus with a set of peers. It implements the Stellar Consensus Protocol, a _federated_ consensus protocol. It is written in C++20 and runs on Linux, OSX and Windows. Learn more by reading the overview document. Documentation Documentation of the code's layout and abstractions, as well as for the functionality available, can be found in `./docs`. Installation See Installation Contributing See Contributing Running tests See running tests - Fix loadgen skipping account cleanup when a step crosses a second (#5521) | https://github.com/stellar/stellar-core/commit/56c259d231cfbde10e1101f0303ca1be3bb27007 - Sync testnet_settings_upgrade.json with testnet (protocol 30) (#5513) | https://github.com/stellar/stellar-core/commit/35bd0f9f66d3a1e5fe04ef34b32fc6ba81340692 - Fix loadgen skipping account cleanup when a step crosses a second | https://github.com/stellar/stellar-core/commit/9f444af5897f700e5726625d61f11ebb632e2df3 GitHub Description Reference Stellar README Creating Stellar Core Stellar-core Stellar Consensus Protocol Linux OSX Windows Learn",
-    "content_hash": "8164ed696a887881014cc584c4ba04f29e7f80957bf3ccbb201a3cd7490c23dd",
+    "content_hash": "2b763689b856586d819a71899121b61f278968ec8754d4e5a74b34f64df6011d",
     "normalization_status": "NORMALIZED",
     "provenance_validation_issues": [],
     "routed_research_area": "Unscoped",
@@ -4020,10 +4020,10 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:13:31.461603+00:00",
-    "last_seen": "2026-12-10T17:13:31.461603+00:00",
+    "first_seen": "2026-12-11T18:32:24.680782+00:00",
+    "last_seen": "2026-12-11T18:32:24.680782+00:00",
     "content_versions": [
-      "8164ed696a887881014cc584c4ba04f29e7f80957bf3ccbb201a3cd7490c23dd"
+      "2b763689b856586d819a71899121b61f278968ec8754d4e5a74b34f64df6011d"
     ],
     "source_id_variants": [
       "url:https://github.com/stellar/stellar-core"
@@ -4051,13 +4051,13 @@
   },
   {
     "evidence_id": "d4b56b1c6c08fdf2",
-    "record_id": "1e776f90e98f237e",
+    "record_id": "f2060c0ca8df1578",
     "funding_call_id": "CALL-61221696587E",
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-f2312d66f383b6d0.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-446cdc0d93db2370.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "opensource",
     "layer": "OpenSource",
@@ -4066,7 +4066,7 @@
     "source_id": "url:https://github.com/stellar/stellar-protocol",
     "source_url": "https://github.com/stellar/stellar-protocol",
     "canonical_url": "https://github.com/stellar/stellar-protocol",
-    "collected_at": "2026-12-10T17:13:31.544946+00:00",
+    "collected_at": "2026-12-11T18:32:24.778815+00:00",
     "collection_mode": "configured_scan",
     "source_type": "GitHub Repository",
     "evidence_type": "GitHub Activity",
@@ -4213,7 +4213,7 @@
     "evidence_strength": 0.9,
     "research_evidence": true,
     "search_text": "stellar/stellar-protocol OpenSource Unscoped GitHub Repository GitHub Activity Unknown Stellar protocol proposals, consensus changes and standards discussion No explicit problem statement found. Description: Developer discussion about possible changes to the protocol. README: Creating equitable access to the global financial system Stellar Protocol This repository is home to **Core Advancement Proposals** (CAPs) and **Stellar Ecosystem Proposals** (SEPs). Similar to BIPs and EIPs, CAPs and SEPs are the proposals of standards to improve the Stellar protocol and related client APIs. CAPs deal with changes to the core protocol of the Stellar network. Please see the process for CAPs. SEPs deal with changes to the standards, protocols, and methods used in the ecosystem built on top of the Stellar network. Please see the process for SEPs. This repository also contains **Stellar Limits Proposals** (SLPs). SLPs propose changes to protocol limits and related network configuration. Please see the process and list of SLPs. Repository structure The root directory of this repository contains: Templates for creating your own CAP or SEP `contents` directory with `[cap | sep]-xxxx` subdirectories that contain all media/script files for a given CAP or SEP document. core directory which contains accepted CAPs (`cap-xxxx.md` where `xxxx` is a CAP number with leading zeros, ex. `cap-0051.md`) ecosystem directory which contains accepted SEPs (`sep-xxxx.md` where `xxxx` is a - SEP-89: Clarify external authorization requirements for host functions (#2063) | https://github.com/stellar/stellar-protocol/commit/ced008c3727005ca4a775f430fe6fe346c30f58f - SEP-50: v0.2.0, extensions for soulbound tokens, dynamic traits and a collection registry | https://github.com/stellar/stellar-protocol/pull/2042 - SEP-62: Add Soroban Token Metadata Storage (#2053) | https://github.com/stellar/stellar-protocol/commit/f00668e450b9df6f541061f78d104d095cce8ee9 GitHub Description Developer README Creating Stellar Protocol This Core Advancement Proposals CAPs Stellar Ecosystem Proposals SEPs Similar BIPs",
-    "content_hash": "aba15ca5a443537c5985fd2e5268427c1c48ec6f434e598aa0e15860e48e2a56",
+    "content_hash": "1d1be2a0a75db024a17c71e15dcf7534a9a0b9f5045490258d2d544f7fd64c54",
     "normalization_status": "NORMALIZED",
     "provenance_validation_issues": [],
     "routed_research_area": "Unscoped",
@@ -4405,10 +4405,10 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:13:31.544946+00:00",
-    "last_seen": "2026-12-10T17:13:31.544946+00:00",
+    "first_seen": "2026-12-11T18:32:24.778815+00:00",
+    "last_seen": "2026-12-11T18:32:24.778815+00:00",
     "content_versions": [
-      "aba15ca5a443537c5985fd2e5268427c1c48ec6f434e598aa0e15860e48e2a56"
+      "1d1be2a0a75db024a17c71e15dcf7534a9a0b9f5045490258d2d544f7fd64c54"
     ],
     "source_id_variants": [
       "url:https://github.com/stellar/stellar-protocol"
@@ -4441,8 +4441,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "practitioner",
     "layer": "Practitioner",
@@ -4451,7 +4451,7 @@
     "source_id": "url:https://github.com/stellar/stellar-core",
     "source_url": "https://github.com/stellar/stellar-core",
     "canonical_url": "https://github.com/stellar/stellar-core",
-    "collected_at": "2026-12-10T17:14:39.192741+00:00",
+    "collected_at": "2026-12-11T18:33:41.859798+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Article",
     "evidence_type": "Practitioner Experience",
@@ -4940,8 +4940,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:14:39.192741+00:00",
-    "last_seen": "2026-12-10T17:14:39.192741+00:00",
+    "first_seen": "2026-12-11T18:33:41.859798+00:00",
+    "last_seen": "2026-12-11T18:33:41.859798+00:00",
     "content_versions": [
       "33592e8d894f2dd7ec1ce76eb65414e8085b39873efa2e661f2a0078b202f353"
     ],
@@ -4974,8 +4974,8 @@
     "funding_call_ids": [
       "CALL-61221696587E"
     ],
-    "run_id": "cycle-20261210",
-    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md",
+    "run_id": "cycle-20261211",
+    "file_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md",
     "record_kind": "normalized_intermediate",
     "agent_name": "data_availability",
     "layer": "DataAvailability",
@@ -4984,7 +4984,7 @@
     "source_id": "url:https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint",
     "source_url": "https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint",
     "canonical_url": "https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint",
-    "collected_at": "2026-12-10T17:17:42.295899+00:00",
+    "collected_at": "2026-12-11T18:36:55.439567+00:00",
     "collection_mode": "configured_scan",
     "source_type": "Documentation",
     "evidence_type": "API Documentation",
@@ -6265,8 +6265,8 @@
       "CALL-61221696587E"
     ],
     "observation_count": 1,
-    "first_seen": "2026-12-10T17:17:42.295899+00:00",
-    "last_seen": "2026-12-10T17:17:42.295899+00:00",
+    "first_seen": "2026-12-11T18:36:55.439567+00:00",
+    "last_seen": "2026-12-11T18:36:55.439567+00:00",
     "content_versions": [
       "3c2d97605145025aed2c0af5215ccb5f5c9fc7911c7f6665ec940a51009cb477"
     ],

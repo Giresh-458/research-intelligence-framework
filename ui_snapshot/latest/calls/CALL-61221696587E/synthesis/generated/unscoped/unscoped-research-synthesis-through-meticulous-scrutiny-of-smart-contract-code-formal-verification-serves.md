@@ -4,14 +4,14 @@
 Through meticulous scrutiny of smart contract code, formal verification serves to identify and mitigate vulnerabilities, thereby fostering trust in their seamless execution.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -89,7 +89,7 @@ High
 - evidence_input_count: 32
 
 ## Provenance
-- synthesized_at: 2026-12-10T17:20:04.874826+00:00
+- synthesized_at: 2026-12-11T18:38:47.765303+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -105,14 +105,14 @@ High
 - The evidence has cross-layer support. | support=1 | confidence=Low
 - There are unresolved-limitation signals in the collected evidence. | support=3 | confidence=Medium
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-8e6f2ba5e49dc3f1-b7d11488beb6e23c.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/advancing-blockchain-security-the-imperative-of-formal-verification-for-smart-contracts-editorial-f3f0f5eeefca34b6-33f938d7f638040f.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/designing-a-blockchain-based-sme-transaction-model-using-the-federated-byzantine-agreement-to-shorte-a4e759fdc9be315d-722fb3278889a6f9.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/efficient-traceability-systems-with-smart-contracts-balancing-on-chain-and-off-chain-data-storage-fo-6405eaccc1128cbe-e10de4ebe371deea.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-blockchain-based-tender-systems-06eed6b282480f24-f0c91cd05a0cc815.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/formal-verification-of-the-pub-sub-blockchain-interoperability-protocol-using-stochastic-timed-autom-059e8628a5fc3dc6-cc230f124895962d.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/smart-contracts-formal-verification-a-systematic-literature-review-e9dfaae0cd5f878e-c96cf53b5bd394f8.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/towards-automating-blockchain-consensus-verification-with-isabellm-bb26c600a1aec55f-70f3a1ce5d6d0969.md
 - source_urls:
   - https://doi.org/10.2139/ssrn.4883840
   - https://doi.org/10.2139/ssrn.4908472

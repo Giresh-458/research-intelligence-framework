@@ -4,9 +4,9 @@
 Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-7b7a194ffa0841e5.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-f2312d66f383b6d0.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-5880bbb324b2b326.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-446cdc0d93db2370.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -64,7 +64,7 @@ Low
 - evidence_input_count: 12
 
 ## Provenance
-- synthesized_at: 2026-12-10T17:21:09.242327+00:00
+- synthesized_at: 2026-12-11T18:39:17.047919+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -80,9 +80,9 @@ Low
 - The evidence has cross-layer support. | support=2 | confidence=Medium
 - There are unresolved-limitation signals in the collected evidence. | support=1 | confidence=Low
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-7b7a194ffa0841e5.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-f2312d66f383b6d0.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-5880bbb324b2b326.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-446cdc0d93db2370.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-c395a3af843ed5dc.md
 - source_urls:
   - https://github.com/stellar/stellar-core
   - https://github.com/stellar/stellar-protocol

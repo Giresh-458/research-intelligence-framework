@@ -76,7 +76,6 @@ Better understand the application process and eligibility
 Stay connected with our innovation ecosystem 
     * [ Community ](https://www.sbir.gov/community)
     * [ Federal and State Technology (FAST) ](https://www.sbir.gov/community/fast)
-    * [ Growth Accelerator Fund Competition (GAFC) ](https://www.sbir.gov/community/gafc)
 
 
 # Topic
@@ -165,14 +164,14 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         Source: https://www.sbir.gov/topics/12563
         Application URL: https://simpler.grants.gov/opportunity/d1ba49e5-3684-4420-849a-ab2330ec493e
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:03:23.999508+00:00
+        Retrieved At: 2026-12-11T18:23:03.882914+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/12563
-        - Retrieved At: 2026-12-10T17:03:23.999508+00:00
+        - Retrieved At: 2026-12-11T18:23:03.882914+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -187,7 +186,7 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         - Funding Call Id: PA-27-100
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -242,7 +241,6 @@ Better understand the application process and eligibility
 Stay connected with our innovation ecosystem 
     * [ Community ](https://www.sbir.gov/community)
     * [ Federal and State Technology (FAST) ](https://www.sbir.gov/community/fast)
-    * [ Growth Accelerator Fund Competition (GAFC) ](https://www.sbir.gov/community/gafc)
 
 
 # Topic

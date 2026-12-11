@@ -4,7 +4,7 @@
 Any operation that would cause an account to be unable to satisfy its obligations — such as sending away too much balance — will fail.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -54,7 +54,7 @@ Low
 - evidence_input_count: 4
 
 ## Provenance
-- synthesized_at: 2026-12-10T17:22:08.461215+00:00
+- synthesized_at: 2026-12-11T18:39:46.365173+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -70,7 +70,7 @@ Low
 - The evidence has cross-layer support. | support=1 | confidence=Low
 - There are unresolved-limitation signals in the collected evidence. | support=1 | confidence=Low
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/data_availability/stablecoins/stellar-horizon-api-endpoints-b889d35a2a83434f-6378f3a208c59e44.md
 - source_urls:
   - https://developers.stellar.org/docs/tools/lab/api-explorer/horizon-endpoint
 - notes: Cross-cluster synthesis over 1 source clusters.

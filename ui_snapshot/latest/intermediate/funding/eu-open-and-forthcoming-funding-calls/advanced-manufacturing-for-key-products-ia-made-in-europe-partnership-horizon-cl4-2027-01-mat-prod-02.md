@@ -67,14 +67,14 @@ Description: Expected Outcome: Advanced manufacturing technology and machinery b
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-02
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46824?topic=HORIZON-CL4-2027-01-MAT-PROD-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-10T17:04:50.267013+00:00
+        Retrieved At: 2026-12-11T18:24:23.345232+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-02
-        - Retrieved At: 2026-12-10T17:04:50.267013+00:00
+        - Retrieved At: 2026-12-11T18:24:23.345232+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Advanced manufacturing technology and machinery b
         - Funding Call Id: HORIZON-CL4-2027-01-MAT-PROD-02
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

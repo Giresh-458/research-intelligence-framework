@@ -67,14 +67,14 @@ Description: Expected Outcome: Pilots for new technologies including demonstrati
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47654?topic=HORIZON-CL4-2027-04-DATA-09
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-10T17:04:53.014967+00:00
+        Retrieved At: 2026-12-11T18:24:25.883992+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09
-        - Retrieved At: 2026-12-10T17:04:53.014967+00:00
+        - Retrieved At: 2026-12-11T18:24:25.883992+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Pilots for new technologies including demonstrati
         - Funding Call Id: HORIZON-CL4-2027-04-DATA-09
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

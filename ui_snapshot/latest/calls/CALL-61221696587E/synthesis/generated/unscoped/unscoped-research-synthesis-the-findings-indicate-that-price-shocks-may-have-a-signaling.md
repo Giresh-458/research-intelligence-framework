@@ -4,7 +4,7 @@
 The findings indicate that price shocks may have a signaling effect but also that market capitalization may be an insufficient metric for assessing the liquidity and valuation of (inefficient) crypto assets.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -54,7 +54,7 @@ Low
 - evidence_input_count: 4
 
 ## Provenance
-- synthesized_at: 2026-12-10T17:21:35.550501+00:00
+- synthesized_at: 2026-12-11T18:39:29.871907+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -70,7 +70,7 @@ Low
 - The evidence has cross-layer support. | support=1 | confidence=Low
 - There are unresolved-limitation signals in the collected evidence. | support=1 | confidence=Low
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
 - source_urls:
   - https://doi.org/10.2139/ssrn.4183105
 - notes: Cross-cluster synthesis over 1 source clusters.

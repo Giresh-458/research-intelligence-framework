@@ -67,14 +67,14 @@ Description: Expected Outcome: The successful proposal funded under this topic w
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-10T17:04:15.085475+00:00
+        Retrieved At: 2026-12-11T18:23:52.499147+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
-        - Retrieved At: 2026-12-10T17:04:15.085475+00:00
+        - Retrieved At: 2026-12-11T18:23:52.499147+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -98,7 +98,7 @@ Description: Expected Outcome: The successful proposal funded under this topic w
         - Funding Call Id: HORIZON-CL6-2027-01-ZEROPOLLUTION-04
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

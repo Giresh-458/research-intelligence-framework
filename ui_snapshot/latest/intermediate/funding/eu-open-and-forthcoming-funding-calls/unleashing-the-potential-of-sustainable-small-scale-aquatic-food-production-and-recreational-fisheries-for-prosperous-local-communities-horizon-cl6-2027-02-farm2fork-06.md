@@ -69,14 +69,14 @@ Description: Expected Outcome: In line with the EU Common Fisheries Policy and t
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-06
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-10T17:04:10.135918+00:00
+        Retrieved At: 2026-12-11T18:23:48.411734+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-06
-        - Retrieved At: 2026-12-10T17:04:10.135918+00:00
+        - Retrieved At: 2026-12-11T18:23:48.411734+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -101,7 +101,7 @@ Description: Expected Outcome: In line with the EU Common Fisheries Policy and t
         - Funding Call Id: HORIZON-CL6-2027-02-FARM2FORK-06
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

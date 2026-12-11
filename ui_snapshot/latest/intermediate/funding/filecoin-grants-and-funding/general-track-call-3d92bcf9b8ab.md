@@ -148,14 +148,14 @@ info@karmahq.xyz
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-10T17:01:18.753225+00:00
+        Retrieved At: 2026-12-11T18:21:05.353529+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-10T17:01:18.753225+00:00
+        - Retrieved At: 2026-12-11T18:21:05.353529+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -169,7 +169,7 @@ info@karmahq.xyz
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261210
+        - Run Id: cycle-20261211
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding

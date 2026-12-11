@@ -46,13 +46,13 @@ Not yet determined: the cited evidence does not name the datasets this direction
 Authors/organisations of the cited evidence (candidate contacts, not confirmed collaborators): Lennart Ante.
 
 ## Based On
-/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-the-findings-indicate-that-price-shocks-may-have-a-signaling.md
+/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-the-findings-indicate-that-price-shocks-may-have-a-signaling.md
 
 ## Supporting Layers
 Literature
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261210/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261211/intermediate/literature/unscoped/liquidity-shocks-token-returns-and-market-capitalization-in-decentralized-finance-defi-markets-3e52e3e6b35573a5-5b095d08b3180706.md
 
 ## Confidence
 Unassessed
