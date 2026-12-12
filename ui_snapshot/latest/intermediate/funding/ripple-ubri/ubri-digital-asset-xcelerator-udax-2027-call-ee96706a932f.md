@@ -196,14 +196,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-11T18:20:48.546973+00:00
+        Retrieved At: 2026-12-12T17:03:08.891466+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-11T18:20:48.546973+00:00
+        - Retrieved At: 2026-12-12T17:03:08.891466+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -217,7 +217,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Funding Call Id: CALL-EE96706A932F
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261211
+        - Run Id: cycle-20261212
 
         ## Agent-Specific Body
         - Funding Body: Ripple UBRI
