@@ -46,7 +46,7 @@ Climate KIC is supporting an EU-funded programme called Bioeconomy GIANTS. This 
 €70,000 max per funded project  
 7 months project duration  
 €280,000 total budget
-![](https://www.climate-kic.org/wp-content/uploads/2026/11/Website-banner-1920-x-1080-px-640x360.png)
+![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3C/svg%3E)
 ## Objectives
 In line with the objectives of the BIOECONOMY GIANTS, the Open Call II aims to:
   * Support the piloting and scaling-up of high-added-value bio-based products through the valorisation of secondary or underutilised biomass.  
@@ -88,14 +88,14 @@ Apply via – <https://bioeconomygiants.com/open-call-2/>
         Source: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
         Application URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2026-12-12T17:03:54.616905+00:00
+        Retrieved At: 2026-12-13T16:09:37.354794+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
-        - Retrieved At: 2026-12-12T17:03:54.616905+00:00
+        - Retrieved At: 2026-12-13T16:09:37.354794+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -110,7 +110,7 @@ Apply via – <https://bioeconomygiants.com/open-call-2/>
         - Funding Call Id: CALL-33977420FB6C
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261212
+        - Run Id: cycle-20261213
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
@@ -135,7 +135,7 @@ Climate KIC is supporting an EU-funded programme called Bioeconomy GIANTS. This 
 €70,000 max per funded project  
 7 months project duration  
 €280,000 total budget
-![](https://www.climate-kic.org/wp-content/uploads/2026/11/Website-banner-1920-x-1080-px-640x360.png)
+![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3C/svg%3E)
 ## Objectives
 In line with the objectives of the BIOECONOMY GIANTS, the Open Call II aims to:
   * Support the piloting and scaling-up of high-added-value bio-based products through the valorisation of secondary or underutilised biomass.  

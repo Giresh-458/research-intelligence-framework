@@ -119,7 +119,10 @@ Filecoin Public Goods Funding · administered by the Blueshift Foundation
 [ Objectives ](https://www.filpgf.io/#objectives)[ Reporting ](https://www.filpgf.io/#reporting)[ Apply ](https://www.filpgf.io/#funding)
 [ Powered by ![Karma](https://www.filpgf.io/karma-logo.svg) ](https://karmahq.org)
 Building transparent funding infrastructure for ecosystems. 
-info@karmahq.xyz
+info@karmahq.xyz 
+### Karma Assistant
+Community
+Answers here are general. [Sign in for personalized answers](https://app.filpgf.io/?login=true)
 
         ## Research Mission
         Unknown
@@ -148,14 +151,14 @@ info@karmahq.xyz
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-12T17:03:26.342519+00:00
+        Retrieved At: 2026-12-13T16:09:07.987158+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-12T17:03:26.342519+00:00
+        - Retrieved At: 2026-12-13T16:09:07.987158+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -169,7 +172,7 @@ info@karmahq.xyz
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261212
+        - Run Id: cycle-20261213
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding
@@ -267,7 +270,10 @@ Filecoin Public Goods Funding · administered by the Blueshift Foundation
 [ Objectives ](https://www.filpgf.io/#objectives)[ Reporting ](https://www.filpgf.io/#reporting)[ Apply ](https://www.filpgf.io/#funding)
 [ Powered by ![Karma](https://www.filpgf.io/karma-logo.svg) ](https://karmahq.org)
 Building transparent funding infrastructure for ecosystems. 
-info@karmahq.xyz
+info@karmahq.xyz 
+### Karma Assistant
+Community
+Answers here are general. [Sign in for personalized answers](https://app.filpgf.io/?login=true)
 
         ## Tags
         #Funding #general #infrastructure #network #research-governance

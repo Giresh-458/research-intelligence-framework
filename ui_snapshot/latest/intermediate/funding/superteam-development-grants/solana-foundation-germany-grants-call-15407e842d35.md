@@ -49,7 +49,6 @@ Open
 |
 DE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -174,14 +173,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-germany-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-12T17:02:28.637375+00:00
+        Retrieved At: 2026-12-13T16:08:19.784021+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-germany-grants
-        - Retrieved At: 2026-12-12T17:02:28.637375+00:00
+        - Retrieved At: 2026-12-13T16:08:19.784021+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -195,7 +194,7 @@ About
         - Funding Call Id: CALL-15407E842D35
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261212
+        - Run Id: cycle-20261213
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -223,7 +222,6 @@ Open
 |
 DE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
