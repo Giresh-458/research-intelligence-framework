@@ -2,7 +2,7 @@
 
 **Live demo: https://rif-blockchain.streamlit.app** (an idle app can take a minute or two to wake up)
 
-RIF is a fully automated, multi-agent research intelligence system designed for discovering and synthesizing high-value blockchain research problems. Twelve collection agents gather signals for seven blockchain research areas (RWA, ESG, ZK-IoV, DID, DePIN, MEV, Stablecoins); the signals are processed through NLP clustering pipelines, and RIF drafts preliminary grant proposals aligned with active funding opportunities.
+RIF is a multi-agent research intelligence pipeline for discovering and synthesizing blockchain research problems. Twelve collection agents gather signals for seven blockchain research areas (RWA, ESG, ZK-IoV, DID, DePIN, MEV, Stablecoins); the signals are processed through NLP clustering pipelines, and RIF drafts preliminary grant proposals aligned with active funding opportunities. The collection and processing steps run on a schedule without manual input, but the outputs are first-pass drafts for a human to review, not finished research or ready-to-submit proposals, and some automatic scans are less reliable than manual modes.
 
 ## Scope
 
