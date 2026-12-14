@@ -53,6 +53,7 @@ Awards will be provided to academic institutions as unrestricted gifts intended 
 Topics of interest include but are not limited to:
   * Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments
   * Formal verification, including verification of smart contracts and distributed systems
+  * Cryptography and security
   * Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks
   * Research related to the Federated Byzantine Agreement model
   * Market mechanisms for decentralized finance
@@ -87,7 +88,7 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
   * [Applying for a grant](https://research.stellar.org/research-grants#applying-for-a-grant)
 
         ## Research Mission
-        Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages
+        Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Cryptography and security; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages
 
         ## Investigation Questions
                 - What challenges or constraints does the call identify for distributed systems, networks, distributed ledgers decentralized exchanges?
@@ -113,14 +114,14 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         Source: https://research.stellar.org/research-grants
         Application URL: https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-13T16:06:00.646661+00:00
+        Retrieved At: 2026-12-14T17:33:47.612681+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://research.stellar.org/research-grants
-        - Retrieved At: 2026-12-13T16:06:00.646661+00:00
+        - Retrieved At: 2026-12-14T17:33:47.612681+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -135,7 +136,7 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         - Funding Call Id: CALL-61221696587E
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261213
+        - Run Id: cycle-20261214
 
         ## Agent-Specific Body
         - Funding Body: Stellar Academic Research Grants
@@ -167,6 +168,7 @@ Awards will be provided to academic institutions as unrestricted gifts intended 
 Topics of interest include but are not limited to:
   * Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments
   * Formal verification, including verification of smart contracts and distributed systems
+  * Cryptography and security
   * Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks
   * Research related to the Federated Byzantine Agreement model
   * Market mechanisms for decentralized finance
