@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261213",
+  "run_id": "cycle-20261214",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
@@ -118,7 +118,7 @@
           "Which existing initiatives or approaches does the call name, and what gaps does it say remain?"
         ],
         "inferred_challenges": [
-          "Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages"
+          "Funder-listed research topics: Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments; Formal verification, including verification of smart contracts and distributed systems; Cryptography and security; Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks; Research related to the Federated Byzantine Agreement model; Market mechanisms for decentralized finance; Scalability solutions for order-books and smart-contracts, including deterministic parallel transaction execution; Legal theories and implications surrounding usage of distributed ledgers or decentralized exchanges for physical property and securities; Incentive design for improving financial responsibility, civic engagement, or other behaviors promoting financial security and democracy; Empirical studies of the Stellar network; Governance of distributed systems; Smart contracts languages"
         ],
         "evidence_refs": [
           "https://research.stellar.org/research-grants"
@@ -206,16 +206,16 @@
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-12-13T16:06:00.646661+00:00",
-      "last_verified_at": "2026-12-13T16:06:00.646680+00:00",
-      "created_at": "2026-12-13T16:06:00.646661+00:00",
+      "retrieved_at": "2026-12-14T17:33:47.612681+00:00",
+      "last_verified_at": "2026-12-14T17:33:47.612698+00:00",
+      "created_at": "2026-12-14T17:33:47.612681+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261213/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261214/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
         "source_title": "Academic Research Grants | SDF Research",
@@ -1257,14 +1257,6 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09"
     },
     {
-      "title": "Capacity Building in Higher Education: Cross-Regional",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
-    },
-    {
       "title": "Capacity Building in Higher Education: Latin America",
       "status": "OPEN_CALL",
       "reasons": [
@@ -1273,12 +1265,12 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10"
     },
     {
-      "title": "Capacity Building in Higher Education: Western Balkans",
+      "title": "Capacity Building in Higher Education: Cross-Regional",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
     },
     {
       "title": "Capacity Building in Higher Education: Caribbean",
@@ -1295,6 +1287,14 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Western Balkans",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
     },
     {
       "title": "Capacity Building in Higher Education: Middle East",
