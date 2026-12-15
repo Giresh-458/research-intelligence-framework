@@ -67,14 +67,14 @@ Description: Expected Outcome: Projects are expected to contribute to all the fo
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-14T17:42:57.782105+00:00
+        Retrieved At: 2026-12-15T21:55:40.158385+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
-        - Retrieved At: 2026-12-14T17:42:57.782105+00:00
+        - Retrieved At: 2026-12-15T21:55:40.158385+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Projects are expected to contribute to all the fo
         - Funding Call Id: HORIZON-MISS-2027-04-CIT-CCRI-04
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

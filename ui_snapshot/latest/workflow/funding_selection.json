@@ -1,5 +1,5 @@
 {
-  "run_id": "cycle-20261214",
+  "run_id": "cycle-20261215",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
@@ -206,16 +206,16 @@
       "source_url": "https://research.stellar.org/research-grants",
       "source_title": "Academic Research Grants | SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-12-14T17:33:47.612681+00:00",
-      "last_verified_at": "2026-12-14T17:33:47.612698+00:00",
-      "created_at": "2026-12-14T17:33:47.612681+00:00",
+      "retrieved_at": "2026-12-15T21:48:37.575132+00:00",
+      "last_verified_at": "2026-12-15T21:48:37.575149+00:00",
+      "created_at": "2026-12-15T21:48:37.575132+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261214/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261215/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
         "source_title": "Academic Research Grants | SDF Research",
@@ -563,6 +563,14 @@
       "source_url": "https://www.sbir.gov/topics/13206"
     },
     {
+      "title": "Robotic Applications",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "missing substantive applicant eligibility evidence"
+      ],
+      "source_url": "https://www.sbir.gov/topics/1012497"
+    },
+    {
       "title": "NIH, CDC and FDA Small Business Innovation Research Grant (Parent SBIR [R43/R44] Clinical Trial Optional)",
       "status": "OPEN_CALL",
       "reasons": [
@@ -601,22 +609,6 @@
         "missing substantive applicant eligibility evidence"
       ],
       "source_url": "https://www.sbir.gov/topics/1012361"
-    },
-    {
-      "title": "Robotic Applications",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012497"
-    },
-    {
-      "title": "Human-to-Technology Interfaces and Decentralized Applications (dApps)",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "missing substantive applicant eligibility evidence"
-      ],
-      "source_url": "https://www.sbir.gov/topics/1012404"
     },
     {
       "title": "International dimension of the circular bio-based economy: seeking win-win opportunities",
@@ -1084,65 +1076,58 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30"
     },
     {
-      "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18"
-    },
-    {
-      "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17"
-    },
-    {
-      "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05"
-    },
-    {
       "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08"
     },
     {
       "title": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14"
     },
     {
-      "title": "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)",
-      "status": "UPCOMING_CALL",
+      "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18"
+    },
+    {
+      "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05"
+    },
+    {
+      "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17"
+    },
+    {
+      "title": "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-15"
     },
     {
       "title": "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04"
     },
@@ -1257,6 +1242,14 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09"
     },
     {
+      "title": "Capacity Building in Higher Education: Cross-Regional",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
+    },
+    {
       "title": "Capacity Building in Higher Education: Latin America",
       "status": "OPEN_CALL",
       "reasons": [
@@ -1265,12 +1258,12 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10"
     },
     {
-      "title": "Capacity Building in Higher Education: Cross-Regional",
+      "title": "Capacity Building in Higher Education: Western Balkans",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
     },
     {
       "title": "Capacity Building in Higher Education: Caribbean",
@@ -1287,14 +1280,6 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2"
-    },
-    {
-      "title": "Capacity Building in Higher Education: Western Balkans",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1"
     },
     {
       "title": "Capacity Building in Higher Education: Middle East",
@@ -1476,21 +1461,20 @@
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D2-08"
     },
     {
-      "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
-      "status": "UPCOMING_CALL",
-      "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07"
-    },
-    {
       "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
       "status": "OPEN_CALL",
       "reasons": [
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05"
+    },
+    {
+      "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
+      ],
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07"
     },
     {
       "title": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
@@ -1511,10 +1495,9 @@
     },
     {
       "title": "Assessing the effect of airport operations on air quality and noise in nearby communities",
-      "status": "UPCOMING_CALL",
+      "status": "OPEN_CALL",
       "reasons": [
-        "not open yet",
-        "status=UPCOMING_CALL"
+        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20"
     },
@@ -1562,15 +1545,6 @@
         "status=CLOSED_CALL"
       ],
       "source_url": "https://www.idapthub.org/applications/call_for_proposals"
-    },
-    {
-      "title": "Chanakya Fellowships",
-      "status": "CLOSED_CALL",
-      "reasons": [
-        "closed or deadline has passed",
-        "status=CLOSED_CALL"
-      ],
-      "source_url": "https://www.idapthub.org/applications/chanakya_fellowships"
     }
   ],
   "rejected_non_research": [],

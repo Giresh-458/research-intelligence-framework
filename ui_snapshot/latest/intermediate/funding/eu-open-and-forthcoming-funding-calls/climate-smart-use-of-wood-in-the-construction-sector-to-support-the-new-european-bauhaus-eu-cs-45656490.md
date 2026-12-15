@@ -65,14 +65,14 @@ Description: The construction sector is central to Europe's climate transition. 
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490
         Application URL: Unknown
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-14T17:41:43.614452+00:00
+        Retrieved At: 2026-12-15T21:54:48.983654+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490
-        - Retrieved At: 2026-12-14T17:41:43.614452+00:00
+        - Retrieved At: 2026-12-15T21:54:48.983654+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -93,7 +93,7 @@ Description: The construction sector is central to Europe's climate transition. 
         - Funding Call Id: EU-CS-45656490
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

@@ -119,10 +119,7 @@ Filecoin Public Goods Funding · administered by the Blueshift Foundation
 [ Objectives ](https://www.filpgf.io/#objectives)[ Reporting ](https://www.filpgf.io/#reporting)[ Apply ](https://www.filpgf.io/#funding)
 [ Powered by ![Karma](https://www.filpgf.io/karma-logo.svg) ](https://karmahq.org)
 Building transparent funding infrastructure for ecosystems. 
-info@karmahq.xyz 
-### Karma Assistant
-Community
-Answers here are general. [Sign in for personalized answers](https://app.filpgf.io/?login=true)
+info@karmahq.xyz
 
         ## Research Mission
         Unknown
@@ -151,14 +148,14 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:37:16.774566+00:00
+        Retrieved At: 2026-12-15T21:51:19.316468+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-14T17:37:16.774566+00:00
+        - Retrieved At: 2026-12-15T21:51:19.316468+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -172,7 +169,7 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding
@@ -270,10 +267,7 @@ Filecoin Public Goods Funding · administered by the Blueshift Foundation
 [ Objectives ](https://www.filpgf.io/#objectives)[ Reporting ](https://www.filpgf.io/#reporting)[ Apply ](https://www.filpgf.io/#funding)
 [ Powered by ![Karma](https://www.filpgf.io/karma-logo.svg) ](https://karmahq.org)
 Building transparent funding infrastructure for ecosystems. 
-info@karmahq.xyz 
-### Karma Assistant
-Community
-Answers here are general. [Sign in for personalized answers](https://app.filpgf.io/?login=true)
+info@karmahq.xyz
 
         ## Tags
         #Funding #general #infrastructure #network #research-governance

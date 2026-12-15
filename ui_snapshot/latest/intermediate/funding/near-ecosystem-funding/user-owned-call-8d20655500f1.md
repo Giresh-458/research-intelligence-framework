@@ -77,14 +77,14 @@ Leverage our resources, mentorship, and strategic partnerships to build the futu
         Source: https://www.hzn.xyz/
         Application URL: https://airtable.com/appc0ZVhbKj8hMLvH/pagVX3hSxzIj4Y680/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:36:53.375383+00:00
+        Retrieved At: 2026-12-15T21:51:00.414765+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.hzn.xyz/
-        - Retrieved At: 2026-12-14T17:36:53.375383+00:00
+        - Retrieved At: 2026-12-15T21:51:00.414765+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -98,7 +98,7 @@ Leverage our resources, mentorship, and strategic partnerships to build the futu
         - Funding Call Id: CALL-8D20655500F1
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: NEAR Ecosystem Funding

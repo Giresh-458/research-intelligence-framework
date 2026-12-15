@@ -49,6 +49,7 @@ Open
 |
 PL
 [Prizes](https://superteam.fun/earn/grants/Poland-grants/)[Details](https://superteam.fun/earn/grants/Poland-grants/)[References](https://superteam.fun/earn/grants/Poland-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -160,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/Poland-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:36:22.518924+00:00
+        Retrieved At: 2026-12-15T21:50:35.469921+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/Poland-grants
-        - Retrieved At: 2026-12-14T17:36:22.518924+00:00
+        - Retrieved At: 2026-12-15T21:50:35.469921+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +182,7 @@ About
         - Funding Call Id: CALL-E97D204F6D57
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -209,6 +210,7 @@ Open
 |
 PL
 [Prizes](https://superteam.fun/earn/grants/Poland-grants/)[Details](https://superteam.fun/earn/grants/Poland-grants/)[References](https://superteam.fun/earn/grants/Poland-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
