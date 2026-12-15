@@ -69,14 +69,14 @@ Description: Expected Outcome: For all areas: More efficient access to the best 
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-SERV-01-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-SERV-01-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-14T17:43:23.308434+00:00
+        Retrieved At: 2026-12-15T21:56:01.059536+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-SERV-01-02
-        - Retrieved At: 2026-12-14T17:43:23.308434+00:00
+        - Retrieved At: 2026-12-15T21:56:01.059536+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: For all areas: More efficient access to the best 
         - Funding Call Id: HORIZON-INFRA-2027-SERV-01-02
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

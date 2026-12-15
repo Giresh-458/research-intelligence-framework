@@ -164,14 +164,14 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         Source: https://www.sbir.gov/topics/12563
         Application URL: https://simpler.grants.gov/opportunity/d1ba49e5-3684-4420-849a-ab2330ec493e
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:40:03.840456+00:00
+        Retrieved At: 2026-12-15T21:53:39.226339+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/12563
-        - Retrieved At: 2026-12-14T17:40:03.840456+00:00
+        - Retrieved At: 2026-12-15T21:53:39.226339+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -186,7 +186,7 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         - Funding Call Id: PA-27-100
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics

@@ -165,14 +165,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:36:22.937444+00:00
+        Retrieved At: 2026-12-15T21:50:35.735055+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
-        - Retrieved At: 2026-12-14T17:36:22.937444+00:00
+        - Retrieved At: 2026-12-15T21:50:35.735055+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -186,7 +186,7 @@ About
         - Funding Call Id: CALL-D7A10CB2B9C3
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

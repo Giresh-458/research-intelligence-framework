@@ -246,14 +246,14 @@ About
         Source: https://superteam.fun/earn/grants/startup-accelerator-grant
         Application URL: https://83chy35k9ea.typeform.com/to/Mgl4epqX
         Source Type: Web Traversal
-        Retrieved At: 2026-12-14T17:36:23.218811+00:00
+        Retrieved At: 2026-12-15T21:50:35.912942+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/startup-accelerator-grant
-        - Retrieved At: 2026-12-14T17:36:23.218811+00:00
+        - Retrieved At: 2026-12-15T21:50:35.912942+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -267,7 +267,7 @@ About
         - Funding Call Id: CALL-EA5BA642A5DB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261214
+        - Run Id: cycle-20261215
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
