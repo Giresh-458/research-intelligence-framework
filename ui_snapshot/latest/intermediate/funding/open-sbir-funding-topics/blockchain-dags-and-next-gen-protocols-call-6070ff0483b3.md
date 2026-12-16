@@ -121,7 +121,7 @@ and Small Business Technology Transfer (STTR)**
 [USA.gov](https://www.usa.gov/)
 [SBA.gov](https://www.sba.gov/)
 [ ![X](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sba-icons/x-logo.png) ](https://x.com/sbirgov)
-[Subscribe to our Newsletter →](https://share.hsforms.com/1x9GR73-zTrGq021OvemHVApv9kv)
+[Subscribe to our Newsletter →](https://cloud.outreach.sba.gov/intake)
 Your information will only be used in accordance with our [website privacy policy](https://www.sba.gov/about-sba/open-government/about-sbagov-website/privacy-policy)
 **Need website support or have feedback?**
 [Contact Us](https://www.sbir.gov/contact-us)
@@ -172,14 +172,14 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         Source: https://www.sbir.gov/topics/1012394
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-15T21:53:37.433857+00:00
+        Retrieved At: 2026-12-16T13:39:02.141065+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/1012394
-        - Retrieved At: 2026-12-15T21:53:37.433857+00:00
+        - Retrieved At: 2026-12-16T13:39:02.141065+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -192,7 +192,7 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         - Funding Call Id: CALL-6070FF0483B3
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261215
+        - Run Id: cycle-20261216
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -292,7 +292,7 @@ and Small Business Technology Transfer (STTR)**
 [USA.gov](https://www.usa.gov/)
 [SBA.gov](https://www.sba.gov/)
 [ ![X](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sba-icons/x-logo.png) ](https://x.com/sbirgov)
-[Subscribe to our Newsletter →](https://share.hsforms.com/1x9GR73-zTrGq021OvemHVApv9kv)
+[Subscribe to our Newsletter →](https://cloud.outreach.sba.gov/intake)
 Your information will only be used in accordance with our [website privacy policy](https://www.sba.gov/about-sba/open-government/about-sbagov-website/privacy-policy)
 **Need website support or have feedback?**
 [Contact Us](https://www.sbir.gov/contact-us)

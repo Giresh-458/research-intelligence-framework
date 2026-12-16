@@ -123,7 +123,7 @@ and Small Business Technology Transfer (STTR)**
 [USA.gov](https://www.usa.gov/)
 [SBA.gov](https://www.sba.gov/)
 [ ![X](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sba-icons/x-logo.png) ](https://x.com/sbirgov)
-[Subscribe to our Newsletter →](https://share.hsforms.com/1x9GR73-zTrGq021OvemHVApv9kv)
+[Subscribe to our Newsletter →](https://cloud.outreach.sba.gov/intake)
 Your information will only be used in accordance with our [website privacy policy](https://www.sba.gov/about-sba/open-government/about-sbagov-website/privacy-policy)
 **Need website support or have feedback?**
 [Contact Us](https://www.sbir.gov/contact-us)
@@ -165,14 +165,14 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         Source: https://www.sbir.gov/topics/13206
         Application URL: https://simpler.grants.gov/opportunity/86b34b22-1c01-4d94-8256-f582a1f0af24
         Source Type: Web Traversal
-        Retrieved At: 2026-12-15T21:53:38.774764+00:00
+        Retrieved At: 2026-12-16T13:39:03.810383+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/13206
-        - Retrieved At: 2026-12-15T21:53:38.774764+00:00
+        - Retrieved At: 2026-12-16T13:39:03.810383+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -186,7 +186,7 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         - Funding Call Id: PAR-27-039
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261215
+        - Run Id: cycle-20261216
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics
@@ -288,7 +288,7 @@ and Small Business Technology Transfer (STTR)**
 [USA.gov](https://www.usa.gov/)
 [SBA.gov](https://www.sba.gov/)
 [ ![X](https://www.sbir.gov/sites/all/themes/sbir/dist/img/sba-icons/x-logo.png) ](https://x.com/sbirgov)
-[Subscribe to our Newsletter →](https://share.hsforms.com/1x9GR73-zTrGq021OvemHVApv9kv)
+[Subscribe to our Newsletter →](https://cloud.outreach.sba.gov/intake)
 Your information will only be used in accordance with our [website privacy policy](https://www.sba.gov/about-sba/open-government/about-sbagov-website/privacy-policy)
 **Need website support or have feedback?**
 [Contact Us](https://www.sbir.gov/contact-us)
