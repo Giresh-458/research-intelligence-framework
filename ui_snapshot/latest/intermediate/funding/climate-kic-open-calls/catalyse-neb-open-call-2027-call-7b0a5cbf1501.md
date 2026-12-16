@@ -202,14 +202,14 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         Source: https://neb.eitcommunity.eu/catalyse-neb-2027/
         Application URL: https://neb.awardsplatform.com/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-15T21:51:46.309285+00:00
+        Retrieved At: 2026-12-16T13:37:21.976888+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://neb.eitcommunity.eu/catalyse-neb-2027/
-        - Retrieved At: 2026-12-15T21:51:46.309285+00:00
+        - Retrieved At: 2026-12-16T13:37:21.976888+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -227,7 +227,7 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         - Funding Call Id: CALL-7B0A5CBF1501
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261215
+        - Run Id: cycle-20261216
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls

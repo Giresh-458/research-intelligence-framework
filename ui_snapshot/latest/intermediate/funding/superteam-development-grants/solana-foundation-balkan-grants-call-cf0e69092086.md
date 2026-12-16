@@ -168,14 +168,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-15T21:50:35.369489+00:00
+        Retrieved At: 2026-12-16T13:36:09.253364+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
-        - Retrieved At: 2026-12-15T21:50:35.369489+00:00
+        - Retrieved At: 2026-12-16T13:36:09.253364+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -188,7 +188,7 @@ About
         - Funding Call Id: CALL-CF0E69092086
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261215
+        - Run Id: cycle-20261216
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

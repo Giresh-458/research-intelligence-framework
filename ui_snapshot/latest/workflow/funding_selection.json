@@ -1,10 +1,10 @@
 {
-  "run_id": "cycle-20261215",
+  "run_id": "cycle-20261216",
   "selected": [
     {
       "funding_body": "Stellar Academic Research Grants",
       "program_name": "Academic Research Grants",
-      "call_id": "CALL-61221696587E",
+      "call_id": "CALL-CC7227CDA9DB",
       "title": "Academic Research Grants",
       "status": "OPEN_CALL",
       "is_open_call": true,
@@ -103,7 +103,7 @@
       "deliverables": null,
       "evaluation_criteria": null,
       "research_context": {
-        "funding_call_id": "CALL-61221696587E",
+        "funding_call_id": "CALL-CC7227CDA9DB",
         "domain": "General",
         "technology_themes": [
           "distributed systems",
@@ -204,21 +204,21 @@
         "selected_domains": []
       },
       "source_url": "https://research.stellar.org/research-grants",
-      "source_title": "Academic Research Grants | SDF Research",
+      "source_title": "SDF Research",
       "published_at": null,
-      "retrieved_at": "2026-12-15T21:48:37.575132+00:00",
-      "last_verified_at": "2026-12-15T21:48:37.575149+00:00",
-      "created_at": "2026-12-15T21:48:37.575132+00:00",
+      "retrieved_at": "2026-12-16T13:34:04.525978+00:00",
+      "last_verified_at": "2026-12-16T13:34:04.525997+00:00",
+      "created_at": "2026-12-16T13:34:04.525978+00:00",
       "problem": null,
       "problem_signal": null,
       "problem_type": "unresolved",
       "problem_signal_status": "unresolved",
       "problem_confidence": "None",
       "problem_evidence": [],
-      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261215/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-61221696587e.md",
+      "markdown_path": "/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261216/intermediate/funding/stellar-academic-research-grants/academic-research-grants-call-cc7227cda9db.md",
       "evidence": {
         "source_url": "https://research.stellar.org/research-grants",
-        "source_title": "Academic Research Grants | SDF Research",
+        "source_title": "SDF Research",
         "eligibility": "To qualify, your institution must be a degree-granting institution whose primary mission is research or higher education, and your institution must be able to confirm that you are authorized to lead research (PI status).",
         "application_url": "## Applying for a grant[​](https://research.stellar.org/research-grants#applying-for-a-grant \"Direct link to Applying for a grant\")",
         "recurring_deadline": "The submission deadlines are March 31, June 30, September 30, and December 31."
@@ -563,12 +563,12 @@
       "source_url": "https://www.sbir.gov/topics/13206"
     },
     {
-      "title": "Robotic Applications",
+      "title": "Human-to-Technology Interfaces and Decentralized Applications (dApps)",
       "status": "OPEN_CALL",
       "reasons": [
         "missing substantive applicant eligibility evidence"
       ],
-      "source_url": "https://www.sbir.gov/topics/1012497"
+      "source_url": "https://www.sbir.gov/topics/1012404"
     },
     {
       "title": "NIH, CDC and FDA Small Business Innovation Research Grant (Parent SBIR [R43/R44] Clinical Trial Optional)",
@@ -593,6 +593,14 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://www.sbir.gov/topics/12564"
+    },
+    {
+      "title": "Robotic Applications",
+      "status": "OPEN_CALL",
+      "reasons": [
+        "missing substantive applicant eligibility evidence"
+      ],
+      "source_url": "https://www.sbir.gov/topics/1012497"
     },
     {
       "title": "Materials for Biomedical Applications",
@@ -991,14 +999,6 @@
         "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-10"
-    },
-    {
-      "title": "Climate-smart use of wood in the construction sector to support the New European Bauhaus",
-      "status": "OPEN_CALL",
-      "reasons": [
-        "out of project scope: the call text does not mention blockchain, distributed ledgers or another blockchain technology"
-      ],
-      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490"
     },
     {
       "title": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
@@ -1536,15 +1536,6 @@
         "status=UPCOMING_CALL"
       ],
       "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-TECH-01-02"
-    },
-    {
-      "title": "Call for Proposals",
-      "status": "CLOSED_CALL",
-      "reasons": [
-        "closed or deadline has passed",
-        "status=CLOSED_CALL"
-      ],
-      "source_url": "https://www.idapthub.org/applications/call_for_proposals"
     }
   ],
   "rejected_non_research": [],
