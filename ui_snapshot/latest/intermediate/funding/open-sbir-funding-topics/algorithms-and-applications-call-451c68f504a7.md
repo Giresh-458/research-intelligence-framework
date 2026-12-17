@@ -172,14 +172,14 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         Source: https://www.sbir.gov/topics/1012361
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-16T13:39:05.256720+00:00
+        Retrieved At: 2026-12-17T08:38:13.581674+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/1012361
-        - Retrieved At: 2026-12-16T13:39:05.256720+00:00
+        - Retrieved At: 2026-12-17T08:38:13.581674+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -192,7 +192,7 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         - Funding Call Id: CALL-451C68F504A7
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261216
+        - Run Id: cycle-20261217
 
         ## Agent-Specific Body
         - Funding Body: Open SBIR Funding Topics

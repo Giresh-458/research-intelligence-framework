@@ -82,14 +82,14 @@ Fill in this short form (available in [English](https://docs.google.com/forms/d/
         Source: https://www.climate-kic.org/open-call/desirmed-climate-ambassador/
         Application URL: https://www.climate-kic.org/open-call/desirmed-climate-ambassador/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2026-12-16T13:37:21.801012+00:00
+        Retrieved At: 2026-12-17T08:36:46.041868+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/desirmed-climate-ambassador/
-        - Retrieved At: 2026-12-16T13:37:21.801012+00:00
+        - Retrieved At: 2026-12-17T08:36:46.041868+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -103,7 +103,7 @@ Fill in this short form (available in [English](https://docs.google.com/forms/d/
         - Funding Call Id: CALL-C441B9964FDE
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261216
+        - Run Id: cycle-20261217
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
