@@ -1,8 +1,8 @@
 {
-  "run_id": "cycle-20261215",
-  "input_records": 122,
+  "run_id": "cycle-20261217",
+  "input_records": 123,
   "accepted_records": 13,
-  "rejected_records": 109,
+  "rejected_records": 110,
   "normalized_records": 13,
   "details": [
     {
@@ -42,7 +42,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "70c925867edbce83",
+      "record_id": "c6fd117f0bcf930d",
       "agent_name": "investment",
       "title": "Blockchain Letters | Pantera",
       "source_url": "https://panteracapital.com/blockchain-letter/",
@@ -66,7 +66,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "e07a320dfc113ad7",
+      "record_id": "d6ae25a832e125f4",
       "agent_name": "investment",
       "title": "CoinFund | Visionary investors to support visionary founders",
       "source_url": "https://www.coinfund.io/insights",
@@ -99,7 +99,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.373 < 0.45)"
     },
     {
-      "record_id": "425c1a7ef7c93c2b",
+      "record_id": "66df229da90a2948",
       "agent_name": "lab",
       "title": "Chainlink Labs",
       "source_url": "https://chain.link/insights",
@@ -176,7 +176,7 @@
       "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
     },
     {
-      "record_id": "67938df97d9ad573",
+      "record_id": "0137b9443105ecfd",
       "agent_name": "lab",
       "title": "Input Output Global",
       "source_url": "https://iohk.io/en/research/",
@@ -237,6 +237,150 @@
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
       "reason": "no listed topic matched; semantic similarity 0.225 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "c654a4a200150f43",
+      "agent_name": "company",
+      "title": "The full-stack infrastructure for onchain funds",
+      "source_url": "https://centrifuge.io/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "cd2ec07ca4cf421d",
+      "agent_name": "company",
+      "title": "Modern assets for evolving markets.",
+      "source_url": "https://securitize.io/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "e6a9d454d909e97e",
+      "agent_name": "company",
+      "title": "Welcome to the Open Economy",
+      "source_url": "https://ondo.finance/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "63a6886f9dc0279d",
+      "agent_name": "company",
+      "title": "The New Physics of Finance",
+      "source_url": "https://www.jpmorgan.com/kinexys",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "6860c4a2ace19231",
+      "agent_name": "company",
+      "title": "Digital rails for climate finance",
+      "source_url": "https://toucan.earth/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "15029b82ed933039",
+      "agent_name": "company",
+      "title": "Digitize rules. Verify claims. Accelerate decarbonization.",
+      "source_url": "https://www.energyweb.org/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "d8c771e25c3ed3ed",
+      "agent_name": "company",
+      "title": "The Bank Stack of Ethereum",
+      "source_url": "https://zksync.io/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "3e52fae4a1b558c2",
+      "agent_name": "company",
+      "title": "Scale, privacy and quantum security. Built on STARKs. Founded by co-inventors of STARKs, StarkWare brings scale to blockchains and privacy to finance. We build core technology for Starknet.",
+      "source_url": "https://starkware.co/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "c75daa44479f1a3a",
+      "agent_name": "company",
+      "title": "Digital trust from intake to decision",
+      "source_url": "https://www.spruceid.com/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "9d961b09c1bd55ff",
+      "agent_name": "company",
+      "title": "Storing the internet's most valuable information",
+      "source_url": "https://filecoin.io/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "c14f2b20f2bcc104",
+      "agent_name": "company",
+      "title": "Flashbots",
+      "source_url": "https://www.flashbots.net/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "92edafa976829a05",
+      "agent_name": "company",
+      "title": "PayPal USD (PYUSD) Stablecoin",
+      "source_url": "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
       "record_id": "87bcfe690c838518",
@@ -370,24 +514,6 @@
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
       "reason": "no listed topic matched; semantic similarity 0.596 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "37b3fad9e294f9f6",
-      "agent_name": "literature",
-      "title": "Privacy-Preserving E-voting System through Blockchain Technology",
-      "source_url": "https://doi.org/10.1109/tribes52498.2021.9751618",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.495,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.495 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "82e4690ea3056713",
@@ -583,150 +709,6 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "51a7b117247b3839",
-      "agent_name": "company",
-      "title": "The full-stack infrastructure for onchain funds",
-      "source_url": "https://centrifuge.io/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "7148e2941a255740",
-      "agent_name": "company",
-      "title": "Modern assets for evolving markets.",
-      "source_url": "https://securitize.io/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "e6a9d454d909e97e",
-      "agent_name": "company",
-      "title": "Welcome to the Open Economy",
-      "source_url": "https://ondo.finance/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "63a6886f9dc0279d",
-      "agent_name": "company",
-      "title": "The New Physics of Finance",
-      "source_url": "https://www.jpmorgan.com/kinexys",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "6860c4a2ace19231",
-      "agent_name": "company",
-      "title": "Digital rails for climate finance",
-      "source_url": "https://toucan.earth/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "15029b82ed933039",
-      "agent_name": "company",
-      "title": "Digitize rules. Verify claims. Accelerate decarbonization.",
-      "source_url": "https://www.energyweb.org/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "d8c771e25c3ed3ed",
-      "agent_name": "company",
-      "title": "The Bank Stack of Ethereum",
-      "source_url": "https://zksync.io/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "3e52fae4a1b558c2",
-      "agent_name": "company",
-      "title": "Scale, privacy and quantum security. Built on STARKs. Founded by co-inventors of STARKs, StarkWare brings scale to blockchains and privacy to finance. We build core technology for Starknet.",
-      "source_url": "https://starkware.co/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "c75daa44479f1a3a",
-      "agent_name": "company",
-      "title": "Digital trust from intake to decision",
-      "source_url": "https://www.spruceid.com/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "9d961b09c1bd55ff",
-      "agent_name": "company",
-      "title": "Storing the internet's most valuable information",
-      "source_url": "https://filecoin.io/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "c14f2b20f2bcc104",
-      "agent_name": "company",
-      "title": "Flashbots",
-      "source_url": "https://www.flashbots.net/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "92edafa976829a05",
-      "agent_name": "company",
-      "title": "PayPal USD (PYUSD) Stablecoin",
-      "source_url": "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
       "record_id": "ada4d52d6dcc4a71",
       "agent_name": "expert",
       "title": "The Cryptography and Information Security (CrIS) Lab",
@@ -864,7 +846,7 @@
       "reason": "no listed topic matched; semantic similarity 0.364 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "20e1b59e35c9d725",
+      "record_id": "35861875e17536d6",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Privacy-preserving+technology+blockchain&per-page=5",
@@ -874,7 +856,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.132,
+      "semantic_similarity": 0.133,
       "call_specific_phrases": [
         "privacy preserving technology"
       ],
@@ -882,7 +864,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "ae54b41c8fdd9039",
+      "record_id": "1031f30c35c3bfbb",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Formal+verification+blockchain&per-page=5",
@@ -892,7 +874,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.155,
+      "semantic_similarity": 0.158,
       "call_specific_phrases": [
         "formal verification"
       ],
@@ -900,7 +882,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "6df34a00224793bd",
+      "record_id": "83465a9ab2ac927e",
       "agent_name": "failure",
       "title": "Rekt - <!-- -->Home",
       "source_url": "https://rekt.news/",
@@ -918,23 +900,28 @@
       "reason": "no listed topic matched; semantic similarity 0.284 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "1667e4fa040385b4",
+      "record_id": "5c56e4cedd5efd4d",
       "agent_name": "failure",
       "title": "DeFi Hacks & Exploits Database - DefiLlama",
       "source_url": "https://defillama.com/hacks",
       "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
+      "score": 0.111,
+      "matched_terms": [
+        "stablecoins"
+      ],
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.322,
+      "semantic_similarity": 0.254,
       "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.322 is below the 0.6 bar for a topic-listing programme"
+      "domain_anchor_terms": [
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "no listed topic matched; semantic similarity 0.254 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "5901df41eab19c56",
+      "record_id": "80144210ddf0c401",
       "agent_name": "failure",
       "title": "The Immunefi Blog",
       "source_url": "https://immunefi.com/blog/",
@@ -976,7 +963,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.317 < 0.45)"
     },
     {
-      "record_id": "594dc01408991d47",
+      "record_id": "a2c579cd33ea06e2",
       "agent_name": "failure",
       "title": "Blog | CertiK",
       "source_url": "https://www.certik.com/resources/blog",
@@ -986,16 +973,16 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.276,
+      "semantic_similarity": 0.295,
       "call_specific_phrases": [],
       "domain_anchor_terms": [
         "stablecoin",
         "usdc"
       ],
-      "reason": "no listed topic matched; semantic similarity 0.276 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.295 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "37bcd20125105736",
+      "record_id": "de712c628ec50c61",
       "agent_name": "failure",
       "title": "SlowMist Hacked - SlowMist Zone",
       "source_url": "https://hacked.slowmist.io/",
@@ -1007,13 +994,13 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.263,
+      "semantic_similarity": 0.26,
       "call_specific_phrases": [],
       "domain_anchor_terms": [
         "stablecoins",
         "usdc"
       ],
-      "reason": "no listed topic matched; semantic similarity 0.263 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.260 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "daeb3688272030ef",
@@ -1054,7 +1041,19 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "36b30cdb1a8b6546",
+      "record_id": "63a4787a2374df1f",
+      "agent_name": "opensource",
+      "title": "Ethereum Research",
+      "source_url": "https://ethresear.ch/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "ba7f46ea889002ee",
       "agent_name": "opensource",
       "title": "smartcontractkit/chainlink",
       "source_url": "https://github.com/smartcontractkit/chainlink",
@@ -1074,7 +1073,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "0ad79e1508b33406",
+      "record_id": "3e073256b9bbc193",
       "agent_name": "opensource",
       "title": "0xPolygon/kurtosis-cdk",
       "source_url": "https://github.com/0xPolygon/kurtosis-cdk",
@@ -1110,7 +1109,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "3f17f9d1aecf4d3a",
+      "record_id": "5175baa0e8f180eb",
       "agent_name": "opensource",
       "title": "anza-xyz/agave",
       "source_url": "https://github.com/anza-xyz/agave",
@@ -1128,7 +1127,7 @@
       "reason": "no listed topic matched; semantic similarity 0.189 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "4f8397e0271483d4",
+      "record_id": "8197d18c89ee8c85",
       "agent_name": "opensource",
       "title": "filecoin-project/lotus",
       "source_url": "https://github.com/filecoin-project/lotus",
@@ -1256,7 +1255,7 @@
       "reason": "no listed topic matched; semantic similarity 0.239 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "964114d6c92f6bd7",
+      "record_id": "4143eb828e30514d",
       "agent_name": "opensource",
       "title": "carla-simulator/carla",
       "source_url": "https://github.com/carla-simulator/carla",
@@ -1274,7 +1273,7 @@
       "reason": "no listed topic matched; semantic similarity 0.137 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "8fac0b3e94f41e51",
+      "record_id": "39cb8060ddc13d93",
       "agent_name": "opensource",
       "title": "eclipse-sumo/sumo",
       "source_url": "https://github.com/eclipse-sumo/sumo",
@@ -1323,7 +1322,23 @@
       "reason": "no listed topic matched; semantic similarity 0.332 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "eb513b2fad9d24a7",
+      "record_id": "be3a16ca0a1aa2d4",
+      "agent_name": "practitioner",
+      "title": "Fellowship of Ethereum Magicians",
+      "source_url": "https://ethereum-magicians.org/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.273,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.273 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "2cc46f377385344a",
       "agent_name": "practitioner",
       "title": "Ethereum Research",
       "source_url": "https://ethresear.ch/",
@@ -1337,13 +1352,12 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.4,
+      "semantic_similarity": 0.421,
       "call_specific_phrases": [
-        "formal verification",
-        "smart contracts"
+        "formal verification"
       ],
       "domain_anchor_terms": [],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.400 < 0.45)"
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.421 < 0.45)"
     },
     {
       "record_id": "797b9bd89ad90e1c",
@@ -1366,7 +1380,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "4aefd8c5f5df12f2",
+      "record_id": "cf997ed4518a5630",
       "agent_name": "practitioner",
       "title": "Ethereum Go Client Issues — Ethereum execution client bugs, performance, developer pain points",
       "source_url": "https://github.com/ethereum/go-ethereum",
@@ -1376,10 +1390,10 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.268,
+      "semantic_similarity": 0.205,
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.268 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.205 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "2e65421236b0a5ee",
@@ -1418,7 +1432,7 @@
       "reason": "no listed topic matched; semantic similarity 0.167 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "7747f3f6ba5f6b8c",
+      "record_id": "bca597056e586172",
       "agent_name": "practitioner",
       "title": "The Official Blog of Circle and USDC | Circle",
       "source_url": "https://www.circle.com/blog",
@@ -1460,7 +1474,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "a123b9a6d5587d65",
+      "record_id": "2ff0cdc4e06ef893",
       "agent_name": "practitioner",
       "title": "Devcon Archive",
       "source_url": "https://archive.devcon.org/",
@@ -1503,7 +1517,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.431 < 0.45)"
     },
     {
-      "record_id": "dcdfb19e7d9c71ba",
+      "record_id": "9b54d95a5c9cc520",
       "agent_name": "data_availability",
       "title": "RWA.xyz",
       "source_url": "https://app.rwa.xyz/",
@@ -1515,7 +1529,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "31885d18d546f49c",
+      "record_id": "847390abcca11e39",
       "agent_name": "data_availability",
       "title": "DeFiLlama",
       "source_url": "https://defillama.com/",
@@ -1544,7 +1558,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.426 < 0.45)"
     },
     {
-      "record_id": "cc19c54ec01bdedc",
+      "record_id": "e6113a879bf5a813",
       "agent_name": "data_availability",
       "title": "Dune Analytics",
       "source_url": "https://dune.com/home",
@@ -1626,7 +1640,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "d490565758ce0245",
+      "record_id": "7c453453e8780ba4",
       "agent_name": "data_availability",
       "title": "DePINscan",
       "source_url": "https://depinscan.io/",
@@ -1651,7 +1665,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.224 < 0.45)"
     },
     {
-      "record_id": "4f8c0d84b0944808",
+      "record_id": "cd5aff0403be9d82",
       "agent_name": "data_availability",
       "title": "Filecoin Network Data",
       "source_url": "https://filfox.info/en",
@@ -1661,10 +1675,10 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.185,
+      "semantic_similarity": 0.184,
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.185 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.184 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "c56cf5e01ff9723d",
@@ -1683,7 +1697,7 @@
       "reason": "no listed topic matched; semantic similarity 0.206 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "dd3814c1fe373878",
+      "record_id": "8ac48aaa8f31be7b",
       "agent_name": "data_availability",
       "title": "DeFiLlama Stablecoins",
       "source_url": "https://defillama.com/stablecoins",
@@ -1844,7 +1858,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.445 < 0.45)"
     },
     {
-      "record_id": "94f94c7fef0946c0",
+      "record_id": "e9b12969e09365d9",
       "agent_name": "regulation",
       "title": "Gold Standard | GS",
       "source_url": "https://www.goldstandard.org/",

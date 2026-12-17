@@ -30,7 +30,7 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        [ ![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)![Stellar Logo](https://research.stellar.org/img/stellar-logo-dark.svg) ](https://stellar.org)
+        [![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)](https://stellar.org)
   * [Research at the SDF](https://research.stellar.org/)
   * [News](https://research.stellar.org/news)
   * [Academic Research Grants](https://research.stellar.org/research-grants)
@@ -114,14 +114,14 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         Source: https://research.stellar.org/research-grants
         Application URL: https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-16T13:34:04.525978+00:00
+        Retrieved At: 2026-12-17T08:33:15.161806+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://research.stellar.org/research-grants
-        - Retrieved At: 2026-12-16T13:34:04.525978+00:00
+        - Retrieved At: 2026-12-17T08:33:15.161806+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -133,10 +133,10 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         - Agent: funding
         - Title: Academic Research Grants
         - Source: https://research.stellar.org/research-grants
-        - Funding Call Id: CALL-CC7227CDA9DB
+        - Funding Call Id: CALL-61221696587E
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261216
+        - Run Id: cycle-20261217
 
         ## Agent-Specific Body
         - Funding Body: Stellar Academic Research Grants
@@ -145,7 +145,7 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        [ ![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)![Stellar Logo](https://research.stellar.org/img/stellar-logo-dark.svg) ](https://stellar.org)
+        [![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)](https://stellar.org)
   * [Research at the SDF](https://research.stellar.org/)
   * [News](https://research.stellar.org/news)
   * [Academic Research Grants](https://research.stellar.org/research-grants)

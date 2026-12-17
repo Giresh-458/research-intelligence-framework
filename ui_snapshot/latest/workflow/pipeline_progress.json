@@ -1,9 +1,9 @@
 {
-  "run_id": "cycle-20261216",
+  "run_id": "cycle-20261217",
   "status": "completed",
-  "started_at": "2026-12-16T13:33:20.136950+00:00",
-  "updated_at": "2026-12-16T13:59:34.814911+00:00",
-  "ended_at": "2026-12-16T13:59:34.814905+00:00",
+  "started_at": "2026-12-17T08:32:30.420644+00:00",
+  "updated_at": "2026-12-17T08:56:17.361298+00:00",
+  "ended_at": "2026-12-17T08:56:17.361289+00:00",
   "stopped_at": null,
   "detail": "cycle report written",
   "stages": [
@@ -11,56 +11,56 @@
       "id": "funding",
       "label": "Funding",
       "status": "done",
-      "started_at": "2026-12-16T13:33:20.137597+00:00",
-      "ended_at": "2026-12-16T13:59:34.812257+00:00",
+      "started_at": "2026-12-17T08:32:30.421514+00:00",
+      "ended_at": "2026-12-17T08:56:17.356894+00:00",
       "detail": "1 valid call(s)"
     },
     {
       "id": "call_gate",
       "label": "Call gate",
       "status": "done",
-      "started_at": "2026-12-16T13:43:13.310878+00:00",
-      "ended_at": "2026-12-16T13:59:34.812870+00:00",
+      "started_at": "2026-12-17T08:40:42.582485+00:00",
+      "ended_at": "2026-12-17T08:56:17.357544+00:00",
       "detail": ""
     },
     {
       "id": "collection",
       "label": "Collector agents",
       "status": "done",
-      "started_at": "2026-12-16T13:43:13.311158+00:00",
-      "ended_at": "2026-12-16T13:59:34.813203+00:00",
+      "started_at": "2026-12-17T08:40:42.583079+00:00",
+      "ended_at": "2026-12-17T08:56:17.358156+00:00",
       "detail": "11 agent(s) finished (10 produced evidence)"
     },
     {
       "id": "relevance_gate",
       "label": "Relevance gate",
       "status": "done",
-      "started_at": "2026-12-16T13:56:31.457338+00:00",
-      "ended_at": "2026-12-16T13:59:34.813526+00:00",
+      "started_at": "2026-12-17T08:52:42.360605+00:00",
+      "ended_at": "2026-12-17T08:56:17.358761+00:00",
       "detail": "1 call(s) processed"
     },
     {
       "id": "synthesis",
       "label": "Synthesis",
       "status": "done",
-      "started_at": "2026-12-16T13:59:34.156584+00:00",
-      "ended_at": "2026-12-16T13:59:34.813831+00:00",
+      "started_at": "2026-12-17T08:56:16.236997+00:00",
+      "ended_at": "2026-12-17T08:56:17.359386+00:00",
       "detail": ""
     },
     {
       "id": "ideas",
       "label": "Ideas",
       "status": "done",
-      "started_at": "2026-12-16T13:59:34.156912+00:00",
-      "ended_at": "2026-12-16T13:59:34.814247+00:00",
+      "started_at": "2026-12-17T08:56:16.237658+00:00",
+      "ended_at": "2026-12-17T08:56:17.360047+00:00",
       "detail": ""
     },
     {
       "id": "proposals",
       "label": "Proposals",
       "status": "done",
-      "started_at": "2026-12-16T13:59:34.157218+00:00",
-      "ended_at": "2026-12-16T13:59:34.814561+00:00",
+      "started_at": "2026-12-17T08:56:16.238279+00:00",
+      "ended_at": "2026-12-17T08:56:17.360658+00:00",
       "detail": ""
     }
   ],
@@ -87,7 +87,7 @@
       "name": "company",
       "label": "Company",
       "status": "done",
-      "sources_done": 13,
+      "sources_done": 12,
       "sources_total": 23,
       "kept": 0,
       "reason": ""
@@ -96,7 +96,7 @@
       "name": "regulation",
       "label": "Regulation",
       "status": "done",
-      "sources_done": 18,
+      "sources_done": 13,
       "sources_total": 21,
       "kept": 0,
       "reason": ""
@@ -114,7 +114,7 @@
       "name": "practitioner",
       "label": "Practitioner",
       "status": "done",
-      "sources_done": 33,
+      "sources_done": 36,
       "sources_total": 15,
       "kept": 1,
       "reason": ""
@@ -141,7 +141,7 @@
       "name": "data_availability",
       "label": "Data availability",
       "status": "done",
-      "sources_done": 35,
+      "sources_done": 36,
       "sources_total": 25,
       "kept": 1,
       "reason": ""
@@ -150,7 +150,7 @@
       "name": "hackathon",
       "label": "Hackathon",
       "status": "done",
-      "sources_done": 16,
+      "sources_done": 14,
       "sources_total": 10,
       "kept": 0,
       "reason": ""
