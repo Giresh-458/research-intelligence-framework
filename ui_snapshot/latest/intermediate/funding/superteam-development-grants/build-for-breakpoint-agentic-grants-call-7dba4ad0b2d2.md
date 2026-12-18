@@ -138,14 +138,14 @@ About
         Source: https://superteam.fun/earn/grants/build-for-breakpoint
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-17T08:35:25.464739+00:00
+        Retrieved At: 2026-12-18T08:26:22.246108+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/build-for-breakpoint
-        - Retrieved At: 2026-12-17T08:35:25.464739+00:00
+        - Retrieved At: 2026-12-18T08:26:22.246108+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -158,7 +158,7 @@ About
         - Funding Call Id: CALL-7DBA4AD0B2D2
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261217
+        - Run Id: cycle-20261218
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

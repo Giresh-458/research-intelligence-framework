@@ -31,7 +31,7 @@ High
 - Unscoped: 1
 
 ## Generated Proposals
-- Unscoped | Unscoped research idea: Through meticulous scrutiny of smart contract code, formal verification serves to identify... Proposal | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261216/calls/CALL-CC7227CDA9DB/proposals/multi-area/unscoped-research-idea-through-meticulous-scrutiny-of-smart-contract-code-formal-verification-serves-to-identify-proposal.md
+- Unscoped | Unscoped research idea: Through meticulous scrutiny of smart contract code, formal verification serves to identify... Proposal | /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261218/calls/CALL-CC7227CDA9DB/proposals/multi-area/unscoped-research-idea-through-meticulous-scrutiny-of-smart-contract-code-formal-verification-serves-to-identify-proposal.md
 
 ## Tags
 #Proposal #Intelligence #Insights
