@@ -130,14 +130,14 @@ About
         Source: https://superteam.fun/earn/grants/agentic-engineering
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-17T08:35:25.535204+00:00
+        Retrieved At: 2026-12-18T08:26:22.337642+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/agentic-engineering
-        - Retrieved At: 2026-12-17T08:35:25.535204+00:00
+        - Retrieved At: 2026-12-18T08:26:22.337642+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -150,7 +150,7 @@ About
         - Funding Call Id: CALL-4B7F3094A0BD
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261217
+        - Run Id: cycle-20261218
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
