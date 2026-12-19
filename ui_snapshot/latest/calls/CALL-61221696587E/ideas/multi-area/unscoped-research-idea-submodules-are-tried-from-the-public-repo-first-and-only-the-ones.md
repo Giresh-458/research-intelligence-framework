@@ -16,7 +16,7 @@ CALL-61221696587E
 Unscoped
 
 ## Why Important
-This synthesis draws on 3 clustered signal(s) from 2 independent source(s) across 2 layer(s). Several independent sources are involved, which is stronger than a single artifact; it is not by itself evidence that they describe the same problem.
+This synthesis draws on 2 clustered signal(s) from 1 independent source(s) across 2 layer(s). It rests on a single source and is not repeated evidence.
 
 ## Existing Solutions
 Observed solution/activity signals include practitioner pain point, with activity associated with Unknown. These observations show that work or attention exists; they do not by themselves prove that an approach is complete or effective.
@@ -46,15 +46,14 @@ Not yet determined: the cited evidence does not name the datasets this direction
 Not identified: the cited evidence does not name authors or organisations.
 
 ## Based On
-/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261217/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md
+/home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261219/calls/CALL-61221696587E/synthesis/generated/unscoped/unscoped-research-synthesis-submodules-are-tried-from-the-public-repo-first-and-only.md
 
 ## Supporting Layers
 OpenSource, Practitioner
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261217/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-bf6c620ba2b6fb37.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261217/intermediate/opensource/unscoped/stellar-stellar-protocol-ca50976cb97c0745-714823946dc916a1.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261217/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-11611280ac03ca62.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261219/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-876c61148adb2c00.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261219/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-e3202736e0da219a.md
 
 ## Confidence
 Unassessed

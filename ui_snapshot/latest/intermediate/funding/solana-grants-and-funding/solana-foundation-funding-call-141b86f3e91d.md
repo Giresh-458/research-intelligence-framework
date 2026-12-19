@@ -162,14 +162,14 @@ Resources
         Source: https://solana.org/grants-funding
         Application URL: https://solana.org/grants-funding#how_to_apply
         Source Type: Web Traversal
-        Retrieved At: 2026-12-18T08:23:53.733273+00:00
+        Retrieved At: 2026-12-19T08:01:19.261491+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://solana.org/grants-funding
-        - Retrieved At: 2026-12-18T08:23:53.733273+00:00
+        - Retrieved At: 2026-12-19T08:01:19.261491+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -182,7 +182,7 @@ Resources
         - Funding Call Id: CALL-141B86F3E91D
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261218
+        - Run Id: cycle-20261219
 
         ## Agent-Specific Body
         - Funding Body: Solana Grants and Funding
