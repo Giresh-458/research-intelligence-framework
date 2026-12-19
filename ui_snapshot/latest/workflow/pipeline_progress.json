@@ -1,9 +1,9 @@
 {
-  "run_id": "cycle-20261218",
+  "run_id": "cycle-20261219",
   "status": "completed",
-  "started_at": "2026-12-18T08:23:05.043385+00:00",
-  "updated_at": "2026-12-18T08:49:01.579657+00:00",
-  "ended_at": "2026-12-18T08:49:01.579647+00:00",
+  "started_at": "2026-12-19T08:00:32.908530+00:00",
+  "updated_at": "2026-12-19T08:26:07.062417+00:00",
+  "ended_at": "2026-12-19T08:26:07.062412+00:00",
   "stopped_at": null,
   "detail": "cycle report written",
   "stages": [
@@ -11,56 +11,56 @@
       "id": "funding",
       "label": "Funding",
       "status": "done",
-      "started_at": "2026-12-18T08:23:05.044298+00:00",
-      "ended_at": "2026-12-18T08:49:01.575365+00:00",
+      "started_at": "2026-12-19T08:00:32.909177+00:00",
+      "ended_at": "2026-12-19T08:26:07.059502+00:00",
       "detail": "1 valid call(s)"
     },
     {
       "id": "call_gate",
       "label": "Call gate",
       "status": "done",
-      "started_at": "2026-12-18T08:32:41.609531+00:00",
-      "ended_at": "2026-12-18T08:49:01.575998+00:00",
+      "started_at": "2026-12-19T08:11:16.802172+00:00",
+      "ended_at": "2026-12-19T08:26:07.060139+00:00",
       "detail": ""
     },
     {
       "id": "collection",
       "label": "Collector agents",
       "status": "done",
-      "started_at": "2026-12-18T08:32:41.610118+00:00",
-      "ended_at": "2026-12-18T08:49:01.576593+00:00",
+      "started_at": "2026-12-19T08:11:16.802561+00:00",
+      "ended_at": "2026-12-19T08:26:07.060503+00:00",
       "detail": "11 agent(s) finished (10 produced evidence)"
     },
     {
       "id": "relevance_gate",
       "label": "Relevance gate",
       "status": "done",
-      "started_at": "2026-12-18T08:44:42.968981+00:00",
-      "ended_at": "2026-12-18T08:49:01.577221+00:00",
+      "started_at": "2026-12-19T08:23:15.721670+00:00",
+      "ended_at": "2026-12-19T08:26:07.060852+00:00",
       "detail": "1 call(s) processed"
     },
     {
       "id": "synthesis",
       "label": "Synthesis",
       "status": "done",
-      "started_at": "2026-12-18T08:49:00.512371+00:00",
-      "ended_at": "2026-12-18T08:49:01.577818+00:00",
+      "started_at": "2026-12-19T08:26:06.215524+00:00",
+      "ended_at": "2026-12-19T08:26:07.061238+00:00",
       "detail": ""
     },
     {
       "id": "ideas",
       "label": "Ideas",
       "status": "done",
-      "started_at": "2026-12-18T08:49:00.513013+00:00",
-      "ended_at": "2026-12-18T08:49:01.578474+00:00",
+      "started_at": "2026-12-19T08:26:06.215842+00:00",
+      "ended_at": "2026-12-19T08:26:07.061688+00:00",
       "detail": ""
     },
     {
       "id": "proposals",
       "label": "Proposals",
       "status": "done",
-      "started_at": "2026-12-18T08:49:00.513587+00:00",
-      "ended_at": "2026-12-18T08:49:01.579072+00:00",
+      "started_at": "2026-12-19T08:26:06.216153+00:00",
+      "ended_at": "2026-12-19T08:26:07.062022+00:00",
       "detail": ""
     }
   ],
@@ -87,7 +87,7 @@
       "name": "company",
       "label": "Company",
       "status": "done",
-      "sources_done": 12,
+      "sources_done": 14,
       "sources_total": 23,
       "kept": 0,
       "reason": ""
@@ -105,7 +105,7 @@
       "name": "opensource",
       "label": "Open source",
       "status": "done",
-      "sources_done": 29,
+      "sources_done": 28,
       "sources_total": 29,
       "kept": 1,
       "reason": ""
@@ -114,7 +114,7 @@
       "name": "practitioner",
       "label": "Practitioner",
       "status": "done",
-      "sources_done": 35,
+      "sources_done": 32,
       "sources_total": 15,
       "kept": 1,
       "reason": ""
@@ -132,7 +132,7 @@
       "name": "failure",
       "label": "Failure",
       "status": "done",
-      "sources_done": 21,
+      "sources_done": 22,
       "sources_total": 12,
       "kept": 0,
       "reason": ""
@@ -141,7 +141,7 @@
       "name": "data_availability",
       "label": "Data availability",
       "status": "done",
-      "sources_done": 36,
+      "sources_done": 35,
       "sources_total": 25,
       "kept": 1,
       "reason": ""
@@ -150,7 +150,7 @@
       "name": "hackathon",
       "label": "Hackathon",
       "status": "done",
-      "sources_done": 14,
+      "sources_done": 16,
       "sources_total": 10,
       "kept": 0,
       "reason": ""

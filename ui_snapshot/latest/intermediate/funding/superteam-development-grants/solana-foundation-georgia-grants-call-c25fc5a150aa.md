@@ -164,14 +164,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-georgia-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-18T08:26:23.346776+00:00
+        Retrieved At: 2026-12-19T08:03:15.007176+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-georgia-grants
-        - Retrieved At: 2026-12-18T08:26:23.346776+00:00
+        - Retrieved At: 2026-12-19T08:03:15.007176+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -185,7 +185,7 @@ About
         - Funding Call Id: CALL-C25FC5A150AA
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261218
+        - Run Id: cycle-20261219
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

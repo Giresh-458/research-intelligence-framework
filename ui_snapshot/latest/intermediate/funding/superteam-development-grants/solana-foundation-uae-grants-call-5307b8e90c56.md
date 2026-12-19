@@ -161,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-18T08:26:24.339554+00:00
+        Retrieved At: 2026-12-19T08:03:15.636732+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
-        - Retrieved At: 2026-12-18T08:26:24.339554+00:00
+        - Retrieved At: 2026-12-19T08:03:15.636732+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -182,7 +182,7 @@ About
         - Funding Call Id: CALL-5307B8E90C56
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261218
+        - Run Id: cycle-20261219
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
