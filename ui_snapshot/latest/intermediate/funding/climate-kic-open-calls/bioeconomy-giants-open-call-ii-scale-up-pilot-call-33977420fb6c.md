@@ -88,14 +88,14 @@ Apply via – <https://bioeconomygiants.com/open-call-2/>
         Source: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
         Application URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2026-12-19T08:04:35.464212+00:00
+        Retrieved At: 2026-12-20T08:21:24.039427+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
-        - Retrieved At: 2026-12-19T08:04:35.464212+00:00
+        - Retrieved At: 2026-12-20T08:21:24.039427+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -110,7 +110,7 @@ Apply via – <https://bioeconomygiants.com/open-call-2/>
         - Funding Call Id: CALL-33977420FB6C
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261219
+        - Run Id: cycle-20261220
 
         ## Agent-Specific Body
         - Funding Body: Climate KIC Open Calls
