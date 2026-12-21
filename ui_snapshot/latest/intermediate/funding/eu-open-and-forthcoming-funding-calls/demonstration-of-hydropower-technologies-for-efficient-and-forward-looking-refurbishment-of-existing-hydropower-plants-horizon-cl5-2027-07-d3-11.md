@@ -67,14 +67,14 @@ Description: Expected Outcome: For a renewables-based electricity system suffici
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-20T08:24:14.525242+00:00
+        Retrieved At: 2026-12-21T09:10:51.110833+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
-        - Retrieved At: 2026-12-20T08:24:14.525242+00:00
+        - Retrieved At: 2026-12-21T09:10:51.110833+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: For a renewables-based electricity system suffici
         - Funding Call Id: HORIZON-CL5-2027-07-D3-11
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261220
+        - Run Id: cycle-20261221
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

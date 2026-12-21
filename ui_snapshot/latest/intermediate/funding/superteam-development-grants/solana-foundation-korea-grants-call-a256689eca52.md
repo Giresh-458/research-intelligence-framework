@@ -49,6 +49,7 @@ Open
 |
 KR
 [Prizes](https://superteam.fun/earn/grants/korea-grants/)[Details](https://superteam.fun/earn/grants/korea-grants/)[References](https://superteam.fun/earn/grants/korea-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -61,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [South Korea](https://superteam.fun/earn/regions/south-korea)
+This grant is only open for people in [South Korea](https://superteam.fun/earn/regions/korea)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -160,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/korea-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-20T08:20:05.715400+00:00
+        Retrieved At: 2026-12-21T09:06:13.071587+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/korea-grants
-        - Retrieved At: 2026-12-20T08:20:05.715400+00:00
+        - Retrieved At: 2026-12-21T09:06:13.071587+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -181,7 +182,7 @@ About
         - Funding Call Id: CALL-A256689ECA52
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261220
+        - Run Id: cycle-20261221
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -209,6 +210,7 @@ Open
 |
 KR
 [Prizes](https://superteam.fun/earn/grants/korea-grants/)[Details](https://superteam.fun/earn/grants/korea-grants/)[References](https://superteam.fun/earn/grants/korea-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -221,7 +223,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [South Korea](https://superteam.fun/earn/regions/south-korea)
+This grant is only open for people in [South Korea](https://superteam.fun/earn/regions/korea)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT

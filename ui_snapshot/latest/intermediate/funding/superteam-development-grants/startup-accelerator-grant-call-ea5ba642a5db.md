@@ -49,6 +49,7 @@ Open
 |
 Global
 [Prizes](https://superteam.fun/earn/grants/startup-accelerator-grant/)[Details](https://superteam.fun/earn/grants/startup-accelerator-grant/)
+![USDC](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fs2.coinmarketcap.com%2Fstatic%2Fimg%2Fcoins%2F128x128%2F3408.png)
 Up to 10k USDC
 Cheque Size
 72h
@@ -231,7 +232,7 @@ About
         General
 
         ## Domain Relevance
-                - 1. Stablecoins: 0.75 (usdc)
+                - 1. Stablecoins: 1.00 (usdc)
         - 2. DID: 0.00 (no direct evidence)
         - 3. DePIN: 0.00 (no direct evidence)
         - 4. ESG: 0.00 (no direct evidence)
@@ -246,14 +247,14 @@ About
         Source: https://superteam.fun/earn/grants/startup-accelerator-grant
         Application URL: https://83chy35k9ea.typeform.com/to/Mgl4epqX
         Source Type: Web Traversal
-        Retrieved At: 2026-12-20T08:20:08.496502+00:00
+        Retrieved At: 2026-12-21T09:06:15.987827+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/startup-accelerator-grant
-        - Retrieved At: 2026-12-20T08:20:08.496502+00:00
+        - Retrieved At: 2026-12-21T09:06:15.987827+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -267,7 +268,7 @@ About
         - Funding Call Id: CALL-EA5BA642A5DB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261220
+        - Run Id: cycle-20261221
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -295,6 +296,7 @@ Open
 |
 Global
 [Prizes](https://superteam.fun/earn/grants/startup-accelerator-grant/)[Details](https://superteam.fun/earn/grants/startup-accelerator-grant/)
+![USDC](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fs2.coinmarketcap.com%2Fstatic%2Fimg%2Fcoins%2F128x128%2F3408.png)
 Up to 10k USDC
 Cheque Size
 72h

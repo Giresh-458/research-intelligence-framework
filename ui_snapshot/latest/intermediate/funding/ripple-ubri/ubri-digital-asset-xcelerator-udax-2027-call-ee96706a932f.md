@@ -40,7 +40,6 @@
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
-ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)
@@ -196,14 +195,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-20T08:20:40.232542+00:00
+        Retrieved At: 2026-12-21T09:06:59.856024+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-20T08:20:40.232542+00:00
+        - Retrieved At: 2026-12-21T09:06:59.856024+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -217,7 +216,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Funding Call Id: CALL-EE96706A932F
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261220
+        - Run Id: cycle-20261221
 
         ## Agent-Specific Body
         - Funding Body: Ripple UBRI
@@ -236,7 +235,6 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
-ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)
