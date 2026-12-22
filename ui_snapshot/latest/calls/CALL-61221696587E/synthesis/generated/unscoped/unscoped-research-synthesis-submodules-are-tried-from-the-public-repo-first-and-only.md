@@ -4,8 +4,8 @@
 Submodules are tried from the public repo first and only the ones that fail are fetched from internal (over SSH), with their push URL set to internal-soroban-env so unreleased commits can't be pushed public by accident.
 
 ## Source Inputs
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261221/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-71ed652b9ce1f615.md
-- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261221/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-b12886f3b22e156d.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261222/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-71ed652b9ce1f615.md
+- /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261222/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-971e1ebf1ef61426.md
 
 ## Funding Call IDs
 CALL-61221696587E
@@ -59,7 +59,7 @@ Low
 - evidence_input_count: 8
 
 ## Provenance
-- synthesized_at: 2026-12-21T09:28:12.818549+00:00
+- synthesized_at: 2026-12-22T09:22:22.167802+00:00
 - synthesis_method: heuristic_agent
 - artifact_version: v1
 
@@ -75,8 +75,8 @@ Low
 - The evidence has cross-layer support. | support=2 | confidence=Medium
 - There are unresolved-limitation signals in the collected evidence. | support=1 | confidence=Low
 - input_files:
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261221/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-71ed652b9ce1f615.md
-  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261221/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-b12886f3b22e156d.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261222/intermediate/opensource/unscoped/stellar-stellar-core-7e88a004e4822f08-71ed652b9ce1f615.md
+  - /home/runner/work/research-intelligence-framework/research-intelligence-framework/outputs/pipeline_run/cycle-20261222/intermediate/practitioner/unscoped/stellar-core-issues-consensus-throughput-ledger-and-developer-problems-7e88a004e4822f08-971e1ebf1ef61426.md
 - source_urls:
   - https://github.com/stellar/stellar-core
 - notes: Cross-cluster synthesis over 1 source clusters.

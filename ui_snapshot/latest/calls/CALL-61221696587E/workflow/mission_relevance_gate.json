@@ -1,8 +1,8 @@
 {
-  "run_id": "cycle-20261221",
-  "input_records": 121,
+  "run_id": "cycle-20261222",
+  "input_records": 120,
   "accepted_records": 12,
-  "rejected_records": 109,
+  "rejected_records": 108,
   "normalized_records": 12,
   "details": [
     {
@@ -66,7 +66,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "136cf52a64880579",
+      "record_id": "1efc29c6f01b8f7b",
       "agent_name": "investment",
       "title": "CoinFund | Visionary investors to support visionary founders",
       "source_url": "https://www.coinfund.io/insights",
@@ -235,7 +235,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "8c54a3e6d105829c",
+      "record_id": "9be7513872f87e24",
       "agent_name": "company",
       "title": "Modern assets for evolving markets.",
       "source_url": "https://securitize.io/",
@@ -379,468 +379,6 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "87bcfe690c838518",
-      "agent_name": "literature",
-      "title": "Blockchain Technology in IoT Devices and Privacy-Preserving Techniques",
-      "source_url": "https://openalex.org/W7220613457",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.429,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.429 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "62e84824e4fa3253",
-      "agent_name": "literature",
-      "title": "Time Efficient, Privacy Preserving and Byzantine Tolerant Distributed Optimization Framework for Peer-to-Peer Energy Markets",
-      "source_url": "https://doi.org/10.36227/techrxiv.176127245.59209597/v1",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "distributed"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.456,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.456 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "0f2cc02fbbf24886",
-      "agent_name": "literature",
-      "title": "A Formal Refutation of the Blockchain Trilemma",
-      "source_url": "http://arxiv.org/abs/2507.05809",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.472,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.472 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "8526009d403ebf0b",
-      "agent_name": "literature",
-      "title": "opp/ai: Optimistic Privacy-Preserving AI on Blockchain",
-      "source_url": "http://arxiv.org/abs/2402.15006",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "decentralized"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.384,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.384 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "65fca88d269edd1c",
-      "agent_name": "literature",
-      "title": "Holistic Verification of Blockchain Consensus",
-      "source_url": "http://arxiv.org/abs/2206.04489",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "1d8982c7111752be",
-      "agent_name": "literature",
-      "title": "Privacy-preserving Authentication Scheme for VANETs using Blockchain Technology",
-      "source_url": "https://doi.org/10.1016/j.procs.2023.03.008",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "decentralized"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.493,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.493 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "daac0de15858e9a9",
-      "agent_name": "literature",
-      "title": "INTEGRATING DIFFERENTIAL PRIVACY WITH BLOCKCHAIN FOR PRIVACY-PRESERVING RECOMMENDATION SYSTEMS",
-      "source_url": "https://doi.org/10.61784/wjit3010",
-      "passed": false,
-      "score": 0.222,
-      "matched_terms": [
-        "decentralized",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": null,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
-    },
-    {
-      "record_id": "fc40811b8a8d6485",
-      "agent_name": "literature",
-      "title": "Enhancing SCF with Privacy-Preserving and Splitting-Enabled E-Bills on Blockchain",
-      "source_url": "http://arxiv.org/abs/2308.10020",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.596,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.596 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "82e4690ea3056713",
-      "agent_name": "literature",
-      "title": "An Overview of AI and Blockchain Integration for Privacy-Preserving",
-      "source_url": "http://arxiv.org/abs/2305.03928",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.475,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.475 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "d87f8243da4544b1",
-      "agent_name": "literature",
-      "title": "Privacy-Preserving Blockchain Technologies",
-      "source_url": "https://doi.org/10.3390/s23167172",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "decentralized"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.564,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.564 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "a2ab6cbd2f038d44",
-      "agent_name": "literature",
-      "title": "BHPEC: A Privacy-Preserving and Formally Verified Blockchain Framework for Scalable Healthcare Data Management",
-      "source_url": "https://doi.org/10.26437/6hjmpb71",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.529,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.529 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "ba0ec3e9090cdb97",
-      "agent_name": "literature",
-      "title": "Federated Learning-Enhanced Blockchain Framework for Privacy-Preserving Intrusion Detection in Industrial IoT",
-      "source_url": "http://arxiv.org/abs/2505.15376",
-      "passed": false,
-      "score": 0.222,
-      "matched_terms": [
-        "decentralized",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": null,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
-    },
-    {
-      "record_id": "40343ab88e598d5e",
-      "agent_name": "literature",
-      "title": "BPFISH: Blockchain and Privacy-preserving FL Inspired Smart Healthcare",
-      "source_url": "http://arxiv.org/abs/2207.11654",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "distributed"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.339,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.339 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "1e8c72329c822277",
-      "agent_name": "literature",
-      "title": "Privacy-Preserving Session-Bound Mother–Neonate Identity Verification with Permissioned Blockchain Audit Anchoring",
-      "source_url": "https://doi.org/10.47191/etj/v11i07.29",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.516,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.516 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "6020a8113b08bb71",
-      "agent_name": "literature",
-      "title": "Formal Verification of Blockchain Nonforking in DAG-Based BFT Consensus with Dynamic Stake",
-      "source_url": "http://arxiv.org/abs/2504.16853",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "265ae5fc7d6ae542",
-      "agent_name": "literature",
-      "title": "Verifiable, Privacy-Preserving and Collaborative Multi-Objective Optimization with NSGA-II on Blockchain",
-      "source_url": "https://arxiv.org/abs/2611.11567",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.354,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.354 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "0c9d732668c3f4a1",
-      "agent_name": "literature",
-      "title": "A Privacy-Preserving Blockchain-based E-voting System",
-      "source_url": "http://arxiv.org/abs/2307.08412",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.455,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.455 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "ac0f715af87b9c6e",
-      "agent_name": "literature",
-      "title": "ChainShield: Blockchain-Assisted Defense against Model Poisoning and Byzantine Attacks in Federated IoT Intrusion Detection Systems",
-      "source_url": "https://doi.org/10.2139/ssrn.7659398",
-      "passed": false,
-      "score": 0.333,
-      "matched_terms": [
-        "decentralized",
-        "distributed",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": null,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
-    },
-    {
-      "record_id": "658c3e2bddc4a7c5",
-      "agent_name": "literature",
-      "title": "Decentralized Finance Unmasked",
-      "source_url": "https://doi.org/10.5771/9783748943013",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "4bdc8e0c3de568ea",
-      "agent_name": "literature",
-      "title": "Essays on Market Dynamics and Stability in Decentralized Finance",
-      "source_url": "https://doi.org/10.70675/3728a197z3ccfz4726zbfc5z81c9a8a80a57",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "c8573842a16cb2cc",
-      "agent_name": "failure",
-      "title": "Rekt - <!-- -->Home",
-      "source_url": "https://rekt.news/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.284,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.284 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "80144210ddf0c401",
-      "agent_name": "failure",
-      "title": "The Immunefi Blog",
-      "source_url": "https://immunefi.com/blog/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.257,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.257 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "2eed55276fcf2d84",
-      "agent_name": "failure",
-      "title": "Blog - Chainalysis",
-      "source_url": "https://www.chainalysis.com/blog/",
-      "passed": false,
-      "score": 0.444,
-      "matched_terms": [
-        "decentralized",
-        "exchanges",
-        "networks",
-        "stablecoins"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.317,
-      "call_specific_phrases": [
-        "decentralized finance"
-      ],
-      "domain_anchor_terms": [
-        "stablecoin",
-        "stablecoins"
-      ],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.317 < 0.45)"
-    },
-    {
-      "record_id": "32b91a9f04f96626",
-      "agent_name": "failure",
-      "title": "Blog | CertiK",
-      "source_url": "https://www.certik.com/resources/blog",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.295,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [
-        "stablecoin",
-        "usdc"
-      ],
-      "reason": "no listed topic matched; semantic similarity 0.295 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "16e3a50204e5330f",
-      "agent_name": "failure",
-      "title": "SlowMist Hacked - SlowMist Zone",
-      "source_url": "https://hacked.slowmist.io/",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "stablecoins"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.258,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [
-        "stablecoins",
-        "usdc"
-      ],
-      "reason": "no listed topic matched; semantic similarity 0.258 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "daeb3688272030ef",
-      "agent_name": "failure",
-      "title": "The Trail of Bits Blog",
-      "source_url": "https://blog.trailofbits.com/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.236,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.236 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "064c9ec22f60d915",
-      "agent_name": "failure",
-      "title": "Blog | ChainSecurity",
-      "source_url": "https://www.chainsecurity.com/blog",
-      "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.414,
-      "call_specific_phrases": [
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [
-        "stablecoin"
-      ],
-      "reason": "insufficient substantive mission overlap"
-    },
-    {
       "record_id": "ada4d52d6dcc4a71",
       "agent_name": "expert",
       "title": "The Cryptography and Information Security (CrIS) Lab",
@@ -978,7 +516,7 @@
       "reason": "no listed topic matched; semantic similarity 0.364 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "c011e1596cb0b7a9",
+      "record_id": "390218616097ccc4",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Privacy-preserving+technology+blockchain&per-page=5",
@@ -988,7 +526,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.134,
+      "semantic_similarity": 0.132,
       "call_specific_phrases": [
         "privacy preserving technology"
       ],
@@ -996,7 +534,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "eddd4f03fbd3276e",
+      "record_id": "9a5738ca8ca24284",
       "agent_name": "expert",
       "title": "Expert API result",
       "source_url": "https://api.openalex.org/authors?search=Formal+verification+blockchain&per-page=5",
@@ -1006,7 +544,7 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.154,
+      "semantic_similarity": 0.153,
       "call_specific_phrases": [
         "formal verification"
       ],
@@ -1014,7 +552,455 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "f2d35f040e5796c8",
+      "record_id": "87bcfe690c838518",
+      "agent_name": "literature",
+      "title": "Blockchain Technology in IoT Devices and Privacy-Preserving Techniques",
+      "source_url": "https://openalex.org/W7220613457",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.429,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.429 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "8526009d403ebf0b",
+      "agent_name": "literature",
+      "title": "opp/ai: Optimistic Privacy-Preserving AI on Blockchain",
+      "source_url": "http://arxiv.org/abs/2402.15006",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "decentralized"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.384,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.384 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "62e84824e4fa3253",
+      "agent_name": "literature",
+      "title": "Time Efficient, Privacy Preserving and Byzantine Tolerant Distributed Optimization Framework for Peer-to-Peer Energy Markets",
+      "source_url": "https://doi.org/10.36227/techrxiv.176127245.59209597/v1",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "distributed"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.456,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.456 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "0f2cc02fbbf24886",
+      "agent_name": "literature",
+      "title": "A Formal Refutation of the Blockchain Trilemma",
+      "source_url": "http://arxiv.org/abs/2507.05809",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.472,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.472 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "1d8982c7111752be",
+      "agent_name": "literature",
+      "title": "Privacy-preserving Authentication Scheme for VANETs using Blockchain Technology",
+      "source_url": "https://doi.org/10.1016/j.procs.2023.03.008",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "decentralized"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.493,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.493 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "65fca88d269edd1c",
+      "agent_name": "literature",
+      "title": "Holistic Verification of Blockchain Consensus",
+      "source_url": "http://arxiv.org/abs/2206.04489",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "fc40811b8a8d6485",
+      "agent_name": "literature",
+      "title": "Enhancing SCF with Privacy-Preserving and Splitting-Enabled E-Bills on Blockchain",
+      "source_url": "http://arxiv.org/abs/2308.10020",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.596,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.596 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "82e4690ea3056713",
+      "agent_name": "literature",
+      "title": "An Overview of AI and Blockchain Integration for Privacy-Preserving",
+      "source_url": "http://arxiv.org/abs/2305.03928",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.475,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.475 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "d87f8243da4544b1",
+      "agent_name": "literature",
+      "title": "Privacy-Preserving Blockchain Technologies",
+      "source_url": "https://doi.org/10.3390/s23167172",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "decentralized"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.564,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.564 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "a2ab6cbd2f038d44",
+      "agent_name": "literature",
+      "title": "BHPEC: A Privacy-Preserving and Formally Verified Blockchain Framework for Scalable Healthcare Data Management",
+      "source_url": "https://doi.org/10.26437/6hjmpb71",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.529,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.529 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "ba0ec3e9090cdb97",
+      "agent_name": "literature",
+      "title": "Federated Learning-Enhanced Blockchain Framework for Privacy-Preserving Intrusion Detection in Industrial IoT",
+      "source_url": "http://arxiv.org/abs/2505.15376",
+      "passed": false,
+      "score": 0.222,
+      "matched_terms": [
+        "decentralized",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": null,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
+    },
+    {
+      "record_id": "40343ab88e598d5e",
+      "agent_name": "literature",
+      "title": "BPFISH: Blockchain and Privacy-preserving FL Inspired Smart Healthcare",
+      "source_url": "http://arxiv.org/abs/2207.11654",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "distributed"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.339,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.339 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "265ae5fc7d6ae542",
+      "agent_name": "literature",
+      "title": "Verifiable, Privacy-Preserving and Collaborative Multi-Objective Optimization with NSGA-II on Blockchain",
+      "source_url": "https://arxiv.org/abs/2611.11567",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.354,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.354 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "6020a8113b08bb71",
+      "agent_name": "literature",
+      "title": "Formal Verification of Blockchain Nonforking in DAG-Based BFT Consensus with Dynamic Stake",
+      "source_url": "http://arxiv.org/abs/2504.16853",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "0c9d732668c3f4a1",
+      "agent_name": "literature",
+      "title": "A Privacy-Preserving Blockchain-based E-voting System",
+      "source_url": "http://arxiv.org/abs/2307.08412",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.455,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.455 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "ac0f715af87b9c6e",
+      "agent_name": "literature",
+      "title": "ChainShield: Blockchain-Assisted Defense against Model Poisoning and Byzantine Attacks in Federated IoT Intrusion Detection Systems",
+      "source_url": "https://doi.org/10.2139/ssrn.7659398",
+      "passed": false,
+      "score": 0.333,
+      "matched_terms": [
+        "decentralized",
+        "distributed",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": null,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
+    },
+    {
+      "record_id": "658c3e2bddc4a7c5",
+      "agent_name": "literature",
+      "title": "Decentralized Finance Unmasked",
+      "source_url": "https://doi.org/10.5771/9783748943013",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "4bdc8e0c3de568ea",
+      "agent_name": "literature",
+      "title": "Essays on Market Dynamics and Stability in Decentralized Finance",
+      "source_url": "https://doi.org/10.70675/3728a197z3ccfz4726zbfc5z81c9a8a80a57",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "c8573842a16cb2cc",
+      "agent_name": "failure",
+      "title": "Rekt - <!-- -->Home",
+      "source_url": "https://rekt.news/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.284,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.284 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "b37ab494e1b5914a",
+      "agent_name": "failure",
+      "title": "DeFi Hacks & Exploits Database - DefiLlama",
+      "source_url": "https://defillama.com/hacks",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "stablecoins"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.218,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "no listed topic matched; semantic similarity 0.218 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "80144210ddf0c401",
+      "agent_name": "failure",
+      "title": "The Immunefi Blog",
+      "source_url": "https://immunefi.com/blog/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.257,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.257 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "44f587607d092722",
+      "agent_name": "failure",
+      "title": "Blog - Chainalysis",
+      "source_url": "https://www.chainalysis.com/blog/",
+      "passed": false,
+      "score": 0.444,
+      "matched_terms": [
+        "decentralized",
+        "exchanges",
+        "networks",
+        "stablecoins"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.317,
+      "call_specific_phrases": [
+        "decentralized finance"
+      ],
+      "domain_anchor_terms": [
+        "stablecoin",
+        "stablecoins"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.317 < 0.45)"
+    },
+    {
+      "record_id": "51bcb5a75e25a988",
+      "agent_name": "failure",
+      "title": "Blog | CertiK",
+      "source_url": "https://www.certik.com/resources/blog",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.295,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [
+        "stablecoin",
+        "usdc"
+      ],
+      "reason": "no listed topic matched; semantic similarity 0.295 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "e2e4cd0f4484a9b0",
+      "agent_name": "failure",
+      "title": "SlowMist Hacked - SlowMist Zone",
+      "source_url": "https://hacked.slowmist.io/",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "stablecoins"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.258,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "no listed topic matched; semantic similarity 0.258 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "daeb3688272030ef",
+      "agent_name": "failure",
+      "title": "The Trail of Bits Blog",
+      "source_url": "https://blog.trailofbits.com/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.236,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.236 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "80fdfa0587bdcbd0",
+      "agent_name": "failure",
+      "title": "Blog | ChainSecurity",
+      "source_url": "https://www.chainsecurity.com/blog",
+      "passed": false,
+      "score": 0.111,
+      "matched_terms": [
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.344,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "stablecoin"
+      ],
+      "reason": "insufficient substantive mission overlap"
+    },
+    {
+      "record_id": "01a117e7b9ddfeb6",
       "agent_name": "opensource",
       "title": "Ethereum Research",
       "source_url": "https://ethresear.ch/",
@@ -1026,7 +1012,7 @@
       "reason": "collector quality gate failed; artifact retained for review only"
     },
     {
-      "record_id": "131d3c1b1fed1608",
+      "record_id": "fe3a65f4792ffc5c",
       "agent_name": "opensource",
       "title": "smartcontractkit/chainlink",
       "source_url": "https://github.com/smartcontractkit/chainlink",
@@ -1046,7 +1032,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "65fb59f29da71744",
+      "record_id": "4af2a3447c115e72",
       "agent_name": "opensource",
       "title": "0xPolygon/kurtosis-cdk",
       "source_url": "https://github.com/0xPolygon/kurtosis-cdk",
@@ -1082,7 +1068,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "f8ed95cf04a4ef92",
+      "record_id": "0435794b1e28ce11",
       "agent_name": "opensource",
       "title": "starkware-libs/cairo",
       "source_url": "https://github.com/starkware-libs/cairo",
@@ -1098,7 +1084,7 @@
       "reason": "no listed topic matched; semantic similarity 0.209 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "3e8b131eacc4bf94",
+      "record_id": "722152432c9751df",
       "agent_name": "opensource",
       "title": "anza-xyz/agave",
       "source_url": "https://github.com/anza-xyz/agave",
@@ -1116,7 +1102,7 @@
       "reason": "no listed topic matched; semantic similarity 0.189 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "084d4a9afb62fd7c",
+      "record_id": "d7493524fc4aeb67",
       "agent_name": "opensource",
       "title": "filecoin-project/lotus",
       "source_url": "https://github.com/filecoin-project/lotus",
@@ -1134,7 +1120,7 @@
       "reason": "no listed topic matched; semantic similarity 0.231 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "edb59d17d2d208a8",
+      "record_id": "65e8b8acb6f7239a",
       "agent_name": "opensource",
       "title": "helium/helium-program-library",
       "source_url": "https://github.com/helium/helium-program-library",
@@ -1244,7 +1230,7 @@
       "reason": "no listed topic matched; semantic similarity 0.239 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "6013b4ad735a11e1",
+      "record_id": "4a10f9af85fb2920",
       "agent_name": "opensource",
       "title": "carla-simulator/carla",
       "source_url": "https://github.com/carla-simulator/carla",
@@ -1262,7 +1248,7 @@
       "reason": "no listed topic matched; semantic similarity 0.137 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "bb6650fb1016df48",
+      "record_id": "ed9dc5f2e97b51ae",
       "agent_name": "opensource",
       "title": "eclipse-sumo/sumo",
       "source_url": "https://github.com/eclipse-sumo/sumo",
@@ -1311,7 +1297,7 @@
       "reason": "no listed topic matched; semantic similarity 0.332 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "a0a43f3861371f91",
+      "record_id": "1c3bb4a9f295ecff",
       "agent_name": "practitioner",
       "title": "Fellowship of Ethereum Magicians",
       "source_url": "https://ethereum-magicians.org/",
@@ -1327,22 +1313,22 @@
       "reason": "no listed topic matched; semantic similarity 0.273 is below the 0.6 bar for a topic-listing programme"
     },
     {
-      "record_id": "749e89a20bc7bcf4",
+      "record_id": "7948156e7428d084",
       "agent_name": "practitioner",
       "title": "Ethereum Research",
       "source_url": "https://ethresear.ch/",
       "passed": false,
-      "score": 0.111,
-      "matched_terms": [
-        "decentralized"
-      ],
+      "score": 0.0,
+      "matched_terms": [],
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.389,
-      "call_specific_phrases": [],
+      "semantic_similarity": 0.345,
+      "call_specific_phrases": [
+        "transaction execution"
+      ],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.389 is below the 0.6 bar for a topic-listing programme"
+      "reason": "insufficient substantive mission overlap"
     },
     {
       "record_id": "797b9bd89ad90e1c",
@@ -1443,7 +1429,7 @@
       "reason": "insufficient substantive mission overlap"
     },
     {
-      "record_id": "a9a8ccb3a93cc82f",
+      "record_id": "3d82db25546d0494",
       "agent_name": "practitioner",
       "title": "Devcon Archive",
       "source_url": "https://archive.devcon.org/",
@@ -1483,6 +1469,215 @@
       ],
       "domain_anchor_terms": [],
       "reason": "insufficient substantive mission overlap"
+    },
+    {
+      "record_id": "cf1e27c916f806c9",
+      "agent_name": "data_availability",
+      "title": "RWA.xyz",
+      "source_url": "https://app.rwa.xyz/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "5c3548a6c4c97878",
+      "agent_name": "data_availability",
+      "title": "DeFiLlama",
+      "source_url": "https://defillama.com/",
+      "passed": false,
+      "score": 0.667,
+      "matched_terms": [
+        "decentralized",
+        "exchanges",
+        "networks",
+        "payments",
+        "stablecoins",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.426,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "stablecoin",
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.426 < 0.45)"
+    },
+    {
+      "record_id": "fdac4e38f0556eaa",
+      "agent_name": "data_availability",
+      "title": "Dune Analytics",
+      "source_url": "https://dune.com/home",
+      "passed": false,
+      "score": 0.444,
+      "matched_terms": [
+        "decentralized",
+        "exchanges",
+        "payments",
+        "stablecoins"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.397,
+      "call_specific_phrases": [
+        "decentralized exchanges"
+      ],
+      "domain_anchor_terms": [
+        "stablecoin",
+        "stablecoins"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.397 < 0.45)"
+    },
+    {
+      "record_id": "728a3a23724ea6d3",
+      "agent_name": "data_availability",
+      "title": "Chainlink Proof of Reserve",
+      "source_url": "https://chain.link/proof-of-reserve",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "c74e42a3ad2f2ac5",
+      "agent_name": "data_availability",
+      "title": "Veins",
+      "source_url": "https://veins.car2x.org/",
+      "passed": false,
+      "score": 0.333,
+      "matched_terms": [
+        "distributed",
+        "networks",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": null,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
+    },
+    {
+      "record_id": "e4298f7d21bcdac1",
+      "agent_name": "data_availability",
+      "title": "DID Method Registry",
+      "source_url": "https://www.w3.org/TR/did-extensions/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "1a83ba839ce5b4f2",
+      "agent_name": "data_availability",
+      "title": "Veramo Examples",
+      "source_url": "https://api.github.com/repos/decentralized-identity/veramo",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "reason": "collector quality gate failed; artifact retained for review only"
+    },
+    {
+      "record_id": "2de41407de4f18e1",
+      "agent_name": "data_availability",
+      "title": "DePINscan",
+      "source_url": "https://depinscan.io/",
+      "passed": false,
+      "score": 0.444,
+      "matched_terms": [
+        "decentralized",
+        "distributed",
+        "networks",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.224,
+      "call_specific_phrases": [
+        "regulatory compliance"
+      ],
+      "domain_anchor_terms": [],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.224 < 0.45)"
+    },
+    {
+      "record_id": "ba3e076c9714a202",
+      "agent_name": "data_availability",
+      "title": "Filecoin Network Data",
+      "source_url": "https://filfox.info/en",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.184,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.184 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "c56cf5e01ff9723d",
+      "agent_name": "data_availability",
+      "title": "Flashbots Data",
+      "source_url": "https://www.flashbots.net/",
+      "passed": false,
+      "score": 0.0,
+      "matched_terms": [],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.206,
+      "call_specific_phrases": [],
+      "domain_anchor_terms": [],
+      "reason": "no listed topic matched; semantic similarity 0.206 is below the 0.6 bar for a topic-listing programme"
+    },
+    {
+      "record_id": "316ad713e17c3523",
+      "agent_name": "data_availability",
+      "title": "DeFiLlama Stablecoins",
+      "source_url": "https://defillama.com/stablecoins",
+      "passed": false,
+      "score": 0.667,
+      "matched_terms": [
+        "decentralized",
+        "exchanges",
+        "networks",
+        "payments",
+        "stablecoins",
+        "systems"
+      ],
+      "matched_phrases": [],
+      "matched_title_anchors": [],
+      "relevance_tier": null,
+      "semantic_similarity": 0.304,
+      "call_specific_phrases": [
+        "smart contracts"
+      ],
+      "domain_anchor_terms": [
+        "depeg",
+        "pyusd",
+        "stablecoin",
+        "stablecoins",
+        "usdc"
+      ],
+      "reason": "call phrase only; semantically unrelated to the call (cosine 0.304 < 0.45)"
     },
     {
       "record_id": "dfb1c44ae7566f63",
@@ -1634,7 +1829,7 @@
       "reason": "call phrase only; semantically unrelated to the call (cosine 0.445 < 0.45)"
     },
     {
-      "record_id": "e9b12969e09365d9",
+      "record_id": "5944d66318a19406",
       "agent_name": "regulation",
       "title": "Gold Standard | GS",
       "source_url": "https://www.goldstandard.org/",
@@ -1644,10 +1839,10 @@
       "matched_phrases": [],
       "matched_title_anchors": [],
       "relevance_tier": null,
-      "semantic_similarity": 0.331,
+      "semantic_similarity": 0.263,
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.331 is below the 0.6 bar for a topic-listing programme"
+      "reason": "no listed topic matched; semantic similarity 0.263 is below the 0.6 bar for a topic-listing programme"
     },
     {
       "record_id": "e89e1bbcb97c102f",
@@ -1666,196 +1861,6 @@
       "call_specific_phrases": [],
       "domain_anchor_terms": [],
       "reason": "no listed topic matched; semantic similarity 0.341 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "ef68b2a5ec1ebd62",
-      "agent_name": "data_availability",
-      "title": "RWA.xyz",
-      "source_url": "https://app.rwa.xyz/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "7c856f96fce3dc63",
-      "agent_name": "data_availability",
-      "title": "DeFiLlama",
-      "source_url": "https://defillama.com/",
-      "passed": false,
-      "score": 0.667,
-      "matched_terms": [
-        "decentralized",
-        "exchanges",
-        "networks",
-        "payments",
-        "stablecoins",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.426,
-      "call_specific_phrases": [
-        "smart contracts"
-      ],
-      "domain_anchor_terms": [
-        "stablecoin",
-        "stablecoins",
-        "usdc"
-      ],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.426 < 0.45)"
-    },
-    {
-      "record_id": "e6113a879bf5a813",
-      "agent_name": "data_availability",
-      "title": "Dune Analytics",
-      "source_url": "https://dune.com/home",
-      "passed": false,
-      "score": 0.444,
-      "matched_terms": [
-        "decentralized",
-        "exchanges",
-        "payments",
-        "stablecoins"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.41,
-      "call_specific_phrases": [
-        "decentralized exchanges"
-      ],
-      "domain_anchor_terms": [
-        "stablecoin",
-        "stablecoins"
-      ],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.410 < 0.45)"
-    },
-    {
-      "record_id": "728a3a23724ea6d3",
-      "agent_name": "data_availability",
-      "title": "Chainlink Proof of Reserve",
-      "source_url": "https://chain.link/proof-of-reserve",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "c74e42a3ad2f2ac5",
-      "agent_name": "data_availability",
-      "title": "Veins",
-      "source_url": "https://veins.car2x.org/",
-      "passed": false,
-      "score": 0.333,
-      "matched_terms": [
-        "distributed",
-        "networks",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": null,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "only generic vocabulary overlap; no call-specific phrase or domain anchor term"
-    },
-    {
-      "record_id": "e4298f7d21bcdac1",
-      "agent_name": "data_availability",
-      "title": "DID Method Registry",
-      "source_url": "https://www.w3.org/TR/did-extensions/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "1a83ba839ce5b4f2",
-      "agent_name": "data_availability",
-      "title": "Veramo Examples",
-      "source_url": "https://api.github.com/repos/decentralized-identity/veramo",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
-    },
-    {
-      "record_id": "e988fa04aaa93d63",
-      "agent_name": "data_availability",
-      "title": "DePINscan",
-      "source_url": "https://depinscan.io/",
-      "passed": false,
-      "score": 0.444,
-      "matched_terms": [
-        "decentralized",
-        "distributed",
-        "networks",
-        "systems"
-      ],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.224,
-      "call_specific_phrases": [
-        "regulatory compliance"
-      ],
-      "domain_anchor_terms": [],
-      "reason": "call phrase only; semantically unrelated to the call (cosine 0.224 < 0.45)"
-    },
-    {
-      "record_id": "36da435b2d78d4ab",
-      "agent_name": "data_availability",
-      "title": "Filecoin Network Data",
-      "source_url": "https://filfox.info/en",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.177,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.177 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "c56cf5e01ff9723d",
-      "agent_name": "data_availability",
-      "title": "Flashbots Data",
-      "source_url": "https://www.flashbots.net/",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "relevance_tier": null,
-      "semantic_similarity": 0.206,
-      "call_specific_phrases": [],
-      "domain_anchor_terms": [],
-      "reason": "no listed topic matched; semantic similarity 0.206 is below the 0.6 bar for a topic-listing programme"
-    },
-    {
-      "record_id": "8a0ea17e81fbfa52",
-      "agent_name": "data_availability",
-      "title": "DeFiLlama Stablecoins",
-      "source_url": "https://defillama.com/stablecoins",
-      "passed": false,
-      "score": 0.0,
-      "matched_terms": [],
-      "matched_phrases": [],
-      "matched_title_anchors": [],
-      "reason": "collector quality gate failed; artifact retained for review only"
     }
   ]
 }

@@ -151,14 +151,14 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-21T09:07:17.688034+00:00
+        Retrieved At: 2026-12-22T09:04:13.998768+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-21T09:07:17.688034+00:00
+        - Retrieved At: 2026-12-22T09:04:13.998768+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -172,7 +172,7 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261221
+        - Run Id: cycle-20261222
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding

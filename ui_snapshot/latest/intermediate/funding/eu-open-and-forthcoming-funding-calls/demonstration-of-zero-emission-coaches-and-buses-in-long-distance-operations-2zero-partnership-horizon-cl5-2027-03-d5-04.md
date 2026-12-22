@@ -67,14 +67,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48233?topic=HORIZON-CL5-2027-03-D5-04
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-21T09:10:56.684232+00:00
+        Retrieved At: 2026-12-22T09:07:00.438654+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04
-        - Retrieved At: 2026-12-21T09:10:56.684232+00:00
+        - Retrieved At: 2026-12-22T09:07:00.438654+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -99,7 +99,7 @@ Description: Expected Outcome: Project results are expected to contribute to all
         - Funding Call Id: HORIZON-CL5-2027-03-D5-04
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261221
+        - Run Id: cycle-20261222
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

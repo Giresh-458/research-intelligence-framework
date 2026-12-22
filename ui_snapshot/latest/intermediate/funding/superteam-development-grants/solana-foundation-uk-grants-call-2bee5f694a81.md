@@ -49,7 +49,6 @@ Open
 |
 UK
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-uk-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-uk-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-uk-grants/references)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -62,7 +61,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -147,14 +146,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-uk-grants
         Application URL: https://docs.google.com/document/d/1FwSjGPfGsc6GNy7Yti8XNCr9iZrlgjrAnK9dredoM7Q/edit?tab=t.0
         Source Type: Web Traversal
-        Retrieved At: 2026-12-21T09:06:13.186370+00:00
+        Retrieved At: 2026-12-22T09:03:20.007228+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-uk-grants
-        - Retrieved At: 2026-12-21T09:06:13.186370+00:00
+        - Retrieved At: 2026-12-22T09:03:20.007228+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -168,7 +167,7 @@ About
         - Funding Call Id: CALL-2BEE5F694A81
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261221
+        - Run Id: cycle-20261222
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants
@@ -196,7 +195,6 @@ Open
 |
 UK
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-uk-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-uk-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-uk-grants/references)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -209,7 +207,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT

@@ -30,7 +30,12 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        [](https://ripple.com/)
+        Opens in a new window Opens an external website Opens an external website in a new window
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
+Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
+Storage Preferences 
+<!----><!---->
+[](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers
@@ -195,14 +200,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-21T09:06:59.856024+00:00
+        Retrieved At: 2026-12-22T09:03:57.875576+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-21T09:06:59.856024+00:00
+        - Retrieved At: 2026-12-22T09:03:57.875576+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -216,7 +221,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Funding Call Id: CALL-EE96706A932F
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261221
+        - Run Id: cycle-20261222
 
         ## Agent-Specific Body
         - Funding Body: Ripple UBRI
@@ -225,7 +230,12 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        [](https://ripple.com/)
+        Opens in a new window Opens an external website Opens an external website in a new window
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
+Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
+Storage Preferences 
+<!----><!---->
+[](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers
