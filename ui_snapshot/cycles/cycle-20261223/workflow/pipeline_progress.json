@@ -1,0 +1,168 @@
+{
+  "run_id": "cycle-20261223",
+  "status": "failed",
+  "started_at": "2026-12-23T08:52:31.066116+00:00",
+  "updated_at": "2026-12-23T09:04:52.548466+00:00",
+  "ended_at": "2026-12-23T09:04:52.548456+00:00",
+  "stopped_at": null,
+  "detail": "no valid open call (151 rejected)",
+  "stages": [
+    {
+      "id": "funding",
+      "label": "Funding",
+      "status": "failed",
+      "started_at": "2026-12-23T08:52:31.068003+00:00",
+      "ended_at": "2026-12-23T09:04:52.547838+00:00",
+      "detail": "no valid open call (151 rejected)"
+    },
+    {
+      "id": "call_gate",
+      "label": "Call gate",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    },
+    {
+      "id": "collection",
+      "label": "Collector agents",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    },
+    {
+      "id": "relevance_gate",
+      "label": "Relevance gate",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    },
+    {
+      "id": "synthesis",
+      "label": "Synthesis",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    },
+    {
+      "id": "ideas",
+      "label": "Ideas",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    },
+    {
+      "id": "proposals",
+      "label": "Proposals",
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "detail": ""
+    }
+  ],
+  "agents": [
+    {
+      "name": "literature",
+      "label": "Literature",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "lab",
+      "label": "Labs",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "company",
+      "label": "Company",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "regulation",
+      "label": "Regulation",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "opensource",
+      "label": "Open source",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "practitioner",
+      "label": "Practitioner",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "investment",
+      "label": "Investment",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "failure",
+      "label": "Failure",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "data_availability",
+      "label": "Data availability",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "hackathon",
+      "label": "Hackathon",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    },
+    {
+      "name": "expert",
+      "label": "Expert",
+      "status": "pending",
+      "sources_done": 0,
+      "sources_total": 0,
+      "kept": 0,
+      "reason": ""
+    }
+  ]
+}

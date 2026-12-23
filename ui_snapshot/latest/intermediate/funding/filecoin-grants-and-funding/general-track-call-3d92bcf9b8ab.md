@@ -34,7 +34,7 @@
 Heads up: the last day for submissions to be reviewed this year is December 15. Any proposals, milestones, or invoices received after that will be reviewed in January. Happy holidays, Filecoin community! 
 [ filpgf.io ](https://www.filpgf.io/) /  ProPGF 
 Powered by ![Karma](https://www.filpgf.io/karma-wordmark-light.svg) ![Karma](https://www.filpgf.io/karma-wordmark-dark.svg)
-[ Dashboard ](https://app.filpgf.io/dashboard) Funding 
+[ Control Center ](https://app.filpgf.io/dashboard) Funding 
 Funding Programs 
 [ Kernel ](https://www.filpgf.io/kernel/)[ R&D ](https://www.filpgf.io/rnd/)[ Revenue Development ](https://www.filpgf.io/revenue-development/)
 [ Projects Explorer ](https://app.filpgf.io/browse-projects)[ Commitments & Disbursements ](https://app.filpgf.io/financials)[ RetroPGF - Paused ](https://www.fil-retropgf.io/)
@@ -47,7 +47,7 @@ Connect
 [ Blog ](https://www.filpgf.io/blog/) [ Ask Karma ](https://app.filpgf.io/ask-karma)
 [Sign in](https://app.filpgf.io/?login=true)
 [ ](https://app.filpgf.io/ask-karma)
-[ Dashboard ](https://app.filpgf.io/dashboard)
+[ Control Center ](https://app.filpgf.io/dashboard)
 Funding 
 Funding Programs  [ Kernel ](https://www.filpgf.io/kernel/)[ R&D ](https://www.filpgf.io/rnd/)[ Revenue Development ](https://www.filpgf.io/revenue-development/)
 [ Projects Explorer ](https://app.filpgf.io/browse-projects)[ Commitments & Disbursements ](https://app.filpgf.io/financials)[ RetroPGF - Paused ](https://www.fil-retropgf.io/)
@@ -151,14 +151,14 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         Source: https://www.filpgf.io/propgf/
         Application URL: https://app.filpgf.io/programs/1479/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-22T09:04:13.998768+00:00
+        Retrieved At: 2026-12-23T08:56:12.358922+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.filpgf.io/propgf/
-        - Retrieved At: 2026-12-22T09:04:13.998768+00:00
+        - Retrieved At: 2026-12-23T08:56:12.358922+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -172,7 +172,7 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
         - Funding Call Id: CALL-3D92BCF9B8AB
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261222
+        - Run Id: cycle-20261223
 
         ## Agent-Specific Body
         - Funding Body: Filecoin Grants and Funding
@@ -185,7 +185,7 @@ Answers here are general. [Sign in for personalized answers](https://app.filpgf.
 Heads up: the last day for submissions to be reviewed this year is December 15. Any proposals, milestones, or invoices received after that will be reviewed in January. Happy holidays, Filecoin community! 
 [ filpgf.io ](https://www.filpgf.io/) /  ProPGF 
 Powered by ![Karma](https://www.filpgf.io/karma-wordmark-light.svg) ![Karma](https://www.filpgf.io/karma-wordmark-dark.svg)
-[ Dashboard ](https://app.filpgf.io/dashboard) Funding 
+[ Control Center ](https://app.filpgf.io/dashboard) Funding 
 Funding Programs 
 [ Kernel ](https://www.filpgf.io/kernel/)[ R&D ](https://www.filpgf.io/rnd/)[ Revenue Development ](https://www.filpgf.io/revenue-development/)
 [ Projects Explorer ](https://app.filpgf.io/browse-projects)[ Commitments & Disbursements ](https://app.filpgf.io/financials)[ RetroPGF - Paused ](https://www.fil-retropgf.io/)
@@ -198,7 +198,7 @@ Connect
 [ Blog ](https://www.filpgf.io/blog/) [ Ask Karma ](https://app.filpgf.io/ask-karma)
 [Sign in](https://app.filpgf.io/?login=true)
 [ ](https://app.filpgf.io/ask-karma)
-[ Dashboard ](https://app.filpgf.io/dashboard)
+[ Control Center ](https://app.filpgf.io/dashboard)
 Funding 
 Funding Programs  [ Kernel ](https://www.filpgf.io/kernel/)[ R&D ](https://www.filpgf.io/rnd/)[ Revenue Development ](https://www.filpgf.io/revenue-development/)
 [ Projects Explorer ](https://app.filpgf.io/browse-projects)[ Commitments & Disbursements ](https://app.filpgf.io/financials)[ RetroPGF - Paused ](https://www.fil-retropgf.io/)

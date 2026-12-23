@@ -69,14 +69,14 @@ Description: Expected Outcome: Projects should contribute to all of the followin
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-HERITAGE-03
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-HERITAGE-03
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-22T09:06:45.712751+00:00
+        Retrieved At: 2026-12-23T08:58:52.152311+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-HERITAGE-03
-        - Retrieved At: 2026-12-22T09:06:45.712751+00:00
+        - Retrieved At: 2026-12-23T08:58:52.152311+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Projects should contribute to all of the followin
         - Funding Call Id: HORIZON-CL2-2027-01-HERITAGE-03
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261222
+        - Run Id: cycle-20261223
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
