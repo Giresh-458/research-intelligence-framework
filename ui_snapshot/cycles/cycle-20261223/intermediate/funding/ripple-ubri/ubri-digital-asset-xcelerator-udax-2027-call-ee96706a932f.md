@@ -30,12 +30,7 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        Opens in a new window Opens an external website Opens an external website in a new window
-This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
-Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
-Storage Preferences 
-<!----><!---->
-[](https://ripple.com/)
+        [](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers
@@ -200,14 +195,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-23T08:56:05.037818+00:00
+        Retrieved At: 2026-12-24T09:01:11.047786+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-23T08:56:05.037818+00:00
+        - Retrieved At: 2026-12-24T09:01:11.047786+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -230,12 +225,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        Opens in a new window Opens an external website Opens an external website in a new window
-This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
-Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
-Storage Preferences 
-<!----><!---->
-[](https://ripple.com/)
+        [](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers

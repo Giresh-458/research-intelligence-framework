@@ -203,14 +203,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-india-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-23T08:55:29.506305+00:00
+        Retrieved At: 2026-12-24T09:00:31.077244+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-india-grants
-        - Retrieved At: 2026-12-23T08:55:29.506305+00:00
+        - Retrieved At: 2026-12-24T09:00:31.077244+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

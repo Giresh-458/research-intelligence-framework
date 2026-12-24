@@ -110,14 +110,14 @@ Official status page (https://raw.githubusercontent.com/flashbots/mev-research/m
         Source: https://raw.githubusercontent.com/flashbots/mev-research/main/grants.md
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-23T08:56:14.430775+00:00
+        Retrieved At: 2026-12-24T09:01:21.633142+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://raw.githubusercontent.com/flashbots/mev-research/main/grants.md
-        - Retrieved At: 2026-12-23T08:56:14.430775+00:00
+        - Retrieved At: 2026-12-24T09:01:21.633142+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
