@@ -30,7 +30,7 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        [![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)](https://stellar.org)
+        [ ![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)![Stellar Logo](https://research.stellar.org/img/stellar-logo-dark.svg) ](https://stellar.org)
   * [Research at the SDF](https://research.stellar.org/)
   * [News](https://research.stellar.org/news)
   * [Academic Research Grants](https://research.stellar.org/research-grants)
@@ -133,14 +133,14 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         Source: https://research.stellar.org/research-grants
         Application URL: https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T08:58:03.827036+00:00
+        Retrieved At: 2026-12-25T09:06:18.714282+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://research.stellar.org/research-grants
-        - Retrieved At: 2026-12-24T08:58:03.827036+00:00
+        - Retrieved At: 2026-12-25T09:06:18.714282+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -164,7 +164,7 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        [![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)](https://stellar.org)
+        [ ![Stellar Logo](https://research.stellar.org/img/stellar-logo.svg)![Stellar Logo](https://research.stellar.org/img/stellar-logo-dark.svg) ](https://stellar.org)
   * [Research at the SDF](https://research.stellar.org/)
   * [News](https://research.stellar.org/news)
   * [Academic Research Grants](https://research.stellar.org/research-grants)

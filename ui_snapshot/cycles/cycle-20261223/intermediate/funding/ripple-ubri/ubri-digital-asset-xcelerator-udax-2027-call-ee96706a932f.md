@@ -195,14 +195,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:01:11.047786+00:00
+        Retrieved At: 2026-12-25T09:09:00.850181+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-24T09:01:11.047786+00:00
+        - Retrieved At: 2026-12-25T09:09:00.850181+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

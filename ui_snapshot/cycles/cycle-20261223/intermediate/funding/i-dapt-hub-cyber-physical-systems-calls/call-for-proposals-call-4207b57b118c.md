@@ -105,8 +105,8 @@ Remind Later  Got it
 [ ![I-DAPT Logo](https://www.idapthub.org/frontend/img/logo-for-website.gif) I-DAPT-HUB FOUNDATION ](https://www.idapthub.org/applications/index.html)
 office.idapt@iitbhu.ac.in
 www.idapthub.org
-VISITORS: **397918**
-Thu Dec 24 2026 09:16:35 GMT+0000 (Coordinated Universal Time)
+VISITORS: **399338**
+Fri Dec 25 2026 09:24:20 GMT+0000 (Coordinated Universal Time)
 #### Technology Areas
 [» Technology Development](https://www.idapthub.org/footer/technology_development) [» HR Skill Development](https://www.idapthub.org/footer/hr_skill) [» Start-up](https://www.idapthub.org/footer/start_up) [» Collaboration](https://www.idapthub.org/footer/collaboration) [» Data Center](https://www.idapthub.org/data) [» Awards](https://www.idapthub.org/awards)
 #### Sectors & Initiatives
@@ -145,14 +145,14 @@ Official status page (https://www.idapthub.org/applications/call_for_proposals):
         Source: https://www.idapthub.org/applications/call_for_proposals
         Application URL: https://www.idapthub.org/frontend/docs/project_proposal_document_new.docx
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:16:38.012132+00:00
+        Retrieved At: 2026-12-25T09:24:26.608833+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.idapthub.org/applications/call_for_proposals
-        - Retrieved At: 2026-12-24T09:16:38.012132+00:00
+        - Retrieved At: 2026-12-25T09:24:26.608833+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -250,8 +250,8 @@ Remind Later  Got it
 [ ![I-DAPT Logo](https://www.idapthub.org/frontend/img/logo-for-website.gif) I-DAPT-HUB FOUNDATION ](https://www.idapthub.org/applications/index.html)
 office.idapt@iitbhu.ac.in
 www.idapthub.org
-VISITORS: **397918**
-Thu Dec 24 2026 09:16:35 GMT+0000 (Coordinated Universal Time)
+VISITORS: **399338**
+Fri Dec 25 2026 09:24:20 GMT+0000 (Coordinated Universal Time)
 #### Technology Areas
 [» Technology Development](https://www.idapthub.org/footer/technology_development) [» HR Skill Development](https://www.idapthub.org/footer/hr_skill) [» Start-up](https://www.idapthub.org/footer/start_up) [» Collaboration](https://www.idapthub.org/footer/collaboration) [» Data Center](https://www.idapthub.org/data) [» Awards](https://www.idapthub.org/awards)
 #### Sectors & Initiatives

@@ -99,20 +99,20 @@ Activities
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #infrastructure #intelligent #distributed
+        #infrastructure #distributed #intelligent
 
         ## Source Details
         Source: https://www.nearprotocolrewards.com/
         Application URL: https://airtable.com/appFoIqAoY0ikoVIb/shr4u30KcGeNJwhKu
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:01:08.352032+00:00
+        Retrieved At: 2026-12-25T09:08:58.273930+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.nearprotocolrewards.com/
-        - Retrieved At: 2026-12-24T09:01:08.352032+00:00
+        - Retrieved At: 2026-12-25T09:08:58.273930+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -186,4 +186,4 @@ Activities
 3,4K+
 
         ## Tags
-        #Funding #general #infrastructure #intelligent #distributed
+        #Funding #general #infrastructure #distributed #intelligent

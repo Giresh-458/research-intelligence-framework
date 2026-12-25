@@ -246,14 +246,14 @@ About
         Source: https://superteam.fun/earn/grants/startup-accelerator-grant
         Application URL: https://83chy35k9ea.typeform.com/to/Mgl4epqX
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:00:33.652098+00:00
+        Retrieved At: 2026-12-25T09:08:32.627524+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/startup-accelerator-grant
-        - Retrieved At: 2026-12-24T09:00:33.652098+00:00
+        - Retrieved At: 2026-12-25T09:08:32.627524+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

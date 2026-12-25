@@ -159,14 +159,14 @@ About
         Source: https://superteam.fun/earn/grants/australia-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:00:33.166962+00:00
+        Retrieved At: 2026-12-25T09:08:32.221201+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/australia-grants
-        - Retrieved At: 2026-12-24T09:00:33.166962+00:00
+        - Retrieved At: 2026-12-25T09:08:32.221201+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

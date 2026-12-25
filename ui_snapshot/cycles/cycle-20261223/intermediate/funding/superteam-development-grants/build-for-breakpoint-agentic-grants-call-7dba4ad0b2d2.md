@@ -49,7 +49,6 @@ Open
 |
 UK
 [Prizes](https://superteam.fun/earn/grants/build-for-breakpoint/)[Details](https://superteam.fun/earn/grants/build-for-breakpoint/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 200 USDG
 Cheque Size
 24h
@@ -62,7 +61,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -138,14 +137,14 @@ About
         Source: https://superteam.fun/earn/grants/build-for-breakpoint
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-24T09:00:30.718338+00:00
+        Retrieved At: 2026-12-25T09:08:30.181873+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/build-for-breakpoint
-        - Retrieved At: 2026-12-24T09:00:30.718338+00:00
+        - Retrieved At: 2026-12-25T09:08:30.181873+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -186,7 +185,6 @@ Open
 |
 UK
 [Prizes](https://superteam.fun/earn/grants/build-for-breakpoint/)[Details](https://superteam.fun/earn/grants/build-for-breakpoint/)
-![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 200 USDG
 Cheque Size
 24h
@@ -199,7 +197,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
