@@ -5,15 +5,15 @@
   "ends_at": "2026-12-30T08:52:30.990149+00:00",
   "cycle_days": 7,
   "created_at": "2026-12-23T08:52:30.990267+00:00",
-  "updated_at": "2026-12-25T09:25:49.559821+00:00",
-  "day": 3,
+  "updated_at": "2026-12-26T09:05:37.985770+00:00",
+  "day": 4,
   "stages": {
     "funding": {
       "status": "failed",
       "started_at": "2026-12-23T08:52:31.069035+00:00",
-      "ended_at": "2026-12-25T09:25:49.559801+00:00",
-      "detail": "no valid open call (46 rejected)",
-      "attempts": 36
+      "ended_at": "2026-12-26T09:05:37.985755+00:00",
+      "detail": "no valid open call (47 rejected)",
+      "attempts": 48
     }
   },
   "agents": {},

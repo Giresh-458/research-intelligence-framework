@@ -49,6 +49,7 @@ Open
 |
 AE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Month
@@ -61,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/united-arab-emirates)
+This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/uae)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -160,14 +161,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:31.689151+00:00
+        Retrieved At: 2026-12-26T08:47:28.064938+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-UAE-grants
-        - Retrieved At: 2026-12-25T09:08:31.689151+00:00
+        - Retrieved At: 2026-12-26T08:47:28.064938+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -209,6 +210,7 @@ Open
 |
 AE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/)[References](https://superteam.fun/earn/grants/solana-foundation-UAE-grants/references)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Month
@@ -221,7 +223,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/united-arab-emirates)
+This grant is only open for people in [United Arab Emirates](https://superteam.fun/earn/regions/uae)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT

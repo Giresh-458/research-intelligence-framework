@@ -162,14 +162,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-malaysia-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:31.896912+00:00
+        Retrieved At: 2026-12-26T08:47:28.356605+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-malaysia-grants
-        - Retrieved At: 2026-12-25T09:08:31.896912+00:00
+        - Retrieved At: 2026-12-26T08:47:28.356605+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

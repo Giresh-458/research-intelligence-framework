@@ -32,8 +32,12 @@
         ## Problem Preview
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
 [Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam Germany](https://res.cloudinary.com/dgvnuwspr/image/upload/v1680563012/earn-sponsors/recDH2T4vsTezh3Je.png)](https://superteam.fun/earn/s/superteam-germany)
 # Solana Foundation Germany Grants
@@ -45,6 +49,7 @@ Open
 |
 DE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -169,14 +174,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-germany-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:31.479420+00:00
+        Retrieved At: 2026-12-26T08:47:27.763758+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-germany-grants
-        - Retrieved At: 2026-12-25T09:08:31.479420+00:00
+        - Retrieved At: 2026-12-26T08:47:27.763758+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -201,8 +206,12 @@ About
         ## Raw Content
         [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
 [Bounties](https://superteam.fun/earn/all?tab=bounties)[Projects](https://superteam.fun/earn/all?tab=projects)[Grants](https://superteam.fun/earn/grants)[PRO](https://superteam.fun/earn/pro)[![](https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg)Long Tail](https://superteam.fun/earn/hackathon/long-tail)
+Become a SponsorLogin
+Sign Up
 [![Superteam Earn](https://superteam.fun/assets/logo.svg)](https://superteam.fun/earn)
+Login
 [](https://superteam.fun/earn)[](https://superteam.fun/earn/feed/)
+$0
 [](https://superteam.fun/earn/t/undefined)
 [![Superteam Germany](https://res.cloudinary.com/dgvnuwspr/image/upload/v1680563012/earn-sponsors/recDH2T4vsTezh3Je.png)](https://superteam.fun/earn/s/superteam-germany)
 # Solana Foundation Germany Grants
@@ -214,6 +223,7 @@ Open
 |
 DE
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-germany-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week

@@ -49,6 +49,7 @@ Open
 |
 Global
 [Prizes](https://superteam.fun/earn/grants/agentic-engineering/)[Details](https://superteam.fun/earn/grants/agentic-engineering/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 200 USDG
 Cheque Size
 1 Week
@@ -129,14 +130,14 @@ About
         Source: https://superteam.fun/earn/grants/agentic-engineering
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:30.248715+00:00
+        Retrieved At: 2026-12-26T08:47:26.049915+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/agentic-engineering
-        - Retrieved At: 2026-12-25T09:08:30.248715+00:00
+        - Retrieved At: 2026-12-26T08:47:26.049915+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -177,6 +178,7 @@ Open
 |
 Global
 [Prizes](https://superteam.fun/earn/grants/agentic-engineering/)[Details](https://superteam.fun/earn/grants/agentic-engineering/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 200 USDG
 Cheque Size
 1 Week

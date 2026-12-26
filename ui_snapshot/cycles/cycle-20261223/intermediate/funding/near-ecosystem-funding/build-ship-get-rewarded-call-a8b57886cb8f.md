@@ -105,14 +105,14 @@ Activities
         Source: https://www.nearprotocolrewards.com/
         Application URL: https://airtable.com/appFoIqAoY0ikoVIb/shr4u30KcGeNJwhKu
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:58.273930+00:00
+        Retrieved At: 2026-12-26T08:48:06.478228+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.nearprotocolrewards.com/
-        - Retrieved At: 2026-12-25T09:08:58.273930+00:00
+        - Retrieved At: 2026-12-26T08:48:06.478228+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

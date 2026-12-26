@@ -164,14 +164,14 @@ SEEDinfo@nih.gov</div></div><div class="margin-top-6"><h2>Link to additional inf
         Source: https://www.sbir.gov/topics/12563
         Application URL: https://simpler.grants.gov/opportunity/d1ba49e5-3684-4420-849a-ab2330ec493e
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:11:03.572705+00:00
+        Retrieved At: 2026-12-26T08:50:26.332758+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/12563
-        - Retrieved At: 2026-12-25T09:11:03.572705+00:00
+        - Retrieved At: 2026-12-26T08:50:26.332758+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

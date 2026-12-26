@@ -167,14 +167,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:08:32.009383+00:00
+        Retrieved At: 2026-12-26T08:47:28.512559+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-balkan-grants
-        - Retrieved At: 2026-12-25T09:08:32.009383+00:00
+        - Retrieved At: 2026-12-26T08:47:28.512559+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

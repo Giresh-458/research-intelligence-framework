@@ -162,14 +162,14 @@ Resources
         Source: https://solana.org/grants-funding
         Application URL: https://solana.org/grants-funding#how_to_apply
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:06:21.344007+00:00
+        Retrieved At: 2026-12-26T08:44:52.795424+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://solana.org/grants-funding
-        - Retrieved At: 2026-12-25T09:06:21.344007+00:00
+        - Retrieved At: 2026-12-26T08:44:52.795424+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

@@ -204,14 +204,14 @@ A pomegranate pushed off a sorting line in Peru because of a scratch on its skin
         Source: https://neb.eitcommunity.eu/catalyse-neb-2027/
         Application URL: https://neb.awardsplatform.com/
         Source Type: Web Traversal
-        Retrieved At: 2026-12-25T09:09:35.404690+00:00
+        Retrieved At: 2026-12-26T08:48:45.335055+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://neb.eitcommunity.eu/catalyse-neb-2027/
-        - Retrieved At: 2026-12-25T09:09:35.404690+00:00
+        - Retrieved At: 2026-12-26T08:48:45.335055+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
