@@ -40,6 +40,7 @@
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
+ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)
@@ -195,14 +196,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2026-12-27T08:58:22.594655+00:00
+        Retrieved At: 2026-12-28T09:58:36.617828+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2026-12-27T08:58:22.594655+00:00
+        - Retrieved At: 2026-12-28T09:58:36.617828+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -235,6 +236,7 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
+ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)

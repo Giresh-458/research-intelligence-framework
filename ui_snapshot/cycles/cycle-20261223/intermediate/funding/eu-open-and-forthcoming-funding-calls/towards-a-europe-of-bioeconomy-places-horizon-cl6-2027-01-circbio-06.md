@@ -69,14 +69,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-06
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-23T08:58:48.260856+00:00
+        Retrieved At: 2026-12-28T10:01:48.739746+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-06
-        - Retrieved At: 2026-12-23T08:58:48.260856+00:00
+        - Retrieved At: 2026-12-28T10:01:48.739746+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

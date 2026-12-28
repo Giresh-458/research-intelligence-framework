@@ -49,6 +49,7 @@ Open
 |
 US
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -61,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United States](https://superteam.fun/earn/regions/united-states)
+This grant is only open for people in [United States](https://superteam.fun/earn/regions/usa)
 SKILLS NEEDED
 [Blockchain](https://superteam.fun/earn/skill/blockchain)
 CONTACT
@@ -169,14 +170,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-usa-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-27T08:57:57.455633+00:00
+        Retrieved At: 2026-12-28T09:58:05.182089+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-usa-grants
-        - Retrieved At: 2026-12-27T08:57:57.455633+00:00
+        - Retrieved At: 2026-12-28T09:58:05.182089+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -218,6 +219,7 @@ Open
 |
 US
 [Prizes](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)[Details](https://superteam.fun/earn/grants/solana-foundation-usa-grants/)
+![USDG](https://superteam.fun/api/token-icon?url=https%3A%2F%2Fassets.coingecko.com%2Fcoins%2Fimages%2F51281%2Fstandard%2FGDN_USDG_Token_200x200.png%3F1730484111)
 Up to 10k USDG
 Cheque Size
 1 Week
@@ -230,7 +232,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United States](https://superteam.fun/earn/regions/united-states)
+This grant is only open for people in [United States](https://superteam.fun/earn/regions/usa)
 SKILLS NEEDED
 [Blockchain](https://superteam.fun/earn/skill/blockchain)
 CONTACT

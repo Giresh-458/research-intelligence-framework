@@ -69,14 +69,14 @@ Description: Expected Outcome: Projects are expected to contribute to all of the
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-23T08:59:12.918153+00:00
+        Retrieved At: 2026-12-28T10:02:18.951707+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06
-        - Retrieved At: 2026-12-23T08:59:12.918153+00:00
+        - Retrieved At: 2026-12-28T10:02:18.951707+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

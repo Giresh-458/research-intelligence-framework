@@ -169,14 +169,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-netherlands-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-27T08:57:58.105046+00:00
+        Retrieved At: 2026-12-28T09:58:06.185698+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-netherlands-grants
-        - Retrieved At: 2026-12-27T08:57:58.105046+00:00
+        - Retrieved At: 2026-12-28T09:58:06.185698+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

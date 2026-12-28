@@ -175,14 +175,14 @@ About
         Source: https://superteam.fun/earn/grants/spain-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-27T08:57:58.557976+00:00
+        Retrieved At: 2026-12-28T09:58:06.901465+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/spain-grants
-        - Retrieved At: 2026-12-27T08:57:58.557976+00:00
+        - Retrieved At: 2026-12-28T09:58:06.901465+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

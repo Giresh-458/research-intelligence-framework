@@ -69,14 +69,14 @@ Description: Expected Outcome: Renewable heating can be directly used to efficie
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48218?topic=HORIZON-CL5-2027-02-D3-07
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-23T08:59:04.610787+00:00
+        Retrieved At: 2026-12-28T10:02:08.645858+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07
-        - Retrieved At: 2026-12-23T08:59:04.610787+00:00
+        - Retrieved At: 2026-12-28T10:02:08.645858+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

@@ -67,14 +67,14 @@ Description: Expected Outcome: For a renewables-based electricity system suffici
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-23T08:59:02.556364+00:00
+        Retrieved At: 2026-12-28T10:02:06.060545+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11
-        - Retrieved At: 2026-12-23T08:59:02.556364+00:00
+        - Retrieved At: 2026-12-28T10:02:06.060545+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

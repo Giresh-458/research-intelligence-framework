@@ -69,14 +69,14 @@ Description: Expected Outcome: Projects should contribute to all of the followin
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-23T08:59:10.899005+00:00
+        Retrieved At: 2026-12-28T10:02:16.463352+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-01
-        - Retrieved At: 2026-12-23T08:59:10.899005+00:00
+        - Retrieved At: 2026-12-28T10:02:16.463352+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
