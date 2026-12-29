@@ -172,14 +172,14 @@ Specific instructions on Small Business Innovation Research (SBIR) and Small Bus
         Source: https://www.sbir.gov/topics/1012497
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-28T10:00:56.450090+00:00
+        Retrieved At: 2026-12-29T09:49:56.762008+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/1012497
-        - Retrieved At: 2026-12-28T10:00:56.450090+00:00
+        - Retrieved At: 2026-12-29T09:49:56.762008+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

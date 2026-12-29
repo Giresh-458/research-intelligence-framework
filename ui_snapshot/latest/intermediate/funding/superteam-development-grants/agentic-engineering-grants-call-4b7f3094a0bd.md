@@ -130,14 +130,14 @@ About
         Source: https://superteam.fun/earn/grants/agentic-engineering
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-28T09:58:05.056796+00:00
+        Retrieved At: 2026-12-29T09:46:46.948668+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/agentic-engineering
-        - Retrieved At: 2026-12-28T09:58:05.056796+00:00
+        - Retrieved At: 2026-12-29T09:46:46.948668+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

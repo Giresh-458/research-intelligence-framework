@@ -67,14 +67,14 @@ Description: Expected Outcome: Increased economically viable and functionally eq
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-08
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46825?topic=HORIZON-CL4-2027-01-MAT-PROD-08
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-28T10:02:28.980852+00:00
+        Retrieved At: 2026-12-29T09:51:47.627295+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-08
-        - Retrieved At: 2026-12-28T10:02:28.980852+00:00
+        - Retrieved At: 2026-12-29T09:51:47.627295+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

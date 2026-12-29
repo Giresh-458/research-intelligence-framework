@@ -67,14 +67,14 @@ Description: Expected Outcome: Projects are expected to contribute to all the fo
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-28T10:02:54.599034+00:00
+        Retrieved At: 2026-12-29T09:52:17.787367+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04
-        - Retrieved At: 2026-12-28T10:02:54.599034+00:00
+        - Retrieved At: 2026-12-29T09:52:17.787367+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

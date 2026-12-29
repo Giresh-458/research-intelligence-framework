@@ -138,14 +138,14 @@ About
         Source: https://superteam.fun/earn/grants/build-for-breakpoint
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-28T09:58:04.963960+00:00
+        Retrieved At: 2026-12-29T09:46:46.854853+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/build-for-breakpoint
-        - Retrieved At: 2026-12-28T09:58:04.963960+00:00
+        - Retrieved At: 2026-12-29T09:46:46.854853+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

@@ -67,14 +67,14 @@ Description: Expected Outcome: Projects are expected to contribute to all the fo
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-28T10:02:53.065280+00:00
+        Retrieved At: 2026-12-29T09:52:16.016888+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-01
-        - Retrieved At: 2026-12-28T10:02:53.065280+00:00
+        - Retrieved At: 2026-12-29T09:52:16.016888+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
