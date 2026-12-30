@@ -203,14 +203,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-india-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-29T09:46:47.272699+00:00
+        Retrieved At: 2026-12-30T09:28:23.505667+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-india-grants
-        - Retrieved At: 2026-12-29T09:46:47.272699+00:00
+        - Retrieved At: 2026-12-30T09:28:23.505667+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -223,7 +223,7 @@ About
         - Funding Call Id: CALL-CE0B12C8C893
         - Layer: Funding
         - Research Area: Stablecoins
-        - Run Id: cycle-20261223
+        - Run Id: cycle-20261230
 
         ## Agent-Specific Body
         - Funding Body: Superteam Development Grants

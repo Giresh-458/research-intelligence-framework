@@ -133,14 +133,14 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         Source: https://research.stellar.org/research-grants
         Application URL: https://airtable.com/appcw1NHfQWrND52S/pag9GucC8EJ8ptMQ7/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-29T09:44:08.920149+00:00
+        Retrieved At: 2026-12-30T09:26:29.843907+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://research.stellar.org/research-grants
-        - Retrieved At: 2026-12-29T09:44:08.920149+00:00
+        - Retrieved At: 2026-12-30T09:26:29.843907+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -155,7 +155,7 @@ To submit, please follow [this link](https://airtable.com/appcw1NHfQWrND52S/pag9
         - Funding Call Id: CALL-61221696587E
         - Layer: Funding
         - Research Area: General
-        - Run Id: cycle-20261223
+        - Run Id: cycle-20261230
 
         ## Agent-Specific Body
         - Funding Body: Stellar Academic Research Grants

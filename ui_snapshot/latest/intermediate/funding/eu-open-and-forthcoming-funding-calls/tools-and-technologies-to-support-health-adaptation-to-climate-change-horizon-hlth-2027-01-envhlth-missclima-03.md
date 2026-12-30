@@ -69,14 +69,14 @@ Description: Expected Outcome: This topic aims at supporting activities that are
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47203?topic=HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-29T09:51:27.270975+00:00
+        Retrieved At: 2026-12-30T09:31:38.494791+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
-        - Retrieved At: 2026-12-29T09:51:27.270975+00:00
+        - Retrieved At: 2026-12-30T09:31:38.494791+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -101,7 +101,7 @@ Description: Expected Outcome: This topic aims at supporting activities that are
         - Funding Call Id: HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261223
+        - Run Id: cycle-20261230
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls

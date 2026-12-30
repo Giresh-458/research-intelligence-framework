@@ -69,14 +69,14 @@ Description: Expected Outcome: Proposals are expected to contribute to all of th
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46790?topic=HORIZON-NATURE-2027-02-03
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-29T09:51:18.418834+00:00
+        Retrieved At: 2026-12-30T09:31:33.034937+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03
-        - Retrieved At: 2026-12-29T09:51:18.418834+00:00
+        - Retrieved At: 2026-12-30T09:31:33.034937+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -100,7 +100,7 @@ Description: Expected Outcome: Proposals are expected to contribute to all of th
         - Funding Call Id: HORIZON-NATURE-2027-02-03
         - Layer: Funding
         - Research Area: ESG
-        - Run Id: cycle-20261223
+        - Run Id: cycle-20261230
 
         ## Agent-Specific Body
         - Funding Body: EU Open and Forthcoming Funding Calls
