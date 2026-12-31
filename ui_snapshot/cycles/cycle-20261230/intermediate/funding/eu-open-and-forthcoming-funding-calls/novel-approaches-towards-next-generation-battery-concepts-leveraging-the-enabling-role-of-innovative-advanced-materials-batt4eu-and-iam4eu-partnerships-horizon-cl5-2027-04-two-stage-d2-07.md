@@ -69,14 +69,14 @@ Description: Expected Outcome: Proposals are expected to contribute to the gener
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48350?topic=HORIZON-CL5-2027-04-Two-Stage-D2-07
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-30T09:32:12.495383+00:00
+        Retrieved At: 2026-12-31T09:39:45.392174+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07
-        - Retrieved At: 2026-12-30T09:32:12.495383+00:00
+        - Retrieved At: 2026-12-31T09:39:45.392174+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

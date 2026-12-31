@@ -67,14 +67,14 @@ Description: Expected Outcome: A growing number of cities across Europe is devel
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-30T09:32:09.975710+00:00
+        Retrieved At: 2026-12-31T09:39:42.172943+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-02
-        - Retrieved At: 2026-12-30T09:32:09.975710+00:00
+        - Retrieved At: 2026-12-31T09:39:42.172943+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

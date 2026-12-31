@@ -2,18 +2,18 @@
   "run_id": "cycle-20261230",
   "status": "failed",
   "started_at": "2026-12-30T09:25:46.261505+00:00",
-  "updated_at": "2026-12-30T09:35:57.098226+00:00",
-  "ended_at": "2026-12-30T09:35:57.098217+00:00",
+  "updated_at": "2026-12-31T09:46:27.778783+00:00",
+  "ended_at": "2026-12-31T09:46:27.778765+00:00",
   "stopped_at": null,
-  "detail": "no valid open call (153 rejected)",
+  "detail": "no valid open call (152 rejected)",
   "stages": [
     {
       "id": "funding",
       "label": "Funding",
       "status": "failed",
       "started_at": "2026-12-30T09:25:46.262127+00:00",
-      "ended_at": "2026-12-30T09:35:57.097631+00:00",
-      "detail": "no valid open call (153 rejected)"
+      "ended_at": "2026-12-31T09:46:27.778108+00:00",
+      "detail": "no valid open call (152 rejected)"
     },
     {
       "id": "call_gate",

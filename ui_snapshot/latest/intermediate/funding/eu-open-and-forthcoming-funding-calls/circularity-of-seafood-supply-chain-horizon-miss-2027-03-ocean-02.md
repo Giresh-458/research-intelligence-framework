@@ -69,14 +69,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-02
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-30T09:32:11.077618+00:00
+        Retrieved At: 2026-12-31T09:39:43.607563+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-02
-        - Retrieved At: 2026-12-30T09:32:11.077618+00:00
+        - Retrieved At: 2026-12-31T09:39:43.607563+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

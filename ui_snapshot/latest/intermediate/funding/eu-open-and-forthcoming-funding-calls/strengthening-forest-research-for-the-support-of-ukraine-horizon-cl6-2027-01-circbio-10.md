@@ -69,14 +69,14 @@ Description: Expected Outcome: Successful proposals should support the recovery,
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-30T09:31:23.824351+00:00
+        Retrieved At: 2026-12-31T09:38:45.456972+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-10
-        - Retrieved At: 2026-12-30T09:31:23.824351+00:00
+        - Retrieved At: 2026-12-31T09:38:45.456972+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
