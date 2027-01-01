@@ -77,14 +77,14 @@ Leverage our resources, mentorship, and strategic partnerships to build the futu
         Source: https://www.hzn.xyz/
         Application URL: https://airtable.com/appc0ZVhbKj8hMLvH/pagVX3hSxzIj4Y680/form
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:35:40.939864+00:00
+        Retrieved At: 2027-01-01T09:55:52.438301+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.hzn.xyz/
-        - Retrieved At: 2026-12-31T09:35:40.939864+00:00
+        - Retrieved At: 2027-01-01T09:55:52.438301+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

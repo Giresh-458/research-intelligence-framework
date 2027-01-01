@@ -69,14 +69,14 @@ Description: Expected Outcome: This topic aims at supporting activities that are
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47203?topic=HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-31T09:39:04.226108+00:00
+        Retrieved At: 2027-01-01T10:00:42.003381+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03
-        - Retrieved At: 2026-12-31T09:39:04.226108+00:00
+        - Retrieved At: 2027-01-01T10:00:42.003381+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

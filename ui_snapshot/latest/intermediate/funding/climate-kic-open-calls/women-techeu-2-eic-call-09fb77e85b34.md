@@ -71,14 +71,14 @@ The new Women TechEU 2 EIC call will follow a two-stage application process. App
         Source: https://www.climate-kic.org/open-call/women-techeu-2-eic/
         Application URL: https://www.climate-kic.org/open-call/women-techeu-2-eic/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:36:17.548494+00:00
+        Retrieved At: 2027-01-01T09:56:28.688856+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/women-techeu-2-eic/
-        - Retrieved At: 2026-12-31T09:36:17.548494+00:00
+        - Retrieved At: 2027-01-01T09:56:28.688856+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

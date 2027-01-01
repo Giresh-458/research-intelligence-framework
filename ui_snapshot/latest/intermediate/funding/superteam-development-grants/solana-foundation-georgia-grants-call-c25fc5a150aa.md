@@ -164,14 +164,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-georgia-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:35:12.639153+00:00
+        Retrieved At: 2027-01-01T09:55:30.269383+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-georgia-grants
-        - Retrieved At: 2026-12-31T09:35:12.639153+00:00
+        - Retrieved At: 2027-01-01T09:55:30.269383+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

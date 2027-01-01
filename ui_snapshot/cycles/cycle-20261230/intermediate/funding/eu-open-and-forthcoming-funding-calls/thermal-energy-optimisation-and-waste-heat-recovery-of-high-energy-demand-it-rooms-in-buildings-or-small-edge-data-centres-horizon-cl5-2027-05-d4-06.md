@@ -67,14 +67,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-06
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-06
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-31T09:39:56.678648+00:00
+        Retrieved At: 2027-01-01T10:01:41.414478+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-06
-        - Retrieved At: 2026-12-31T09:39:56.678648+00:00
+        - Retrieved At: 2027-01-01T10:01:41.414478+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

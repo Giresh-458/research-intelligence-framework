@@ -165,14 +165,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:35:14.664526+00:00
+        Retrieved At: 2027-01-01T09:55:31.548864+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
-        - Retrieved At: 2026-12-31T09:35:14.664526+00:00
+        - Retrieved At: 2027-01-01T09:55:31.548864+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

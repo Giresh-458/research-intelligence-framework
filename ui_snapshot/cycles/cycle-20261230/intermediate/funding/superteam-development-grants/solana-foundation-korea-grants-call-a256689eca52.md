@@ -160,14 +160,14 @@ About
         Source: https://superteam.fun/earn/grants/korea-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:35:12.128152+00:00
+        Retrieved At: 2027-01-01T09:55:29.947885+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/korea-grants
-        - Retrieved At: 2026-12-31T09:35:12.128152+00:00
+        - Retrieved At: 2027-01-01T09:55:29.947885+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

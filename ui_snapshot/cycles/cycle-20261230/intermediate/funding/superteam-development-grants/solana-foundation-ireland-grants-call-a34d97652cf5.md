@@ -169,14 +169,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-ireland-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:35:12.508613+00:00
+        Retrieved At: 2027-01-01T09:55:30.186754+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-ireland-grants
-        - Retrieved At: 2026-12-31T09:35:12.508613+00:00
+        - Retrieved At: 2027-01-01T09:55:30.186754+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

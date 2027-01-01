@@ -69,14 +69,14 @@ Description: Expected Outcome: Proposals are expected to contribute to all of th
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-02
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46811?topic=HORIZON-NATURE-2027-01-02
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-31T09:39:52.311410+00:00
+        Retrieved At: 2027-01-01T10:01:36.072577+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-02
-        - Retrieved At: 2026-12-31T09:39:52.311410+00:00
+        - Retrieved At: 2027-01-01T10:01:36.072577+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

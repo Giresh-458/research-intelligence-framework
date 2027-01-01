@@ -69,14 +69,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2026-12-31T09:38:49.100741+00:00
+        Retrieved At: 2027-01-01T10:00:26.511803+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-01
-        - Retrieved At: 2026-12-31T09:38:49.100741+00:00
+        - Retrieved At: 2027-01-01T10:00:26.511803+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

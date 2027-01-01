@@ -165,14 +165,14 @@ Matched solicitation identifier: PA-27-101
         Source: https://www.sbir.gov/topics/12566
         Application URL: https://simpler.grants.gov/opportunity/a44b38f2-6d15-4b5b-b1df-788a730bb203
         Source Type: Web Traversal
-        Retrieved At: 2026-12-31T09:37:53.764401+00:00
+        Retrieved At: 2027-01-01T09:58:10.545357+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.sbir.gov/topics/12566
-        - Retrieved At: 2026-12-31T09:37:53.764401+00:00
+        - Retrieved At: 2027-01-01T09:58:10.545357+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
