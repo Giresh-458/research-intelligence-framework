@@ -67,14 +67,14 @@ Description: Expected Outcome: Proposals are expected to contribute to all the f
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2027-01-01T10:01:20.619203+00:00
+        Retrieved At: 2027-01-02T09:22:05.747599+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-01
-        - Retrieved At: 2027-01-01T10:01:20.619203+00:00
+        - Retrieved At: 2027-01-02T09:22:05.747599+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

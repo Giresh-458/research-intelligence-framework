@@ -159,20 +159,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #decision #infrastructure #climate
+        #decision #infrastructure #network
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:55:31.548864+00:00
+        Retrieved At: 2027-01-02T09:18:11.635048+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-ukraine-grants
-        - Retrieved At: 2027-01-01T09:55:31.548864+00:00
+        - Retrieved At: 2027-01-02T09:18:11.635048+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -306,4 +306,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #decision #infrastructure #climate
+        #Funding #general #decision #infrastructure #network

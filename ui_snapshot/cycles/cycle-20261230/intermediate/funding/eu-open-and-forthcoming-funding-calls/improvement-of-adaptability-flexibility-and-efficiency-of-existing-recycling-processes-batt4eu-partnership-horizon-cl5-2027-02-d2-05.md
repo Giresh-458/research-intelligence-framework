@@ -69,14 +69,14 @@ Description: Expected Outcome: Proposals are expected to contribute to all follo
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48216?topic=HORIZON-CL5-2027-02-D2-05
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2027-01-01T10:01:26.837395+00:00
+        Retrieved At: 2027-01-02T09:22:11.260794+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05
-        - Retrieved At: 2027-01-01T10:01:26.837395+00:00
+        - Retrieved At: 2027-01-02T09:22:11.260794+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

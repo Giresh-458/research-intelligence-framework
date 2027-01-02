@@ -146,14 +146,14 @@ About
         Source: https://superteam.fun/earn/grants/solana-foundation-uk-grants
         Application URL: https://docs.google.com/document/d/1FwSjGPfGsc6GNy7Yti8XNCr9iZrlgjrAnK9dredoM7Q/edit?tab=t.0
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:55:30.017311+00:00
+        Retrieved At: 2027-01-02T09:18:09.812445+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/solana-foundation-uk-grants
-        - Retrieved At: 2027-01-01T09:55:30.017311+00:00
+        - Retrieved At: 2027-01-02T09:18:09.812445+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

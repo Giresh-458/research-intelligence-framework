@@ -88,14 +88,14 @@ Apply via – <https://bioeconomygiants.com/open-call-2/>
         Source: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
         Application URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/#how-to-apply-section
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:56:28.507688+00:00
+        Retrieved At: 2027-01-02T09:19:12.196026+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://www.climate-kic.org/open-call/bioeconomy-giants-open-call-2/
-        - Retrieved At: 2027-01-01T09:56:28.507688+00:00
+        - Retrieved At: 2027-01-02T09:19:12.196026+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

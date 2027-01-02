@@ -62,7 +62,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT
@@ -138,14 +138,14 @@ About
         Source: https://superteam.fun/earn/grants/build-for-breakpoint
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:55:29.574237+00:00
+        Retrieved At: 2027-01-02T09:18:09.290061+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/build-for-breakpoint
-        - Retrieved At: 2027-01-01T09:55:29.574237+00:00
+        - Retrieved At: 2027-01-02T09:18:09.290061+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -199,7 +199,7 @@ Approved So Far
 Recipients
 Applications Paused
 REGIONAL GRANT
-This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/united-kingdom)
+This grant is only open for people in [United Kingdom](https://superteam.fun/earn/regions/uk)
 SKILLS NEEDED
 [Frontend](https://superteam.fun/earn/skill/frontend)[Blockchain](https://superteam.fun/earn/skill/blockchain)[Backend](https://superteam.fun/earn/skill/backend)[Content](https://superteam.fun/earn/skill/content)
 CONTACT

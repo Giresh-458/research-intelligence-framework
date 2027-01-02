@@ -155,20 +155,20 @@ About
         - 7. ZK-IoV: 0.00 (no direct evidence)
 
         ## Keywords
-        #infrastructure #decision #climate
+        #infrastructure #decision #network
 
         ## Source Details
         Source: https://superteam.fun/earn/grants/Poland-grants
         Application URL: Unknown
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:55:31.282413+00:00
+        Retrieved At: 2027-01-02T09:18:11.319552+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://superteam.fun/earn/grants/Poland-grants
-        - Retrieved At: 2027-01-01T09:55:31.282413+00:00
+        - Retrieved At: 2027-01-02T09:18:11.319552+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -298,4 +298,4 @@ About
 [FAQ](https://superteamdao.notion.site/Superteam-Earn-FAQ-aedaa039b25741b1861167d68aa880b1?pvs=4)[Terms](https://superteam.fun/earn/terms-of-use.pdf)[Privacy Policy](https://superteam.fun/earn/privacy-policy.pdf)[Changelog](https://superteamdao.notion.site/Superteam-Earn-Changelog-faf0c85972a742699ecc07a52b569827)Contact Us
 
         ## Tags
-        #Funding #general #infrastructure #decision #climate
+        #Funding #general #infrastructure #decision #network

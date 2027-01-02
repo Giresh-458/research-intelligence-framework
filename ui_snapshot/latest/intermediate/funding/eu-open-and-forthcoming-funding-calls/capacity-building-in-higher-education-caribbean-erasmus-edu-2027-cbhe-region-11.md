@@ -69,14 +69,14 @@ Description: Objective: CBHE funds international higher-education partnerships t
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11
         Application URL: https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/48225?topic=ERASMUS-EDU-2027-CBHE-REGION-11
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2027-01-01T10:01:06.407056+00:00
+        Retrieved At: 2027-01-02T09:21:54.214968+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11
-        - Retrieved At: 2027-01-01T10:01:06.407056+00:00
+        - Retrieved At: 2027-01-02T09:21:54.214968+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

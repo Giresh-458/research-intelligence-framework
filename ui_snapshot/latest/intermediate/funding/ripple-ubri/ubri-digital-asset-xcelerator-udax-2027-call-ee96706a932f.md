@@ -30,7 +30,12 @@
         Deliverables: Unknown
 
         ## Problem Preview
-        [](https://ripple.com/)
+        Opens in a new window Opens an external website Opens an external website in a new window
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
+Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
+Storage Preferences 
+<!----><!---->
+[](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers
@@ -40,7 +45,6 @@
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
-ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)
@@ -196,14 +200,14 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         Source: https://ripple.com/impact/ubri/
         Application URL: https://docs.google.com/forms/d/e/1FAIpQLSfrMwygALHcyeBf9wtLNlxNL7djVF2Io-XHEW_EkFkabENBqA/viewform
         Source Type: Web Traversal
-        Retrieved At: 2027-01-01T09:55:54.680508+00:00
+        Retrieved At: 2027-01-02T09:18:41.032498+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ripple.com/impact/ubri/
-        - Retrieved At: 2027-01-01T09:55:54.680508+00:00
+        - Retrieved At: 2027-01-02T09:18:41.032498+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
@@ -226,7 +230,12 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
         - Evaluation Criteria: Unknown
 
         ## Raw Content
-        [](https://ripple.com/)
+        Opens in a new window Opens an external website Opens an external website in a new window
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising.  [Privacy Policy](https://ripple.com/legal/privacy-policy/)
+Accept Cookies  Deny Non-Essential Cookies  Manage Preferences 
+Storage Preferences 
+<!----><!---->
+[](https://ripple.com/)
   * ProductsProducts
   * SolutionsSolutions
   * CustomersCustomers
@@ -236,7 +245,6 @@ mb-0"><br/><a class="text-newblue-60 hover:underline decoration-current" href="h
 
 
 [Contact Sales](https://ripple.com/contact/sales/)![Search](https://ripple.com/icons/Search-light.svg)
-ProductsSolutionsCustomersDevelopersResourcesCompany
 Impact
   * [Overview](https://ripple.com/impact/)
   * [UBRI](https://ripple.com/impact/ubri/)

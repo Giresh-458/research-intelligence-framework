@@ -69,14 +69,14 @@ Description: Expected Outcome: Project results are expected to contribute to all
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-05
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-05
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2027-01-01T10:00:18.760355+00:00
+        Retrieved At: 2027-01-02T09:21:14.766521+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-05
-        - Retrieved At: 2027-01-01T10:00:18.760355+00:00
+        - Retrieved At: 2027-01-02T09:21:14.766521+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets

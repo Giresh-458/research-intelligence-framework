@@ -67,14 +67,14 @@ Description: Expected Outcome: The successful proposal funded under this topic w
         Source: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
         Application URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
         Source Type: Official EU Funding & Tenders Search API
-        Retrieved At: 2027-01-01T10:00:22.595000+00:00
+        Retrieved At: 2027-01-02T09:21:18.016488+00:00
 
         ## Layer
         Funding
 
         ## Provenance
         - Source URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04
-        - Retrieved At: 2027-01-01T10:00:22.595000+00:00
+        - Retrieved At: 2027-01-02T09:21:18.016488+00:00
 
         ## Evidence Bundle
         ### Evidence Snippets
